@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en-GB">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LISA Training Onboarding Assistant</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="brand">
+        <div class="logo-block" aria-hidden="true">LISA</div>
+        <div>
+          <h1>LISA Training Onboarding Assistant</h1>
+          <p>Anonymous guidance for navigating your learning journey.</p>
+        </div>
+      </header>
+
+      <section class="disclaimer">
+        <p>
+          This chat does not collect personal data. For support, email
+          <a href="mailto:chris@lisa.training">chris@lisa.training</a> or
+          <a href="mailto:support@lisa.training">support@lisa.training</a>.
+        </p>
+      </section>
+
+      <section id="chat" class="chat" aria-live="polite"></section>
+
+      <form id="chat-form" class="chat-form">
+        <label for="message" class="sr-only">Ask a question</label>
+        <textarea
+          id="message"
+          name="message"
+          rows="3"
+          maxlength="1200"
+          placeholder="Ask things like: ‘Where do I start if I am new to ITAM or SAM?’"
+          required
+        ></textarea>
+        <button type="submit">Send</button>
+      </form>
+    </main>
+
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,200 @@
+LISA Platform Onboarding Summary
+1) Welcome & Purpose of the Session
+This onboarding call is to help users understand how to navigate the LISA platform, access courses, track progress, and make best use of subscription features.
+The walkthrough starts from the Home page and then covers the Catalogue, course categories, exams, and live sessions.
+2) Home Page: Your Progress Dashboard
+Users land on the Home page.
+Once you begin courses, the home page will show:
+Enrolled courses
+Progress status
+Where you left off (so you can continue later)
+3) Important Rule for New Users: Don’t Use “Courses” Tab First
+New users should NOT start from the “Courses” tab, because they may initially see nothing.
+Instead:✅ Always go to Catalogue first✅ Enrol in a course from the Catalogue✅ Only then will courses appear in the Courses tab
+4) Catalogue: The Main Entry Point
+Inside the Catalogue, you’ll find 3 key areas:
+On-demand – all recorded courses
+Exams
+Live Sessions
+ON-DEMAND LEARNING (Recorded Content)
+5) On-Demand Categories (4 Main Areas)
+On-demand content is divided into four core areas:
+A) Licensing & Contracting
+Covers publisher rules and changes to stay compliant.
+Includes major publishers such as:
+Microsoft, IBM, Oracle, SAP, Adobe, and others.
+B) ITAM Best Practices / Disciplines
+Helps build ITAM maturity.
+Supports:
+Processes, governance
+Team maturity and operational foundations
+C) Concepts (Future-facing topics)
+Helps understand the direction ITAM is moving toward.
+Covers emerging themes like sustainability and FinOps.
+D) Tools
+Training or tool-overview content for ITAM tooling (compliance & inventory tools).
+Helps users evaluate which tools may suit their organisation.
+6) How to Enrol in a Course (Key Platform Navigation)
+Using Practical IT Asset Manager as the example:
+Step 1: Enrol
+In the Catalogue, open a course.
+On the right-hand side, click Enroll.
+Step 2: Next Time Accessing the Course
+If you go back and open it again, you won’t see Enroll.
+Instead, you’ll see Go to Course (top right).
+This is how users should reopen enrolled courses.
+Step 3: Courses Tab Becomes Active
+After enrolling, the course will appear in the Courses tab.
+Progress will also be shown on the Home page.
+COURSE WALKTHROUGH – WHAT CONTENT EXISTS
+7) ITAM Best Practices (Highlighted Courses)
+Practical IT Asset Manager (Martin Thompson)
+Focus: ITAM maturity, visibility, examples from organisations with strong ITAM practices.
+Recommended as a foundational starting course for ITAM teams.
+Audit Defense
+Explains how to respond to publisher audits.
+Provides practical tips to defend licensing position.
+Exams available.
+Hardware Asset Management (HAM)
+Emphasises HAM as foundation for effective SAM.
+LISA view: HAM + SAM should work together (not separate silos).
+Includes HAM exam and ITAD course.
+8) Contracting & Licensing (Broader Foundation Content)
+Contract Negotiation
+Practical tips for managing contracts.
+Introduction to Software Licensing
+Recommended for newcomers who want to start quickly in SAM.
+Uses IBM examples but stays generic and broadly applicable.
+ISO / IEC 19770-1 (Introduction + Practitioner)
+Highly valuable benchmarking standard for teams.
+Previously a 3-day workshop costing ~£1,000, now included in LISA.
+Includes an exam.
+Strong recommendation: maximise use of this course.
+Building & Delivering Asset Management Strategy
+ITAM is not only technical  it’s also about influence and collaboration.
+Helps in liaising with stakeholders and building strategy.
+ITAM 101
+Designed for:
+New graduates
+Career switchers
+Anyone needing a simple start
+Also useful for explaining ITAM simply to management.
+Cybersecurity & ITAM
+Explains why assets are attack surfaces.
+Highlights need to inventory connectors/APIs as risk vectors.
+More checklist-driven for practical awareness.
+Also links into growing convergence between cybersecurity and FinOps.
+9) Publisher Licensing Library (Alphabetical List + Focus Areas)
+Publisher coverage includes (alphabetical view):
+Adobe, DocuSign, IBM, Microsoft, Open Source, OpenText, Oracle, Quest, Red Hat, Salesforce, SAP, ServiceNow Licensing, VMware
+Key note:
+Strong focus on five major publishers, with well-updated material.
+MLS course: good starting point for understanding entitlements in Microsoft.
+Publisher highlights:
+Microsoft: Essentials + Advanced + 2 exams
+IBM: Essentials + Advanced + ILMT + ILS + Audit Defense (includes CVA / Customer Value Acceleration)
+Oracle: updated content
+SAP: updated incl. ECC to S/4HANA migration impacts + tool guidance
+Adobe: updated
+VMware: updated as of Jan 2026, with warning that Broadcom keeps changing terms and LISA is monitoring updates closely
+CONCEPTS SECTION (Parallel Learning)
+10) Concepts (Strategic Topics)
+Includes:
+Sustainability / carbon emissions / carbon credits
+FinOps (growing convergence across cloud + on-prem)
+ISO 27001
+NIS2 Essentials
+ITAM for SaaS and IaaS
+Note: More comprehensive SaaS course may appear soon or already be present depending on user view.
+TOOLS SECTION
+11) Tools Learning Area
+Includes vendor/tool content such as:
+Flexera
+ServiceNow
+Snow
+Xenxam
+License Dashboard
+Important note:
+Experience may vary because:
+Some tool courses are produced by LISA
+Some are provided by tool vendors
+Purpose: help users assess which tools suit their organisation and priorities.
+Support option:
+Users can discuss tools and maturity goals during quarterly/half-yearly calls.
+Users can also book time with Customer Success Manager anytime.
+LEADER DASHBOARDS & REPORTING
+12) Leader Dashboards (for Managers)
+Helps team leaders:
+assign courses
+track team learning
+maximise platform usage
+Includes reporting options.
+Recommendation: speak with Customer Success about leader dashboard setup.
+EXAMS
+13) Exams Overview
+Key exam rules:
+Not all courses have exams.
+Exams are typically at the end of courses.
+Pass thresholds vary (example: 70% or 80% depending on exam)
+You have only 2 attempts per exam
+If you fail one exam, you can still take other exams.
+Exam categories:
+Strategy-level exams:
+Practical ITAM
+Hardware Asset Management
+ISO 19770-1
+Audit Defense
+Concept exams:
+ISO 27001
+NIS2
+Publisher exams:
+Adobe, IBM, Microsoft, OpenText, Quest, SAP, Salesforce, VMware, Oracle (and others)
+Value message:
+There is no restriction on taking exams.
+No additional cost — included in subscription.
+Recommendation: take as many exams as possible within the year.
+14) Credly Badges
+After completing exams, users receive Credly badges.
+Users are encouraged to:
+add badges to LinkedIn/social
+tag LISA / ITAM Forum for celebration and visibility
+LIVE SESSIONS
+15) What Live Sessions are for
+Live sessions are for:
+asking questions directly
+hearing what others ask (peer learning)
+receiving latest updates from course leaders
+for users who prefer live learning over recorded courses
+16) How to Register for Live Sessions
+Steps:
+Open a live session
+Scroll down and click Register here
+Fill in your details
+Important email guidance:
+Use the same email you use to access LISA.
+If official ID access is blocked due to security:
+register using personal email
+inform LISA team so they can grant access
+Preferred option: register with official LISA login email.
+Live Sessions
+Live sessions are in Catalogue → Live Sessions.
+They are a key part of the learning experience because:
+you can ask questions live
+you can learn from questions others ask
+course leaders share latest updates and current market changes
+Great for people who prefer live learning over recorded content.
+If you can’t attend live:
+you can send your questions to the LISA team
+the team will loop in the course leader and get answers during the session
+you can watch the recorded version later within the Recorded Live Sessions section
+SUPPORT & WHAT’S COMING NEXT
+17) Ongoing Support
+Customer success team is available for help anytime.
+Users can book time with their CSM for guidance on:
+course recommendations
+ITAM maturity development
+tool selection
+18) Future Updates
+In coming days, users may see:
+a community section
+additional platform improvements

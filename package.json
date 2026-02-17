@@ -1,0 +1,17 @@
+{
+  "name": "lisa-onboarding-rag-bot",
+  "version": "1.0.0",
+  "description": "Public-facing RAG chatbot for LISA Training onboarding",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "build:kb": "node scripts/build-knowledge.js",
+    "dev": "node --watch server.js",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.5.0",
+    "express": "^4.19.2",
+    "openai": "^4.104.0"
+  }
+}
