@@ -7,37 +7,53 @@
     <link rel="stylesheet" href="/styles.css" />
   </head>
   <body>
-    <main class="app">
-      <header class="brand">
-        <div class="logo-block" aria-hidden="true">LISA</div>
-        <div>
-          <h1>LISA Training Onboarding Assistant</h1>
-          <p>Anonymous guidance for navigating your learning journey.</p>
-        </div>
-      </header>
+    <header class="top-strip">
+      <p>Welcome to LISA</p>
+    </header>
 
-      <section class="disclaimer">
+    <section class="masthead">
+      <div class="masthead-inner">
+        <div class="logo-lockup" aria-label="LISA Training">
+          <span class="logo-word">LISA</span>
+          <span class="logo-sub">TRAINING</span>
+        </div>
+      </div>
+    </section>
+
+    <main class="app">
+      <section class="hero">
+        <h1>LISA Onboarding Assistant</h1>
         <p>
-          This chat does not collect personal data. For support, email
-          <a href="mailto:chris@lisa.training">chris@lisa.training</a> or
-          <a href="mailto:support@lisa.training">support@lisa.training</a>.
+          Practical guidance for navigating LISA courses in ITAM, HAM, SAM and
+          Software Licensing.
         </p>
       </section>
 
-      <section id="chat" class="chat" aria-live="polite"></section>
+      <section class="chat-panel">
+        <section class="disclaimer">
+          <p>
+            Anonymous chat only. This assistant does not collect personal data.
+            For support, email
+            <a href="mailto:chris@lisa.training">chris@lisa.training</a> or
+            <a href="mailto:support@lisa.training">support@lisa.training</a>.
+          </p>
+        </section>
 
-      <form id="chat-form" class="chat-form">
-        <label for="message" class="sr-only">Ask a question</label>
-        <textarea
-          id="message"
-          name="message"
-          rows="3"
-          maxlength="1200"
-          placeholder="Ask things like: ‘Where do I start if I am new to ITAM or SAM?’"
-          required
-        ></textarea>
-        <button type="submit">Send</button>
-      </form>
+        <section id="chat" class="chat" aria-live="polite"></section>
+
+        <form id="chat-form" class="chat-form">
+          <label for="message" class="sr-only">Ask a question</label>
+          <textarea
+            id="message"
+            name="message"
+            rows="3"
+            maxlength="1200"
+            placeholder="Ask things like: ‘How do I enrol on my first course?’"
+            required
+          ></textarea>
+          <button type="submit">Send</button>
+        </form>
+      </section>
     </main>
 
     <script type="module" src="/app.js"></script>

@@ -3,103 +3,98 @@
     [
       "Course Delivery type",
       "Category",
+      "Sub Category",
       "Course Details",
       "Minutes Required"
     ],
     [
       "On Demand",
       "ITAM BEST PRACTICES & DISCIPLINES",
-      "Practical IT Asset Manager (PITAM)"
-    ],
-    [
-      "On Demand",
-      "ITAM BEST PRACTICES & DISCIPLINES",
+      "Practical IT Asset Manager (PITAM)",
       "PITAM: Foundation",
       "68"
     ],
     [
       "On Demand",
       "ITAM BEST PRACTICES & DISCIPLINES",
+      "Practical IT Asset Manager (PITAM)",
       "PITAM: Practical IT Asset Manager",
       "453"
     ],
     [
       "On Demand",
       "ITAM BEST PRACTICES & DISCIPLINES",
-      "Audit Defence"
-    ],
-    [
-      "On Demand",
-      "ITAM BEST PRACTICES & DISCIPLINES",
+      "Audit Defence",
       "Audit Defence Fundamentals",
       "52"
     ],
     [
       "On Demand",
       "ITAM BEST PRACTICES & DISCIPLINES",
+      "Audit Defence",
       "Audit Circle",
       "31"
     ],
     [
       "On Demand",
       "ITAM BEST PRACTICES & DISCIPLINES",
-      "Hardware Asset Management & ITAD"
-    ],
-    [
-      "On Demand",
-      "ITAM BEST PRACTICES & DISCIPLINES",
+      "Hardware Asset Management & ITAD",
       "Hardware Asset Management Practitioner",
       "141"
     ],
     [
       "On Demand",
       "ITAM BEST PRACTICES & DISCIPLINES",
+      "Hardware Asset Management & ITAD",
       "ITAD Foundation",
       "148"
     ],
     [
       "On Demand",
       "ITAM BEST PRACTICES & DISCIPLINES",
-      "Contracting & Licensing"
-    ],
-    [
-      "On Demand",
-      "ITAM BEST PRACTICES & DISCIPLINES",
+      "Contracting & Licensing",
       "Contract Negotiation",
       "141"
     ],
     [
       "On Demand",
       "ITAM BEST PRACTICES & DISCIPLINES",
+      "Contracting & Licensing",
       "Introduction to Software Licensing",
       "110"
     ],
     [
       "On Demand",
       "ITAM BEST PRACTICES & DISCIPLINES",
-      "ISO/IEC 19770-1"
+      "ISO/IEC 19770-1",
+      "ISO/IEC 19770-1",
+      "80"
     ],
     [
       "On Demand",
       "ITAM BEST PRACTICES & DISCIPLINES",
+      "ISO/IEC 19770-1",
       "Introduction to ISO/IEC 19770-1",
       "41"
     ],
     [
       "On Demand",
       "ITAM BEST PRACTICES & DISCIPLINES",
-      "ISO/IEC 19770-1 Practitioner",
-      "80"
-    ],
-    [
-      "On Demand",
-      "ITAM BEST PRACTICES & DISCIPLINES",
+      "Building & Delivering an Asset Management Strategy",
       "Building & Delivering an Asset Management Strategy",
       "85"
     ],
     [
+      "",
+      "ITAM BEST PRACTICES & DISCIPLINES",
+      "Cybersecurity & ITAM",
+      "Cybersecurity & ITAM",
+      "116"
+    ],
+    [
       "On Demand",
       "ITAM BEST PRACTICES & DISCIPLINES",
+      "ITAM 101",
       "ITAM 101",
       "67"
     ],
@@ -107,11 +102,13 @@
       "On Demand",
       "CONCEPTS IMPACTING ITAM",
       "Sustainable IT: Essentials",
+      "Sustainable IT: Essentials",
       "70"
     ],
     [
       "On Demand",
       "CONCEPTS IMPACTING ITAM",
+      "FinOps: Essentials",
       "FinOps: Essentials",
       "83"
     ],
@@ -119,11 +116,13 @@
       "On Demand",
       "CONCEPTS IMPACTING ITAM",
       "ITAM for SaaS",
+      "ITAM for SaaS",
       "120"
     ],
     [
       "On Demand",
       "CONCEPTS IMPACTING ITAM",
+      "ITAM for LaaS",
       "ITAM for LaaS",
       "28"
     ],
@@ -131,301 +130,270 @@
       "On Demand",
       "CONCEPTS IMPACTING ITAM",
       "NIS 2: Essentials",
+      "NIS 2: Essentials",
       "36"
     ],
     [
       "On Demand",
       "CONCEPTS IMPACTING ITAM",
       "ISO 27001: Essentials",
+      "ISO 27001: Essentials",
       "45"
     ],
     [
       "On Demand",
       "SOFTWARE LICENSING & CONTRACTING",
-      "IBM"
-    ],
-    [
-      "On Demand",
-      "SOFTWARE LICENSING & CONTRACTING",
+      "IBM",
       "IBM: Essentials",
       "54"
     ],
     [
       "On Demand",
       "SOFTWARE LICENSING & CONTRACTING",
+      "IBM",
       "IBM: Advanced",
       "95"
     ],
     [
       "On Demand",
       "SOFTWARE LICENSING & CONTRACTING",
+      "IBM",
       "IBM: ILMT",
       "81"
     ],
     [
       "On Demand",
       "SOFTWARE LICENSING & CONTRACTING",
+      "IBM",
       "IBM: ILS",
       "41"
     ],
     [
       "On Demand",
       "SOFTWARE LICENSING & CONTRACTING",
+      "IBM",
       "IBM: Audit Defence",
       "92"
     ],
     [
       "On Demand",
       "SOFTWARE LICENSING & CONTRACTING",
-      "Microsoft"
-    ],
-    [
-      "On Demand",
-      "SOFTWARE LICENSING & CONTRACTING",
+      "Microsoft",
       "Microsoft Essentials: Introduction",
       "25"
     ],
     [
       "On Demand",
       "SOFTWARE LICENSING & CONTRACTING",
+      "Microsoft",
       "Microsoft Essentials: Licensing",
       "75"
     ],
     [
       "On Demand",
       "SOFTWARE LICENSING & CONTRACTING",
+      "Microsoft",
       "Microsoft Advanced: Azure",
       "25"
     ],
     [
       "On Demand",
       "SOFTWARE LICENSING & CONTRACTING",
+      "Microsoft",
       "Microsoft Advanced: Power Platform",
       "42"
     ],
     [
       "On Demand",
       "SOFTWARE LICENSING & CONTRACTING",
+      "Microsoft",
       "Microsoft Advanced: Server Based Licensing",
       "63"
     ],
     [
       "On Demand",
       "SOFTWARE LICENSING & CONTRACTING",
+      "Microsoft",
       "Microsoft Advanced: Optimise",
       "47"
     ],
     [
       "On Demand",
       "SOFTWARE LICENSING & CONTRACTING",
-      "Microsoft Licensing Statement (MLS)",
+      "Microsoft",
+      "Microsoft Advanced: BYOL",
       "165"
     ],
     [
       "On Demand",
       "SOFTWARE LICENSING & CONTRACTING",
-      "Microsoft Advanced: BYOL",
+      "Microsoft Licensing Statement (MLS)",
+      "Microsoft Licensing Statement (MLS)",
       "35"
     ],
     [
       "On Demand",
       "SOFTWARE LICENSING & CONTRACTING",
-      "Adobe"
-    ],
-    [
-      "On Demand",
-      "SOFTWARE LICENSING & CONTRACTING",
+      "Adobe",
       "Adobe: Essentials & Advanced",
       "90"
     ],
     [
       "On Demand",
       "SOFTWARE LICENSING & CONTRACTING",
+      "Autodesk",
       "Autodesk"
     ],
     [
       "On Demand",
       "SOFTWARE LICENSING & CONTRACTING",
+      "DocuSign",
       "DocuSign"
     ],
     [
       "On Demand",
       "SOFTWARE LICENSING & CONTRACTING",
+      "DocuSign",
       "DocuSign Licensing Course",
       "24"
     ],
     [
       "On Demand",
       "SOFTWARE LICENSING & CONTRACTING",
-      "Oracle"
-    ],
-    [
-      "On Demand",
-      "SOFTWARE LICENSING & CONTRACTING",
+      "Oracle",
       "Oracle Licensing",
       "86"
     ],
     [
       "On Demand",
       "SOFTWARE LICENSING & CONTRACTING",
+      "Oracle",
       "Oracle: Fusion Middleware",
       "78"
     ],
     [
       "On Demand",
       "SOFTWARE LICENSING & CONTRACTING",
+      "Oracle",
       "Oracle: Java",
       "62"
     ],
     [
       "On Demand",
       "SOFTWARE LICENSING & CONTRACTING",
-      "Quest"
-    ],
-    [
-      "On Demand",
-      "SOFTWARE LICENSING & CONTRACTING",
+      "Quest",
       "Quest Licensing",
       "26"
     ],
     [
       "On Demand",
       "SOFTWARE LICENSING & CONTRACTING",
-      "Red Hat"
-    ],
-    [
-      "On Demand",
-      "SOFTWARE LICENSING & CONTRACTING",
+      "Red Hat",
       "Red Hat Enterprise Linux (RHEL)",
       "55"
     ],
     [
       "On Demand",
       "SOFTWARE LICENSING & CONTRACTING",
-      "Open Source"
-    ],
-    [
-      "On Demand",
-      "SOFTWARE LICENSING & CONTRACTING",
+      "Open Source Licensing",
       "Open Source Licensing",
       "71"
     ],
     [
       "On Demand",
       "SOFTWARE LICENSING & CONTRACTING",
-      "Open Text"
-    ],
-    [
-      "On Demand",
-      "SOFTWARE LICENSING & CONTRACTING",
+      "Open Text",
       "OpenText Essentials",
       "71"
     ],
     [
       "On Demand",
       "SOFTWARE LICENSING & CONTRACTING",
-      "Salesforce"
-    ],
-    [
-      "On Demand",
-      "SOFTWARE LICENSING & CONTRACTING",
+      "Salesforce",
       "Salesforce: Essentials",
       "120"
     ],
     [
       "On Demand",
       "SOFTWARE LICENSING & CONTRACTING",
+      "Salesforce",
       "Salesforce: Advanced",
       "140"
     ],
     [
       "On Demand",
       "SOFTWARE LICENSING & CONTRACTING",
-      "SAP"
-    ],
-    [
-      "On Demand",
-      "SOFTWARE LICENSING & CONTRACTING",
+      "SAP",
       "SAP Licensing",
       "129"
     ],
     [
       "On Demand",
       "SOFTWARE LICENSING & CONTRACTING",
+      "SAP",
       "SAP Advanced Licensing",
       "225"
     ],
     [
       "On Demand",
       "SOFTWARE LICENSING & CONTRACTING",
-      "ServiceNow"
-    ],
-    [
-      "On Demand",
-      "SOFTWARE LICENSING & CONTRACTING",
+      "ServiceNow",
       "ServiceNow Licensing: Essentials",
       "41"
     ],
     [
       "On Demand",
       "SOFTWARE LICENSING & CONTRACTING",
-      "Vmware"
-    ],
-    [
-      "On Demand",
-      "SOFTWARE LICENSING & CONTRACTING",
+      "Vmware",
       "Legacy VMware Licensing",
       "78"
     ],
     [
       "On Demand",
       "SOFTWARE LICENSING & CONTRACTING",
+      "Vmware",
       "VMware by Broadcom: Agreements & Products",
       "84"
     ],
     [
       "On Demand",
       "SOFTWARE LICENSING & CONTRACTING",
-      "Citrix"
-    ],
-    [
-      "On Demand",
-      "SOFTWARE LICENSING & CONTRACTING",
+      "Citrix",
       "Citrix - Essentials & Advanced",
       "95"
     ],
     [
       "On Demand",
       "ITAM TOOLS",
-      "Service Now"
-    ],
-    [
-      "On Demand",
-      "ITAM TOOLS",
+      "Service Now",
       "ServiceNow: Asset Management Overview",
       "55"
     ],
     [
       "On Demand",
       "ITAM TOOLS",
+      "Service Now",
       "ServiceNow: Software Asset Management",
       "42"
     ],
     [
       "On Demand",
       "ITAM TOOLS",
+      "Service Now",
       "ServiceNow: Hardware Asset Management",
       "47"
     ],
     [
       "On Demand",
       "ITAM TOOLS",
+      "Service Now",
       "ServiceNow: Cloud Cost Management",
       "47"
     ],
     [
       "On Demand",
       "ITAM TOOLS",
+      "Service Now",
       "ServiceNow SAM Pro Demo",
       "80"
     ],
@@ -433,394 +401,439 @@
       "On Demand",
       "ITAM TOOLS",
       "Flexera",
-      "1.3"
-    ],
-    [
-      "On Demand",
-      "ITAM TOOLS",
       "Flexera One IT operations",
       "367"
     ],
     [
       "On Demand",
       "ITAM TOOLS",
-      "License Dashboard"
+      "Flexera",
+      "Flexera One Ifor SaaS",
+      "60"
     ],
     [
       "On Demand",
       "ITAM TOOLS",
+      "License Dashboard",
       "License Dashboard - SAM Essentials",
       "30"
     ],
     [
       "On Demand",
       "ITAM TOOLS",
-      "Xensam"
-    ],
-    [
-      "On Demand",
-      "ITAM TOOLS",
+      "Xensam",
       "Xensam - Gaining Control Of Your IT Environment",
       "69"
     ],
     [
       "On Demand",
       "ITAM TOOLS",
-      "Snow Atlas"
-    ],
-    [
-      "On Demand",
-      "ITAM TOOLS",
+      "Snow Atlas",
       "Snow Atlas User Course",
       "300"
     ],
     [
-      "On Demand",
-      "ITAM TOOLS"
-    ],
-    [
       "EXAMS",
       "Certification and Credly Badges",
+      "Timed Exam",
       "Adobe Licensing",
       "60"
     ],
     [
       "EXAMS",
       "Certification and Credly Badges",
+      "Timed Exam",
       "Hardware Asset Management",
       "60"
     ],
     [
       "EXAMS",
       "Certification and Credly Badges",
+      "Timed Exam",
       "IBM Licensing",
       "60"
     ],
     [
       "EXAMS",
       "Certification and Credly Badges",
+      "Timed Exam",
       "Microsoft Licensing - Essentials",
       "60"
     ],
     [
       "EXAMS",
       "Certification and Credly Badges",
+      "Timed Exam",
       "Microsoft Licensing - Advanced",
       "60"
     ],
     [
       "EXAMS",
       "Certification and Credly Badges",
+      "Timed Exam",
       "Open Text Licensing",
       "60"
     ],
     [
       "EXAMS",
       "Certification and Credly Badges",
+      "Timed Exam",
       "Oracle Licensing",
       "60"
     ],
     [
       "EXAMS",
       "Certification and Credly Badges",
+      "Timed Exam",
       "PITAM",
       "60"
     ],
     [
       "EXAMS",
       "Certification and Credly Badges",
+      "Timed Exam",
       "Quest Licensing",
       "60"
     ],
     [
       "EXAMS",
       "Certification and Credly Badges",
+      "Timed Exam",
       "Salesforce Licensing",
       "60"
     ],
     [
       "EXAMS",
       "Certification and Credly Badges",
+      "Timed Exam",
       "SAP Licensing",
       "60"
     ],
     [
       "EXAMS",
       "Certification and Credly Badges",
+      "Timed Exam",
       "Legacy VMware Licensing",
       "60"
     ],
     [
       "EXAMS",
       "Certification and Credly Badges",
+      "Timed Exam",
       "ISO/IEC 19770-1 Practitioner",
       "60"
     ],
     [
       "EXAMS",
       "Certification and Credly Badges",
+      "Timed Exam",
       "Audit Defence",
       "60"
     ],
     [
       "EXAMS",
       "Certification and Credly Badges",
+      "Timed Exam",
       "NIS-2: Essentials",
       "60"
     ],
     [
       "EXAMS",
       "Certification and Credly Badges",
+      "Timed Exam",
       "ISO 27001 - Essentials",
       "60"
     ],
     [
       "EXAMS",
       "Certification and Credly Badges",
+      "Timed Exam",
       "VMware Agreements & Products",
       "60"
     ],
     [
       "LISA LIVE",
-      "Live! sessions confirmed quarterly in advance.                                                                             Hear course updates, talk with Course Leaders and have your questions answered Live!",
-      "LISA Live"
+      "LISA live session with Course Experts",
+      "Monthly 2 sessions on Average",
+      "LISA Live",
+      "60"
     ],
     [
       "LISA LIVE",
       "Live Webinar Recordings",
+      "Recorded LIVE Sessions",
       "Live Webinar Recordings"
     ],
     [
       "LISA LIVE",
       "Live Webinar Recordings",
+      "Recorded LIVE Sessions",
       "LISA Live - A review of the year in ITAM, and what lies ahead?, 9th December 2025",
       "62"
     ],
     [
       "LISA LIVE",
       "Live Webinar Recordings",
+      "Recorded LIVE Sessions",
       "LISA Live - Salesforce Licensing, 19th November 2025",
       "62"
     ],
     [
       "LISA LIVE",
       "Live Webinar Recordings",
+      "Recorded LIVE Sessions",
       "LISA Live - The NIS2 Directive is here - Is your Asset Management ready?, 12th November 2025",
       "39"
     ],
     [
       "LISA LIVE",
       "Live Webinar Recordings",
+      "Recorded LIVE Sessions",
       "Introduction to ISO 19770-1 for Practitioners Seeking Certification, 30th October 2025",
       "61"
     ],
     [
       "LISA LIVE",
       "Live Webinar Recordings",
+      "Recorded LIVE Sessions",
       "The Rise of ISO 27001: Key Insights for Today's Organisations, 1st October 2025",
       "56"
     ],
     [
       "LISA LIVE",
       "Live Webinar Recordings",
+      "Recorded LIVE Sessions",
       "ServiceNow SAM Pro, 18th September 2025",
       "66"
     ],
     [
       "LISA LIVE",
       "Live Webinar Recordings",
+      "Recorded LIVE Sessions",
       "Microsoft: Bring Your Own Licenses (BYOL), 3rd Sept 2025",
       "56"
     ],
     [
       "LISA LIVE",
       "Live Webinar Recordings",
+      "Recorded LIVE Sessions",
       "Autodesk Licensing, 9th July 2025",
       "61"
     ],
     [
       "LISA LIVE",
       "Live Webinar Recordings",
+      "Recorded LIVE Sessions",
       "Managing AI like an Asset, 25th Jun 2025",
       "55"
     ],
     [
       "LISA LIVE",
       "Live Webinar Recordings",
+      "Recorded LIVE Sessions",
       "ServiceNow Licensing, 28th May 2025",
       "62"
     ],
     [
       "LISA LIVE",
       "Live Webinar Recordings",
+      "Recorded LIVE Sessions",
       "IBM Licensing, 30th April 2025",
       "37"
     ],
     [
       "LISA LIVE",
       "Live Webinar Recordings",
+      "Recorded LIVE Sessions",
       "Microsoft Licensing Statement (MLS) Training - A Step by Step Walkthrough - 26th March 2025",
       "69"
     ],
     [
       "LISA LIVE",
       "Live Webinar Recordings",
+      "Recorded LIVE Sessions",
       "Microsoft Licensing Workshop - Unlocking Values with Microsoft SaaS",
       "57"
     ],
     [
       "LISA LIVE",
       "Live Webinar Recordings",
+      "Recorded LIVE Sessions",
       "Practical IT Asset Manager - Optimise",
       "60"
     ],
     [
       "LISA LIVE",
       "Live Webinar Recordings",
+      "Recorded LIVE Sessions",
       "Adobe Licensing Workshop",
       "43"
     ],
     [
       "LISA LIVE",
       "Live Webinar Recordings",
+      "Recorded LIVE Sessions",
       "Practical IT Asset Manager - Output",
       "43"
     ],
     [
       "LISA LIVE",
       "Live Webinar Recordings",
+      "Recorded LIVE Sessions",
       "Microsoft Licensing Workshop - Optimisation",
       "52"
     ],
     [
       "LISA LIVE",
       "Live Webinar Recordings",
+      "Recorded LIVE Sessions",
       "Practical IT Asset Manager - Operate",
       "38"
     ],
     [
       "LISA LIVE",
       "Live Webinar Recordings",
+      "Recorded LIVE Sessions",
       "Practical IT Asset Manager - Input",
       "51"
     ],
     [
       "LISA LIVE",
       "Live Webinar Recordings",
+      "Recorded LIVE Sessions",
       "Autodesk Licensing Workshop",
       "58"
     ],
     [
       "LISA LIVE",
       "Live Webinar Recordings",
+      "Recorded LIVE Sessions",
       "IBM Workshop: Tooling",
       "67"
     ],
     [
       "LISA LIVE",
       "Live Webinar Recordings",
+      "Recorded LIVE Sessions",
       "Microsoft Licensing Workshop - May 2024 Update",
       "43"
     ],
     [
       "LISA LIVE",
       "Live Webinar Recordings",
+      "Recorded LIVE Sessions",
       "Audit Defence Workshop",
       "58"
     ],
     [
       "LISA LIVE",
       "Live Webinar Recordings",
+      "Recorded LIVE Sessions",
       "Practical IT Asset Manager - Team",
       "50"
     ],
     [
       "LISA LIVE",
       "Live Webinar Recordings",
+      "Recorded LIVE Sessions",
       "Engineering Software Licensing Workshop",
       "60"
     ],
     [
       "LISA LIVE",
       "Live Webinar Recordings",
+      "Recorded LIVE Sessions",
       "Practical IT Asset Manager - Improve",
       "42"
     ],
     [
       "LISA LIVE",
       "Live Webinar Recordings",
+      "Recorded LIVE Sessions",
       "Practical IT Asset Manager - Plan",
       "55"
     ],
     [
       "LISA LIVE",
       "Live Webinar Recordings",
+      "Recorded LIVE Sessions",
       "Microsoft Licensing Workshop - Feb 2024 Update",
       "58"
     ],
     [
       "LISA LIVE",
       "Live Webinar Recordings",
+      "Recorded LIVE Sessions",
       "Unlock the Power of ServiceNow - Asset Management",
       "90"
     ],
     [
       "LISA LIVE",
       "Live Webinar Recordings",
+      "Recorded LIVE Sessions",
       "Practical IT Asset Manager - Authority",
       "55"
     ],
     [
       "LISA LIVE",
       "Live Webinar Recordings",
+      "Recorded LIVE Sessions",
       "Meet the Trainer: IBM",
       "49"
     ],
     [
       "LISA LIVE",
       "Live Webinar Recordings",
+      "Recorded LIVE Sessions",
       "Oracle Licensing Java",
       "66"
     ],
     [
       "LISA LIVE",
       "Live Webinar Recordings",
+      "Recorded LIVE Sessions",
       "SAP Cloud Licensing",
       "57"
     ],
     [
       "LISA LIVE",
       "Live Webinar Recordings",
+      "Recorded LIVE Sessions",
       "Salesforce Licensing",
       "27"
     ],
     [
       "LISA LIVE",
       "Live Webinar Recordings",
+      "Recorded LIVE Sessions",
       "Autodesk Licensing",
       "52"
     ],
     [
       "LISA LIVE",
       "Live Webinar Recordings",
+      "Recorded LIVE Sessions",
       "An Introduction to Software Licensing",
       "59"
     ],
     [
       "LISA LIVE",
       "Live Webinar Recordings",
+      "Recorded LIVE Sessions",
       "Red Hat Licensing Workshop",
       "63"
     ],
     [
       "LISA LIVE",
       "Live Webinar Recordings",
+      "Recorded LIVE Sessions",
       "Microsoft Licensing Workshop - July 2023 Update",
       "57"
     ],
     [
       "LISA LIVE",
       "Live Webinar Recordings",
+      "Recorded LIVE Sessions",
       "SAP Licensing Workshop",
       "43"
     ]

@@ -50,22 +50,34 @@ function buildCourseChunks(rows) {
   const header = rows[0].map((h) => normaliseWhitespace(String(h || "")));
   const colDelivery = header.findIndex((h) => /delivery/i.test(h));
   const colCategory = header.findIndex((h) => /category/i.test(h));
+  const colSubCategory = header.findIndex((h) => /sub category/i.test(h));
   const colDetails = header.findIndex((h) => /course details/i.test(h));
   const colMinutes = header.findIndex((h) => /minutes/i.test(h));
 
   const groups = new Map();
+  let lastDelivery = "";
+  let lastCategory = "";
+  let lastSubCategory = "";
 
   for (const row of rows.slice(1)) {
-    const delivery = normaliseWhitespace(String(row[colDelivery] || ""));
-    const category = normaliseWhitespace(String(row[colCategory] || ""));
+    const rawDelivery = normaliseWhitespace(String(row[colDelivery] || ""));
+    const rawCategory = normaliseWhitespace(String(row[colCategory] || ""));
+    const rawSubCategory = normaliseWhitespace(String(row[colSubCategory] || ""));
+    const delivery = rawDelivery || lastDelivery;
+    const category = rawCategory || lastCategory;
+    const subCategory = rawSubCategory || lastSubCategory;
     const course = normaliseWhitespace(String(row[colDetails] || ""));
     const minutes = normaliseWhitespace(String(row[colMinutes] || ""));
 
+    if (rawDelivery) lastDelivery = rawDelivery;
+    if (rawCategory) lastCategory = rawCategory;
+    if (rawSubCategory) lastSubCategory = rawSubCategory;
+
     if (!course) continue;
 
-    const key = `${delivery} | ${category}`;
+    const key = `${delivery} | ${category} | ${subCategory}`;
     if (!groups.has(key)) {
-      groups.set(key, { delivery, category, entries: [] });
+      groups.set(key, { delivery, category, subCategory, entries: [] });
     }
 
     groups.get(key).entries.push({ course, minutes });
@@ -73,7 +85,7 @@ function buildCourseChunks(rows) {
 
   const chunks = [];
   for (const group of groups.values()) {
-    const headerLine = `Delivery type: ${group.delivery || "Unknown"}. Category: ${group.category || "Unknown"}.`;
+    const headerLine = `Delivery type: ${group.delivery || "Unknown"}. Category: ${group.category || "Unknown"}. Sub category: ${group.subCategory || "General"}.`;
     let body = headerLine;
 
     for (const item of group.entries) {
