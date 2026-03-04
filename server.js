@@ -49,6 +49,28 @@ const chunkVocabulary = chunks.map((chunk) => {
   };
 });
 
+const COURSE_QUERY_STOPWORDS = new Set([
+  "all",
+  "any",
+  "course",
+  "courses",
+  "list",
+  "show",
+  "available",
+  "training",
+  "track",
+  "tracks",
+  "please",
+  "give",
+  "tell",
+  "about",
+  "in",
+  "for",
+  "under",
+  "on",
+  "the"
+]);
+
 function tokenise(text) {
   return text
     .toLowerCase()
@@ -133,20 +155,134 @@ function flattenCourseRows(book) {
     .filter((r) => r.course);
 }
 
+function normaliseText(value) {
+  return String(value || "")
+    .toLowerCase()
+    .replace(/[^a-z0-9\s]/g, " ")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
+const knownCourseTracks = buildKnownCourseTracks(courseRows);
+
+function buildKnownCourseTracks(rows) {
+  const seen = new Set();
+  const tracks = [];
+
+  for (const row of rows) {
+    for (const label of [row.subCategory, row.category]) {
+      const raw = String(label || "").trim();
+      if (!raw) continue;
+      const norm = normaliseText(raw);
+      if (!norm || seen.has(norm)) continue;
+      seen.add(norm);
+      tracks.push({ raw, norm });
+    }
+  }
+
+  return tracks.sort((a, b) => b.norm.length - a.norm.length);
+}
+
+function extractRequestedTrack(query) {
+  const q = String(query || "").trim();
+  const lowerQ = q.toLowerCase();
+  const patterns = [
+    /all\s+courses\s+(?:in|for|under)\s+([a-z0-9/&+\-\s]+)/i,
+    /courses\s+(?:in|for|under)\s+([a-z0-9/&+\-\s]+)/i,
+    /(?:show|list)\s+me\s+(?:all\s+)?([a-z0-9/&+\-\s]+)\s+courses/i
+  ];
+
+  let candidate = "";
+  for (const pattern of patterns) {
+    const match = lowerQ.match(pattern);
+    if (match?.[1]) {
+      candidate = match[1].trim();
+      break;
+    }
+  }
+
+  if (!candidate) {
+    for (const track of knownCourseTracks) {
+      const escaped = track.norm.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+      const re = new RegExp(`\\b${escaped}\\b`, "i");
+      if (re.test(normaliseText(q))) {
+        return track;
+      }
+    }
+    return null;
+  }
+
+  const normCandidate = normaliseText(candidate);
+  if (!normCandidate) return null;
+
+  for (const track of knownCourseTracks) {
+    if (track.norm === normCandidate) return track;
+  }
+
+  for (const track of knownCourseTracks) {
+    if (track.norm.includes(normCandidate) || normCandidate.includes(track.norm)) {
+      return track;
+    }
+  }
+
+  return null;
+}
+
 function matchCourses(query, limit = 20) {
-  const q = query.toLowerCase();
-  const tokens = q.split(/[^a-z0-9]+/).filter((t) => t.length > 2);
+  const requestedTrack = extractRequestedTrack(query);
+  if (requestedTrack) {
+    const exactSubRows = courseRows
+      .map((row) => {
+        const sub = normaliseText(row.subCategory);
+        if (sub !== requestedTrack.norm) return null;
+        return { ...row, score: 20 };
+      })
+      .filter(Boolean);
+
+    if (exactSubRows.length > 0) {
+      return exactSubRows.slice(0, limit);
+    }
+
+    return courseRows
+      .map((row) => {
+        const sub = normaliseText(row.subCategory);
+        const cat = normaliseText(row.category);
+        const delivery = normaliseText(row.delivery);
+        const isTrackMatch =
+          sub.includes(requestedTrack.norm) ||
+          cat === requestedTrack.norm ||
+          cat.includes(requestedTrack.norm) ||
+          delivery === requestedTrack.norm;
+
+        if (!isTrackMatch) return null;
+
+        const score = 10;
+        return { ...row, score };
+      })
+      .filter(Boolean)
+      .sort((a, b) => b.score - a.score)
+      .slice(0, limit);
+  }
+
+  const tokens = tokenise(query).filter((t) => !COURSE_QUERY_STOPWORDS.has(t));
+  if (!tokens.length) return [];
   const matched = [];
 
   for (const row of courseRows) {
-    const hay = `${row.delivery} ${row.category} ${row.subCategory} ${row.course}`.toLowerCase();
+    const hayCourse = normaliseText(row.course);
+    const haySub = normaliseText(row.subCategory);
+    const hayCategory = normaliseText(row.category);
+    const hayDelivery = normaliseText(row.delivery);
     let score = 0;
 
     for (const token of tokens) {
-      if (hay.includes(token)) score += 1;
+      if (haySub.includes(token)) score += 3;
+      if (hayCategory.includes(token)) score += 2;
+      if (hayDelivery.includes(token)) score += 1;
+      if (hayCourse.includes(token)) score += 1;
     }
 
-    if (score > 0) {
+    if (score >= 2) {
       matched.push({ ...row, score });
     }
   }
