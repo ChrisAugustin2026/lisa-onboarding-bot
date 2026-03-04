@@ -298,7 +298,7 @@ function matchCourses(query, limit = 20) {
 }
 
 function isCourseListIntent(query) {
-  return /(course|courses|list|show me|what.*available|microsoft|ibm|oracle|sap|adobe|vmware|salesforce|opentext|quest|servicenow|red hat|pitam|finops|iso|exam)/i.test(query);
+  return /(all\s+courses|show me.*courses|list.*courses|what.*courses|which.*courses|available.*courses|courses\s+in|courses\s+for|courses\s+under|microsoft|ibm|oracle|sap|adobe|vmware|salesforce|opentext|quest|servicenow|red hat|pitam)/i.test(query);
 }
 
 function isCatalogueStructureIntent(query) {
@@ -323,6 +323,25 @@ function buildReturnCourseAnswer(message) {
 
   lines.push("Are you seeing the Courses button on your screen?");
   return lines.join("\n");
+}
+
+function isCatalogueAreaStatement(query) {
+  const q = normaliseText(query);
+  const hasCatalogue = q.includes("catalogue") || q.includes("catalog") || q.includes("catalgue");
+  const hasOnDemand = q.includes("on demand");
+  const hasLive = q.includes("live");
+  const hasExams = q.includes("exam");
+  const hasAllAreas = hasOnDemand && hasLive && hasExams;
+  const isRequestingCourseList = /(show|list|which|what|all)\s+.*courses/.test(q);
+  return (hasCatalogue && hasAllAreas && !isRequestingCourseList) || /after\s+catalogue/.test(q);
+}
+
+function buildCatalogueAreaAcknowledgement() {
+  return [
+    "Exactly right: after Catalogue you will see 3 areas: On Demand, Live Sessions, and Exams.",
+    "Step 1: Click On Demand first for your onboarding path.",
+    "Are you able to open On Demand now?"
+  ].join("\n");
 }
 
 function isYesIntent(message) {
@@ -352,10 +371,33 @@ function findLastMeaningfulUserMessage(history) {
   return "";
 }
 
-function inferChoicesFromIntent(lastUserMessage) {
-  const text = normaliseText(lastUserMessage);
+function findLastAssistantMessage(history) {
+  const safeHistory = Array.isArray(history) ? history : [];
+  for (let i = safeHistory.length - 1; i >= 0; i -= 1) {
+    const item = safeHistory[i];
+    if (!item || item.role !== "assistant") continue;
+    const content = String(item.content || "").trim();
+    if (!content) continue;
+    return content;
+  }
+  return "";
+}
 
-  if (/(enrol|enroll|start|first course|onboard|walkthrough|step)/i.test(text)) {
+function inferChoicesFromIntent(lastUserMessage, lastAssistantMessage = "") {
+  const text = normaliseText(lastUserMessage);
+  const assistantText = normaliseText(lastAssistantMessage);
+
+  if (/(catalogue|catalog|on demand|live sessions|live|exams)/i.test(text) ||
+    /(catalogue|catalog|on demand|live sessions|live|exams)/i.test(assistantText)) {
+    return [
+      "Go to On Demand and continue onboarding",
+      "Open Live Sessions",
+      "Open Exams"
+    ];
+  }
+
+  if (/(enrol|enroll|start|first course|onboard|walkthrough|step)/i.test(text) ||
+    /(enrol|enroll|start|first course|onboard|walkthrough|step)/i.test(assistantText)) {
     return [
       "Repeat the current step in simpler words",
       "Restart from step 1 (Catalogue -> On Demand)",
@@ -388,7 +430,8 @@ function inferChoicesFromIntent(lastUserMessage) {
 
 function buildNoClarification(history) {
   const lastUserMessage = findLastMeaningfulUserMessage(history);
-  const options = inferChoicesFromIntent(lastUserMessage).slice(0, 3);
+  const lastAssistantMessage = findLastAssistantMessage(history);
+  const options = inferChoicesFromIntent(lastUserMessage, lastAssistantMessage).slice(0, 3);
   const numbered = options.map((option, index) => `${index + 1}. ${option}`).join("\n");
   return [
     "No problem. Which direction should we take next?",
@@ -568,6 +611,13 @@ app.post("/api/chat", async (req, res) => {
       return res.json({
         answer: buildReturnCourseAnswer(message),
         sources: [{ source: "updated_transcript", hint: "go_to_course_top_right" }]
+      });
+    }
+
+    if (isCatalogueAreaStatement(message)) {
+      return res.json({
+        answer: buildCatalogueAreaAcknowledgement(),
+        sources: [{ source: "updated_transcript", hint: "catalogue_three_areas" }]
       });
     }
 
