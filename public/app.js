@@ -1,6 +1,9 @@
 const chat = document.getElementById("chat");
 const form = document.getElementById("chat-form");
 const messageInput = document.getElementById("message");
+const sendButton = form.querySelector('button[type="submit"]');
+const quickYes = document.getElementById("quick-yes");
+const quickNo = document.getElementById("quick-no");
 
 const starterQuestions = [
   "Give me a quick platform overview",
@@ -20,6 +23,44 @@ function addMessage(role, text) {
 
 function pushHistory(role, content) {
   history.push({ role, content });
+}
+
+function setInputDisabled(disabled) {
+  sendButton.disabled = disabled;
+  quickYes.disabled = disabled;
+  quickNo.disabled = disabled;
+}
+
+async function sendMessage(message) {
+  const cleanMessage = String(message || "").trim();
+  if (!cleanMessage) return;
+
+  addMessage("user", cleanMessage);
+  pushHistory("user", cleanMessage);
+  setInputDisabled(true);
+
+  try {
+    const response = await fetch("/api/chat", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ message: cleanMessage, history: history.slice(-12) })
+    });
+
+    const payload = await response.json();
+    if (!response.ok) {
+      throw new Error(payload.error || "Request failed");
+    }
+
+    addMessage("bot", payload.answer);
+    pushHistory("assistant", payload.answer);
+  } catch (error) {
+    const fallback = `${error.message}. You can also contact chris@lisa.training or support@lisa.training.`;
+    addMessage("bot", fallback);
+    pushHistory("assistant", fallback);
+  } finally {
+    setInputDisabled(false);
+    messageInput.focus();
+  }
 }
 
 function addStarterQuestions() {
@@ -54,37 +95,15 @@ addStarterQuestions();
 
 form.addEventListener("submit", async (event) => {
   event.preventDefault();
-
   const message = messageInput.value.trim();
-  if (!message) return;
-
-  addMessage("user", message);
-  pushHistory("user", message);
   messageInput.value = "";
+  await sendMessage(message);
+});
 
-  const button = form.querySelector("button");
-  button.disabled = true;
+quickYes.addEventListener("click", async () => {
+  await sendMessage("Yes");
+});
 
-  try {
-    const response = await fetch("/api/chat", {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ message, history: history.slice(-12) })
-    });
-
-    const payload = await response.json();
-    if (!response.ok) {
-      throw new Error(payload.error || "Request failed");
-    }
-
-    addMessage("bot", payload.answer);
-    pushHistory("assistant", payload.answer);
-  } catch (error) {
-    const fallback = `${error.message}. You can also contact chris@lisa.training or support@lisa.training.`;
-    addMessage("bot", fallback);
-    pushHistory("assistant", fallback);
-  } finally {
-    button.disabled = false;
-    messageInput.focus();
-  }
+quickNo.addEventListener("click", async () => {
+  await sendMessage("No");
 });
