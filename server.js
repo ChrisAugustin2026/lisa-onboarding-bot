@@ -298,6 +298,78 @@ function isCatalogueIntent(query) {
   return /(catalogue|catalog|on demand categories|training categories|sections|browse)/i.test(query);
 }
 
+function isYesIntent(message) {
+  const value = normaliseText(message);
+  return value === "yes" || value === "yep" || value === "yeah" || value === "ok" || value === "done";
+}
+
+function isNoIntent(message) {
+  const value = normaliseText(message);
+  return value === "no" ||
+    value === "nope" ||
+    value === "not yet" ||
+    value === "didn t work" ||
+    value === "did not work";
+}
+
+function findLastMeaningfulUserMessage(history) {
+  const safeHistory = Array.isArray(history) ? history : [];
+  for (let i = safeHistory.length - 1; i >= 0; i -= 1) {
+    const item = safeHistory[i];
+    if (!item || item.role !== "user") continue;
+    const content = String(item.content || "").trim();
+    if (!content) continue;
+    if (isYesIntent(content) || isNoIntent(content)) continue;
+    return content;
+  }
+  return "";
+}
+
+function inferChoicesFromIntent(lastUserMessage) {
+  const text = normaliseText(lastUserMessage);
+
+  if (/(enrol|enroll|start|first course|onboard|walkthrough|step)/i.test(text)) {
+    return [
+      "Repeat the current step in simpler words",
+      "Restart from step 1 (Catalogue -> On Demand)",
+      "Show where enrolled courses appear after enrolment"
+    ];
+  }
+
+  if (/(course|courses|microsoft|ibm|oracle|sap|adobe|salesforce|vmware|servicenow|pitam|exam|track)/i.test(text)) {
+    return [
+      "Show courses for one sub-category only (for example Microsoft)",
+      "Show all available sub-categories first",
+      "Show the first 10 courses only"
+    ];
+  }
+
+  if (/(live|session|calendar|event)/i.test(text)) {
+    return [
+      "Show where to find live sessions",
+      "Explain how to register for a live session",
+      "Explain what to do if no sessions are visible"
+    ];
+  }
+
+  return [
+    "Rephrase the last step in simpler terms",
+    "Give me a short platform overview",
+    "Help me find a specific course track"
+  ];
+}
+
+function buildNoClarification(history) {
+  const lastUserMessage = findLastMeaningfulUserMessage(history);
+  const options = inferChoicesFromIntent(lastUserMessage).slice(0, 3);
+  const numbered = options.map((option, index) => `${index + 1}. ${option}`).join("\n");
+  return [
+    "No problem. Which direction should we take next?",
+    numbered,
+    "If none of these fit, type what you want and I will adapt."
+  ].join("\n");
+}
+
 function buildCatalogueSummary() {
   const grouped = new Map();
 
@@ -382,6 +454,13 @@ app.post("/api/chat", async (req, res) => {
 
     if (!message) {
       return res.status(400).json({ error: "Message is required." });
+    }
+
+    if (isNoIntent(message)) {
+      return res.json({
+        answer: buildNoClarification(history),
+        sources: []
+      });
     }
 
     if (isCatalogueIntent(message) && courseRows.length > 0) {
