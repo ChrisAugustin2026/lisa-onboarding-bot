@@ -358,8 +358,69 @@ function formatOnboardingStep(stepNumber) {
   return `${onboardingStepText(stepNumber)}\n\n${prompt}`;
 }
 
-function isOnboardingStartIntent(query) {
-  return /(how do i enrol|how do i enroll|first course|new user|new to|where do i start|step by step|walk me through|guide me|onboarding)/i.test(query);
+function isFirstCourseEnrolIntent(query) {
+  return /(guide me to enrol on my first course|guide me to enroll on my first course|how do i enrol on my first course|how do i enroll on my first course|first course.*enrol|first course.*enroll|enrol.*first course|enroll.*first course)/i.test(query);
+}
+
+function isNewItamSamStartIntent(query) {
+  return /(new to itam|new to sam|new to itam and sam|where should i start.*itam|where should i start.*sam|i am new to itam|i am new to sam)/i.test(query);
+}
+
+function buildNewItamSamStartAnswer() {
+  const focusCategories = [
+    "ITAM BEST PRACTICES & DISCIPLINES",
+    "SOFTWARE LICENSING & CONTRACTING",
+    "CONCEPTS IMPACTING ITAM"
+  ];
+
+  const byCategory = new Map();
+  for (const row of courseRows) {
+    const key = String(row.category || "").trim();
+    if (!focusCategories.includes(key)) continue;
+    if (!byCategory.has(key)) byCategory.set(key, new Map());
+    const sub = row.subCategory || "General";
+    if (!byCategory.get(key).has(sub)) byCategory.get(key).set(sub, []);
+    byCategory.get(key).get(sub).push(row.course);
+  }
+
+  const lines = [
+    "Great place to start. If you are new to ITAM and SAM, I would begin with three learning lanes:",
+    "",
+    "1) ITAM Best Practices & Disciplines",
+    "Start with Practical IT Asset Manager (PITAM) and ITAM 101 to build core foundations.",
+    "",
+    "2) Licensing & Contracting",
+    "Then move into publisher-focused areas like Microsoft, IBM, Oracle, SAP, and ServiceNow Licensing.",
+    "",
+    "3) Concepts",
+    "After that, add strategic topics like FinOps, ITAM for SaaS, ITAM for IaaS, and Sustainable IT."
+  ];
+
+  const examples = [];
+  const categoryExamples = [
+    "ITAM BEST PRACTICES & DISCIPLINES",
+    "SOFTWARE LICENSING & CONTRACTING",
+    "CONCEPTS IMPACTING ITAM"
+  ];
+
+  for (const rawCategory of categoryExamples) {
+    const mapped = CATEGORY_LABEL_MAP[rawCategory] || rawCategory;
+    const subMap = byCategory.get(rawCategory);
+    if (!subMap) continue;
+    const topSubs = Array.from(subMap.keys()).slice(0, 3);
+    if (!topSubs.length) continue;
+    examples.push(`- ${mapped}: ${topSubs.join(", ")}`);
+  }
+
+  if (examples.length) {
+    lines.push("");
+    lines.push("Sub-categories you can pick from now:");
+    lines.push(...examples);
+  }
+
+  lines.push("");
+  lines.push("If you want, tell me one sub-category and I will suggest the first 2-3 courses to take.");
+  return lines.join("\n");
 }
 
 function detectNextOnboardingStepFromAssistant(lastAssistantMessage) {
@@ -664,7 +725,14 @@ app.post("/api/chat", async (req, res) => {
       return res.status(400).json({ error: "Message is required." });
     }
 
-    if (isOnboardingStartIntent(message)) {
+    if (isNewItamSamStartIntent(message)) {
+      return res.json({
+        answer: buildNewItamSamStartAnswer(),
+        sources: [{ source: "updated_transcript", hint: "itam_sam_start_free_flow" }]
+      });
+    }
+
+    if (isFirstCourseEnrolIntent(message)) {
       return res.json({
         answer: formatOnboardingStep(1),
         sources: [{ source: "updated_transcript", hint: "deterministic_onboarding_flow" }]
