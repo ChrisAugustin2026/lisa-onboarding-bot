@@ -325,6 +325,60 @@ function buildReturnCourseAnswer(message) {
   return lines.join("\n");
 }
 
+const ONBOARDING_CONFIRMATIONS = [
+  "Ready for the next step?",
+  "Did you manage to do that on the platform?",
+  "Let me know once you've clicked that.",
+  "Are you seeing it on your screen?",
+  "Did that work on your side?",
+  "Perfect - want to keep going?"
+];
+
+function onboardingStepText(stepNumber) {
+  switch (stepNumber) {
+    case 1:
+      return "Step 1: Click the Catalogue tab from the top navigation.";
+    case 2:
+      return "Step 2: In Catalogue, you should see 3 tiles: On Demand, Live Sessions, and Exams. Click On Demand.";
+    case 3:
+      return "Step 3: Inside On Demand, open ITAM Best Practices & Disciplines.";
+    case 4:
+      return "Step 4: Open Practical IT Asset Manager (PITAM), then select PITAM: Foundation.";
+    case 5:
+      return "Step 5: Click Enrol on that course page.";
+    case 6:
+      return "Step 6: On your next visit, use the Courses button on the top right corner and click Go to Course to continue.";
+    default:
+      return "You are all set. If you want, I can guide you through a specific track next.";
+  }
+}
+
+function formatOnboardingStep(stepNumber) {
+  const prompt = ONBOARDING_CONFIRMATIONS[(stepNumber - 1) % ONBOARDING_CONFIRMATIONS.length];
+  return `${onboardingStepText(stepNumber)}\n\n${prompt}`;
+}
+
+function isOnboardingStartIntent(query) {
+  return /(how do i enrol|how do i enroll|first course|new user|new to|where do i start|step by step|walk me through|guide me|onboarding)/i.test(query);
+}
+
+function detectNextOnboardingStepFromAssistant(lastAssistantMessage) {
+  const text = normaliseText(lastAssistantMessage);
+  if (!text) return null;
+  if (text.includes("catalogue tab") || text.includes("catalog tab")) return 2;
+  if (text.includes("on demand") && text.includes("live") && text.includes("exam")) return 3;
+  if (text.includes("best practices")) return 4;
+  if (text.includes("pitam") && text.includes("foundation")) return 5;
+  if (text.includes("click enrol") || text.includes("click enroll")) return 6;
+  if (text.includes("step 6")) return 7;
+  if (text.includes("step 5")) return 6;
+  if (text.includes("step 4")) return 5;
+  if (text.includes("step 3")) return 4;
+  if (text.includes("step 2")) return 3;
+  if (text.includes("step 1")) return 2;
+  return null;
+}
+
 function isCatalogueAreaStatement(query) {
   const q = normaliseText(query);
   const hasCatalogue = q.includes("catalogue") || q.includes("catalog") || q.includes("catalgue");
@@ -438,6 +492,16 @@ function buildNoClarification(history) {
     numbered,
     "If none of these fit, type what you want and I will adapt."
   ].join("\n");
+}
+
+function buildOnboardingProgressAnswer(history) {
+  const lastAssistantMessage = findLastAssistantMessage(history);
+  const nextStep = detectNextOnboardingStepFromAssistant(lastAssistantMessage);
+  if (!nextStep) return null;
+  return {
+    answer: formatOnboardingStep(nextStep),
+    sources: [{ source: "updated_transcript", hint: "deterministic_onboarding_flow" }]
+  };
 }
 
 function buildCatalogueSummary() {
@@ -598,6 +662,18 @@ app.post("/api/chat", async (req, res) => {
 
     if (!message) {
       return res.status(400).json({ error: "Message is required." });
+    }
+
+    if (isOnboardingStartIntent(message)) {
+      return res.json({
+        answer: formatOnboardingStep(1),
+        sources: [{ source: "updated_transcript", hint: "deterministic_onboarding_flow" }]
+      });
+    }
+
+    if (isYesIntent(message)) {
+      const progression = buildOnboardingProgressAnswer(history);
+      if (progression) return res.json(progression);
     }
 
     if (isNoIntent(message)) {
