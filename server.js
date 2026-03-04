@@ -294,8 +294,28 @@ function isCourseListIntent(query) {
   return /(course|courses|list|show me|what.*available|microsoft|ibm|oracle|sap|adobe|vmware|salesforce|opentext|quest|servicenow|red hat|pitam|finops|iso|exam)/i.test(query);
 }
 
-function isCatalogueIntent(query) {
-  return /(catalogue|catalog|on demand categories|training categories|sections|browse)/i.test(query);
+function isCatalogueStructureIntent(query) {
+  return /(catalogue structure|catalog structure|catalogue categories|catalog categories|training categories|list.*categories|what.*categories|show.*categories|show.*catalogue|show.*catalog|browse categories|available sub categories|available categories)/i.test(query);
+}
+
+function isReturnCourseIntent(query) {
+  return /(come back|return|resume|already enrolled|enrolled|go to course|enrol button|enroll button|where.*course.*again|access.*again|courses tab|course button|(catalogue|catalog).*(access|enrol|enroll|go to course|courses tab|come back|return)|access.*(catalogue|catalog))/i.test(query);
+}
+
+function buildReturnCourseAnswer(message) {
+  const asksCatalogueAccess = /(catalogue|catalog).*(access|again|return|come back)|access.*(catalogue|catalog)/i.test(message);
+  const lines = [
+    "Step 1: Click the Courses button on the top right corner. Your enrolled courses are listed there, and you can continue from that page."
+  ];
+
+  if (asksCatalogueAccess) {
+    lines.push("Yes, you can also open it via Catalogue, but for a course you already enrolled in the button changes to \"Go to Course\" (top right) instead of Enrol.");
+  } else {
+    lines.push("If you open the same course from Catalogue, you should see \"Go to Course\" (top right) rather than Enrol.");
+  }
+
+  lines.push("Are you seeing the Courses button on your screen?");
+  return lines.join("\n");
 }
 
 function isYesIntent(message) {
@@ -463,7 +483,14 @@ app.post("/api/chat", async (req, res) => {
       });
     }
 
-    if (isCatalogueIntent(message) && courseRows.length > 0) {
+    if (isReturnCourseIntent(message)) {
+      return res.json({
+        answer: buildReturnCourseAnswer(message),
+        sources: [{ source: "updated_transcript", hint: "go_to_course_top_right" }]
+      });
+    }
+
+    if (isCatalogueStructureIntent(message) && courseRows.length > 0) {
       return res.json({
         answer: buildCatalogueSummary(),
         sources: [{ source: "lms_course_sheet", count: courseRows.length }]
