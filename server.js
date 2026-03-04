@@ -71,6 +71,13 @@ const COURSE_QUERY_STOPWORDS = new Set([
   "the"
 ]);
 
+const CATEGORY_LABEL_MAP = {
+  "ITAM BEST PRACTICES & DISCIPLINES": "ITAM Best Practices & Disciplines",
+  "SOFTWARE LICENSING & CONTRACTING": "Licensing & Contracting",
+  "ITAM TOOLS": "Tools",
+  "CONCEPTS IMPACTING ITAM": "Concepts"
+};
+
 function tokenise(text) {
   return text
     .toLowerCase()
@@ -391,29 +398,102 @@ function buildNoClarification(history) {
 }
 
 function buildCatalogueSummary() {
+  const onDemandLines = [];
   const grouped = new Map();
 
   for (const row of courseRows) {
-    const delivery = row.delivery || "Unknown";
-    const category = row.category || "Unknown";
+    const delivery = row.delivery || "On Demand";
+    const category = CATEGORY_LABEL_MAP[row.category] || row.category || "Unknown";
     const subCategory = row.subCategory || "General";
     if (!grouped.has(delivery)) grouped.set(delivery, new Map());
     if (!grouped.get(delivery).has(category)) grouped.get(delivery).set(category, new Set());
     grouped.get(delivery).get(category).add(subCategory);
   }
 
-  const lines = ["Here is the catalogue structure from the latest course sheet:"];
-  for (const [delivery, categories] of grouped.entries()) {
-    lines.push(`- ${delivery}`);
-    for (const [category, subs] of categories.entries()) {
-      const subList = Array.from(subs).sort().join(", ");
-      lines.push(`- ${category}: ${subList}`);
-    }
+  const onDemandGroups = grouped.get("On Demand") || new Map();
+  for (const [category, subs] of onDemandGroups.entries()) {
+    const subList = Array.from(subs).sort().join(", ");
+    onDemandLines.push(`- ${category}: ${subList}`);
+  }
+
+  const lines = [
+    "Catalogue has 3 major areas:",
+    "1) On Demand",
+    "2) Live Sessions",
+    "3) Exams",
+    "",
+    "Inside On Demand, the 4 main categories are:",
+    "- ITAM Best Practices & Disciplines",
+    "- Licensing & Contracting",
+    "- Tools",
+    "- Concepts",
+    "",
+    "Sub-categories currently available in the LMS sheet:"
+  ];
+
+  if (onDemandLines.length > 0) {
+    lines.push(...onDemandLines);
+  } else {
+    lines.push("- No On Demand category rows found in the current spreadsheet.");
   }
 
   lines.push("");
-  lines.push("If you want, ask for a specific track such as Microsoft, IBM, PITAM, or Exams.");
+  lines.push("Ask me for one track (for example Microsoft, IBM, Oracle) and I will list exact courses from the sheet.");
   return lines.join("\n");
+}
+
+function buildNoCourseMatchAnswer() {
+  const preferred = ["Microsoft", "IBM", "Oracle"];
+  const lines = [
+    "I can only list courses that exist in the LMS course sheet, and I could not find a clear track in your request.",
+    "Pick one option:",
+    ...preferred.map((name, index) => `${index + 1}. ${name}`),
+    "If it is not in these options, type the exact sub-category name and I will filter to it."
+  ];
+  return lines.join("\n");
+}
+
+function buildCourseListAnswer(matchedCourses) {
+  const lines = matchedCourses.map((c) =>
+    c.minutes
+      ? `- ${c.course} (${c.delivery}, ${c.category}, ${c.subCategory || "General"}, ${c.minutes} minutes)`
+      : `- ${c.course} (${c.delivery}, ${c.category}, ${c.subCategory || "General"})`
+  );
+
+  const maxLines = 15;
+  const shown = lines.slice(0, maxLines);
+  const more = lines.length - shown.length;
+  return [
+    "Here are the matching courses from the LMS course sheet:",
+    ...shown,
+    more > 0 ? `- ...and ${more} more.` : ""
+  ]
+    .filter(Boolean)
+    .join("\n");
+}
+
+function isLikelyCourseRequestWithoutMatch(query) {
+  return /(course|courses|training|track|list)/i.test(query);
+}
+
+function shouldBypassCatalogueStructure(query) {
+  return /(can i|should i|how do i|how to|come back|return|access again|go to course|enrol button|enroll button)/i.test(query);
+}
+
+function isCatalogueStructureRequest(query) {
+  return isCatalogueStructureIntent(query) && !shouldBypassCatalogueStructure(query);
+}
+
+function hasNonStructuredCourseNames(text, matchedCourses) {
+  if (!text || !matchedCourses.length) return false;
+  const normalizedAnswer = normaliseText(text);
+  for (const course of matchedCourses) {
+    const c = normaliseText(course.course);
+    if (c && normalizedAnswer.includes(c)) {
+      return false;
+    }
+  }
+  return /(sam fundamentals|software licensing basics|vendor management in itam|cloud asset management essentials)/i.test(text);
 }
 
 const systemPrompt = `
@@ -439,6 +519,7 @@ Knowledge and fallback rules:
 - Prefer guidance from source 'updated_transcript' whenever relevant context exists.
 - Use source 'fallback_transcript' only when needed because updated context is missing.
 - You may also use course and catalogue context for course discovery questions.
+- Never invent course names. If a requested course list is not in the LMS course sheet context, say you cannot find it and ask for a sub-category.
 
 Operational constraints:
 - Keep guidance practical and concise.
@@ -490,35 +571,24 @@ app.post("/api/chat", async (req, res) => {
       });
     }
 
-    if (isCatalogueStructureIntent(message) && courseRows.length > 0) {
+    if (isCatalogueStructureRequest(message) && courseRows.length > 0) {
       return res.json({
         answer: buildCatalogueSummary(),
         sources: [{ source: "lms_course_sheet", count: courseRows.length }]
       });
     }
 
-    const matchedCourses = matchCourses(message);
-    if (isCourseListIntent(message) && matchedCourses.length > 0) {
-      const lines = matchedCourses.map((c) =>
-        c.minutes
-          ? `- ${c.course} (${c.delivery}, ${c.category}, ${c.subCategory || "General"}, ${c.minutes} minutes)`
-          : `- ${c.course} (${c.delivery}, ${c.category}, ${c.subCategory || "General"})`
-      );
-
-      const maxLines = 15;
-      const shown = lines.slice(0, maxLines);
-      const more = lines.length - shown.length;
-      const answer = [
-        "Here are the matching courses from the LMS course sheet:",
-        ...shown,
-        more > 0 ? `- ...and ${more} more.` : ""
-      ]
-        .filter(Boolean)
-        .join("\n");
-
+    if (isCourseListIntent(message)) {
+      const matchedCourses = matchCourses(message);
+      if (matchedCourses.length > 0) {
+        return res.json({
+          answer: buildCourseListAnswer(matchedCourses),
+          sources: [{ source: "lms_course_sheet", count: matchedCourses.length }]
+        });
+      }
       return res.json({
-        answer,
-        sources: [{ source: "lms_course_sheet", count: matchedCourses.length }]
+        answer: buildNoCourseMatchAnswer(),
+        sources: [{ source: "lms_course_sheet", count: 0 }]
       });
     }
 
@@ -549,6 +619,13 @@ app.post("/api/chat", async (req, res) => {
 
     const answer = completion.output_text?.trim() ||
       "I could not generate a response just now. Please try again, or contact chris@lisa.training or support@lisa.training.";
+
+    if (isLikelyCourseRequestWithoutMatch(message) && hasNonStructuredCourseNames(answer, [])) {
+      return res.json({
+        answer: buildNoCourseMatchAnswer(),
+        sources: [{ source: "lms_course_sheet", count: 0 }]
+      });
+    }
 
     return res.json({
       answer,
