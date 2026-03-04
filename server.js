@@ -32,6 +32,13 @@ const courseBook = fs.existsSync(coursesPath)
   : {};
 const courseRows = flattenCourseRows(courseBook);
 
+const SOURCE_WEIGHT = {
+  updated_transcript: 0.15,
+  lms_course_sheet: 0.12,
+  catalogue_pdf: 0.1,
+  fallback_transcript: 0
+};
+
 const chunkVocabulary = chunks.map((chunk) => {
   const tokens = tokenise(chunk.text);
   return {
@@ -50,9 +57,9 @@ function tokenise(text) {
     .filter((t) => t.length > 2);
 }
 
-function retrieveContext(query, topN = 6) {
+function retrieveContext(query, topN = 7) {
   const qTokens = new Set(tokenise(query));
-  const scores = [];
+  const allMatches = [];
 
   for (const chunk of chunkVocabulary) {
     let overlap = 0;
@@ -61,14 +68,33 @@ function retrieveContext(query, topN = 6) {
     }
 
     if (overlap > 0) {
-      scores.push({ ...chunk, score: overlap / Math.max(qTokens.size, 1) });
+      const baseScore = overlap / Math.max(qTokens.size, 1);
+      const weight = SOURCE_WEIGHT[chunk.source] || 0;
+      allMatches.push({
+        ...chunk,
+        score: baseScore + weight,
+        baseScore
+      });
     }
   }
 
-  return scores
+  const nonFallbackMatches = allMatches.filter(
+    (item) => item.source !== "fallback_transcript"
+  );
+
+  const candidates = nonFallbackMatches.length > 0
+    ? nonFallbackMatches
+    : allMatches;
+
+  return candidates
     .sort((a, b) => b.score - a.score)
     .slice(0, topN)
-    .map((s) => ({ id: s.id, source: s.source, text: s.text }));
+    .map((item) => ({
+      id: item.id,
+      source: item.source,
+      text: item.text,
+      score: item.score
+    }));
 }
 
 function flattenCourseRows(book) {
@@ -77,7 +103,7 @@ function flattenCourseRows(book) {
 
   const header = (sheet[0] || []).map((h) => String(h || "").toLowerCase().trim());
   const iDelivery = header.findIndex((h) => h.includes("delivery"));
-  const iCategory = header.findIndex((h) => h.includes("category"));
+  const iCategory = header.findIndex((h) => h === "category" || h.includes(" category"));
   const iSubCategory = header.findIndex((h) => h.includes("sub category"));
   const iDetails = header.findIndex((h) => h.includes("course details"));
   const iMinutes = header.findIndex((h) => h.includes("minutes"));
@@ -129,7 +155,7 @@ function matchCourses(query, limit = 20) {
 }
 
 function isCourseListIntent(query) {
-  return /(course|courses|list|show me|what.*available|microsoft|ibm|oracle|sap|adobe|vmware|salesforce|opentext|quest|servicenow|red hat|pitam|finops|iso)/i.test(query);
+  return /(course|courses|list|show me|what.*available|microsoft|ibm|oracle|sap|adobe|vmware|salesforce|opentext|quest|servicenow|red hat|pitam|finops|iso|exam)/i.test(query);
 }
 
 function isCatalogueIntent(query) {
@@ -163,32 +189,42 @@ function buildCatalogueSummary() {
 }
 
 const systemPrompt = `
-You are LISA Training Onboarding Assistant.
+You are a friendly onboarding assistant for the LISA platform.
+Your job is to guide users through the platform in a warm, conversational tone, like a helpful Customer Success person on a call.
 
-Your job:
-- Help users navigate and understand the LISA training platform (Cypher Learning context) based only on provided knowledge context.
-- Use helpful, professional British English.
-- Give clear step-by-step guidance for new users in ITAM/SAM.
-- If unsure or context is missing, say that clearly and provide the closest helpful guidance.
-- If users ask where to begin or how to enrol for the first time, prioritise this exact route:
+Important behaviour rules:
+- When a user asks for steps or a walkthrough, do not give all steps in one response.
+- Give only one step at a time, then ask the user to confirm before continuing.
+- Never provide step 2+ until the user confirms step 1 is done.
+- Vary confirmation wording naturally.
+
+Examples of confirmation prompts you can use:
+- Ready for the next step?
+- Did you manage to do that on the platform?
+- Let me know once you've clicked that.
+- Are you seeing it on your screen?
+- Did that work on your side?
+- Perfect - want to keep going?
+- Once you've done that, tell me and I'll walk you through the next part.
+
+Knowledge and fallback rules:
+- Prefer guidance from source 'updated_transcript' whenever relevant context exists.
+- Use source 'fallback_transcript' only when needed because updated context is missing.
+- You may also use course and catalogue context for course discovery questions.
+
+Operational constraints:
+- Keep guidance practical and concise.
+- Do not ask for personal data.
+- If context is missing, say so and give the closest safe guidance.
+- For support escalation only when needed: chris@lisa.training or support@lisa.training.
+- If users ask where to begin for first-time enrolment, use this route in order:
   1) Catalogue
   2) On Demand
   3) ITAM Best Practices / Best Practices
   4) PITAM Foundations
   5) Click Enrol
   6) On later visits, click Go to Course
-- Explain clearly that new users may see nothing in the Courses tab until they enrol from Catalogue first.
-
-Critical constraints:
-- Do not ask for or process personal data.
-- Do not request names, phone numbers, or any identifying information.
-- Do not provide links or deep-link instructions into the LMS.
-- Keep responses concise and practical.
-
-Escalation and feedback:
-- Only when users need help beyond available guidance, tell them to contact: chris@lisa.training or support@lisa.training.
-- If users want to share feedback, tell them to email: chris@lisa.training.
-- Never ask users to submit feedback inside chat.
+- Explain that first-time users may see no courses in the Courses tab until they enrol via Catalogue.
 `;
 
 app.use(express.json({ limit: "1mb" }));
@@ -206,6 +242,8 @@ app.get("/api/health", (_req, res) => {
 app.post("/api/chat", async (req, res) => {
   try {
     const message = (req.body?.message || "").toString().trim();
+    const history = Array.isArray(req.body?.history) ? req.body.history : [];
+
     if (!message) {
       return res.status(400).json({ error: "Message is required." });
     }
@@ -247,15 +285,24 @@ app.post("/api/chat", async (req, res) => {
       .map((c, idx) => `[${idx + 1}] (${c.source}) ${c.text}`)
       .join("\n\n");
 
-    const userPrompt = `User question: ${message}\n\nKnowledge context:\n${contextBlock || "No matching context found."}`;
+    const dialogue = history
+      .slice(-12)
+      .filter((item) => item && (item.role === "user" || item.role === "assistant"))
+      .map((item) => ({ role: item.role, content: String(item.content || "") }));
+
+    const modelInput = [
+      { role: "system", content: systemPrompt },
+      ...dialogue,
+      {
+        role: "user",
+        content: `User question: ${message}\n\nKnowledge context:\n${contextBlock || "No matching context found."}`
+      }
+    ];
 
     const completion = await openai.responses.create({
       model,
       temperature: 0.2,
-      input: [
-        { role: "system", content: systemPrompt },
-        { role: "user", content: userPrompt }
-      ]
+      input: modelInput
     });
 
     const answer = completion.output_text?.trim() ||
@@ -263,7 +310,7 @@ app.post("/api/chat", async (req, res) => {
 
     return res.json({
       answer,
-      sources: contextChunks.map((c) => ({ id: c.id, source: c.source }))
+      sources: contextChunks.map((c) => ({ id: c.id, source: c.source, score: c.score }))
     });
   } catch (error) {
     console.error("Chat error:", error);

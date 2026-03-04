@@ -1,11 +1,14 @@
 const chat = document.getElementById("chat");
 const form = document.getElementById("chat-form");
 const messageInput = document.getElementById("message");
+
 const starterQuestions = [
-  "Quick overview of the LISA Training Platform",
-  "How to enrol and access my first course",
-  "I am new to SAM and ITAM. What would be a good place to start?"
+  "Give me a quick platform overview",
+  "Guide me to enrol on my first course",
+  "I am new to ITAM and SAM. Where should I start?"
 ];
+
+const history = [];
 
 function addMessage(role, text) {
   const div = document.createElement("div");
@@ -15,12 +18,16 @@ function addMessage(role, text) {
   chat.scrollTop = chat.scrollHeight;
 }
 
+function pushHistory(role, content) {
+  history.push({ role, content });
+}
+
 function addStarterQuestions() {
   const wrapper = document.createElement("div");
   wrapper.className = "msg bot";
 
   const intro = document.createElement("p");
-  intro.textContent = "Hello. Please choose one option to get started:";
+  intro.textContent = "Hi, I can walk you through LISA one step at a time. Pick a starting point:";
   wrapper.appendChild(intro);
 
   const actions = document.createElement("div");
@@ -52,6 +59,7 @@ form.addEventListener("submit", async (event) => {
   if (!message) return;
 
   addMessage("user", message);
+  pushHistory("user", message);
   messageInput.value = "";
 
   const button = form.querySelector("button");
@@ -61,7 +69,7 @@ form.addEventListener("submit", async (event) => {
     const response = await fetch("/api/chat", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ message })
+      body: JSON.stringify({ message, history: history.slice(-12) })
     });
 
     const payload = await response.json();
@@ -70,11 +78,11 @@ form.addEventListener("submit", async (event) => {
     }
 
     addMessage("bot", payload.answer);
+    pushHistory("assistant", payload.answer);
   } catch (error) {
-    addMessage(
-      "bot",
-      `${error.message}. You can also contact chris@lisa.training or support@lisa.training.`
-    );
+    const fallback = `${error.message}. You can also contact chris@lisa.training or support@lisa.training.`;
+    addMessage("bot", fallback);
+    pushHistory("assistant", fallback);
   } finally {
     button.disabled = false;
     messageInput.focus();

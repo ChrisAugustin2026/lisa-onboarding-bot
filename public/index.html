@@ -4,55 +4,52 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>LISA Training Onboarding Assistant</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
     <link rel="stylesheet" href="/styles.css" />
   </head>
   <body>
-    <header class="top-strip">
-      <p>Welcome to LISA</p>
-    </header>
-
-    <section class="masthead">
-      <div class="masthead-inner">
-        <div class="logo-lockup" aria-label="LISA Training">
-          <span class="logo-word">LISA</span>
-          <span class="logo-sub">TRAINING</span>
-        </div>
-      </div>
-    </section>
-
-    <main class="app">
-      <section class="hero">
-        <h1>LISA Onboarding Assistant</h1>
-        <p>
-          Practical guidance for navigating LISA courses in ITAM, HAM, SAM and
-          Software Licensing.
-        </p>
-      </section>
-
-      <section class="chat-panel">
-        <section class="disclaimer">
+    <main class="layout">
+      <section class="shell">
+        <header class="hero">
+          <p class="badge">LISA Training Platform</p>
+          <h1>Onboarding Assistant</h1>
           <p>
-            Anonymous chat only. This assistant does not collect personal data.
-            For support, email
-            <a href="mailto:chris@lisa.training">chris@lisa.training</a> or
-            <a href="mailto:support@lisa.training">support@lisa.training</a>.
+            Step-by-step guidance for enrolling, finding your first course, and navigating the platform with confidence.
           </p>
+        </header>
+
+        <section class="chat-panel">
+          <section class="disclaimer">
+            <p>
+              Anonymous chat only. For support, email
+              <a href="mailto:chris@lisa.training">chris@lisa.training</a> or
+              <a href="mailto:support@lisa.training">support@lisa.training</a>.
+            </p>
+          </section>
+
+          <section id="chat" class="chat" aria-live="polite"></section>
+
+          <form id="chat-form" class="chat-form">
+            <label for="message" class="sr-only">Ask a question</label>
+            <textarea
+              id="message"
+              name="message"
+              rows="3"
+              maxlength="1200"
+              placeholder="Try: How do I enrol on my first course?"
+              required
+            ></textarea>
+            <div class="form-actions">
+              <p class="hint">The assistant will guide one step at a time.</p>
+              <button type="submit">Send</button>
+            </div>
+          </form>
         </section>
-
-        <section id="chat" class="chat" aria-live="polite"></section>
-
-        <form id="chat-form" class="chat-form">
-          <label for="message" class="sr-only">Ask a question</label>
-          <textarea
-            id="message"
-            name="message"
-            rows="3"
-            maxlength="1200"
-            placeholder="Ask things like: ‘How do I enrol on my first course?’"
-            required
-          ></textarea>
-          <button type="submit">Send</button>
-        </form>
       </section>
     </main>
 

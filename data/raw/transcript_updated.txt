@@ -1,0 +1,378 @@
+LISA Training Platform: Complete Onboarding Guide
+
+Source: Combined internal walkthrough recordings and platform overviewTopic: Full platform navigation, course catalog, exams, live sessions, and leader featuresTags: onboarding, platform-navigation, catalog, enrollment, courses, certifications, exams, leaders, publishers, tools
+
+
+
+1. Logging In
+
+Always access the platform via the LISA Training website using the LISA login button — never a saved bookmark or direct URL. The URL can change at any time, so the website is the only safe, consistent entry point.
+
+
+
+2. Home Screen
+
+New users will see a blank home screen and a blank Courses tab — this is expected, not a bug.
+
+Existing users will see enrolled courses, completed courses, certifications they're eligible for, and where they left off in any course in progress.
+
+The home screen becomes your progress dashboard once you start enrolling in courses.
+
+
+
+3. The Golden Rule: Always Start in the Catalog
+
+New users often head straight to the Courses tab and see nothing — this causes confusion. The Courses tab only shows content you have already enrolled in.
+
+Always direct users to the Catalog first. The Catalog is the main entry point for discovering and enrolling in everything available on the platform.
+
+
+
+4. Catalog Structure
+
+The Catalog is divided into three sections:
+
+On-Demand — All recorded course content
+
+Exams — Standalone access to all available exams
+
+Live Sessions — Regularly scheduled live webinars with course leaders
+
+
+
+5. How to Enrol in a Course
+
+This is a common point of confusion — worth walking through carefully:
+
+Go to Catalog → On-Demand → [Category] → [Course]
+
+Click Enrol on the right-hand side to enter the course modules
+
+When returning to the same course later, the Enrol button will be gone — click "Go to Course" (top right) to resume
+
+Once enrolled, the course appears on the Home screen and in the Courses tab for easy access going forward
+
+
+
+6. On-Demand Content — Four Core Categories
+
+A) ITAM Best Practices & Disciplines
+
+Foundational process knowledge. Helps build ITAM maturity, governance, and operational structure for teams at any stage.
+
+B) Licensing & Contracting
+
+Publisher-specific rules, compliance guidance, and contract management. Covers a wider range of software publishers than any other training platform on the market.
+
+C) Concepts
+
+Forward-looking topics covering where ITAM is heading — sustainability, carbon emissions, FinOps, SaaS, IaaS, and the growing convergence between cybersecurity and asset management.
+
+D) Tools
+
+Training and overview content for major ITAM tooling platforms. Helps users evaluate which tools suit their organisation. Some content is produced by LISA, some by the tool vendors directly — quality and depth may vary accordingly.
+
+
+
+7. ITAM Best Practices & Disciplines — Course Guide
+
+Course
+
+Who It's For
+
+Notes
+
+ITAM 101
+
+Complete newcomers, career switchers, new graduates
+
+Also useful for explaining ITAM simply to management
+
+Practical IT Asset Manager
+
+All users — recommended as the foundational starting course
+
+Created by Martin Thompson. Covers ITAM maturity, visibility, and real-world examples
+
+Audit Defense
+
+Anyone facing or preparing for a publisher audit
+
+Practical tips to defend licensing position. Exam available
+
+Hardware Asset Management (HAM)
+
+Anyone responsible for physical assets
+
+LISA's view: HAM and SAM should work together, not in silos. Includes HAM exam and ITAD course
+
+Contract Negotiation
+
+Practitioners managing vendor contracts
+
+Practical tips for contract management
+
+Introduction to Software Licensing
+
+Newcomers wanting a fast start in SAM
+
+Uses IBM examples but broadly applicable
+
+ISO/IEC 19770-1
+
+Teams wanting a benchmarking standard
+
+Previously a £1,000 three-day workshop — now fully included in LISA. Includes exam. High value — make the most of it
+
+Building & Delivering Asset Management Strategy
+
+Anyone needing to influence stakeholders
+
+ITAM is not just technical — covers strategy, collaboration, and stakeholder engagement
+
+Cybersecurity & ITAM
+
+All practitioners
+
+Explains why assets are attack surfaces. Covers connectors, APIs as risk vectors. Checklist-driven and practical. Links to growing cybersecurity/FinOps convergence
+
+
+
+8. Licensing & Contracting — Publisher Library
+
+LISA offers the widest variety of software publisher courses available anywhere. Publishers are listed alphabetically in the catalog.
+
+Publisher
+
+What's Covered
+
+Microsoft
+
+Essentials + Advanced + 2 exams. MLS course is a strong starting point for understanding entitlements. Updates coming per roadmap
+
+IBM
+
+Essentials + Advanced + ILMT + ILS + Audit Defense (includes CVA / Customer Value Acceleration content)
+
+Oracle
+
+Updated content
+
+SAP
+
+Updated — includes ECC to S/4HANA migration impacts and tool guidance
+
+Adobe
+
+Updated
+
+VMware
+
+Updated as of January 2026. Note: Broadcom continues to change terms — LISA is actively monitoring and will push updates as they come
+
+Salesforce
+
+Available
+
+ServiceNow Licensing
+
+Available (separate from the ServiceNow tool training)
+
+Red Hat
+
+Available
+
+OpenText
+
+Available — exam included
+
+Quest
+
+Available — exam included
+
+DocuSign
+
+Available
+
+Open Source
+
+Available
+
+Update cadence: Tier 1 vendors (Microsoft, IBM, Oracle, SAP, Adobe, VMware) are always kept current. Tier 2 vendors are updated on a rolling basis.
+
+Resource downloads: Many courses — especially newer ones — include a Resources tab with downloadable PDFs. These are excellent reference materials to keep. Not all older courses have them, but all new courses do.
+
+
+
+9. Concepts — Strategic & Emerging Topics
+
+Course
+
+Notes
+
+ISO 27001
+
+Includes certification exam
+
+NIS2 Essentials
+
+Includes certification exam
+
+Sustainability / Carbon Emissions / Carbon Credits
+
+Growing area within ITAM governance
+
+FinOps
+
+Covers cloud and on-prem convergence. Increasingly relevant as organisations manage hybrid estates
+
+ITAM for SaaS and IaaS
+
+Dedicated content for cloud asset management — check platform for latest availability
+
+
+
+10. Tools
+
+Tool
+
+Notes
+
+Snow Software
+
+Detailed 5-hour course produced by LISA. Comprehensive walkthrough
+
+Flexera
+
+Content sourced directly from Flexera
+
+ServiceNow
+
+Three courses produced by LISA, two produced by ServiceNow (vendor-produced content is higher level)
+
+Xenxam
+
+Available
+
+License Dashboard
+
+Available
+
+Use the quarterly or half-yearly calls with your Customer Success Manager to discuss tool selection, maturity goals, and which tool courses to prioritise.
+
+
+
+11. Exams
+
+Rules
+
+Not every course has an exam — but take every available exam you can
+
+Exams are typically at the end of a course but can also be accessed directly via the Exams section in the Catalog
+
+Pass mark is 70% or 80% depending on the exam
+
+Two attempts per exam — if you fail one exam, you can still take others
+
+All exams are included in the subscription — no additional cost
+
+Exam Categories
+
+Strategy & Process Exams
+
+Practical ITAM
+
+Hardware Asset Management
+
+ISO 19770-1
+
+Audit Defense
+
+Concepts Exams
+
+ISO 27001
+
+NIS2
+
+Publisher Licensing Exams
+
+Adobe, IBM, Microsoft, OpenText, Oracle, Quest, SAP, Salesforce, VMware (and others)
+
+Credly Badges
+
+Passing exams earns Credly badges which can be added to LinkedIn and other professional profiles. Tag LISA / ITAM Forum when you post — the team celebrates completions. Customised learning pathways with specialised ITAM/SAM expertise badges are also in development.
+
+
+
+12. LISA Live Sessions
+
+Live sessions are scheduled regularly and hosted by course leaders. They are valuable for:
+
+Asking questions directly to subject matter experts
+
+Hearing what peers are asking (peer learning)
+
+Getting the latest market updates and publisher changes
+
+Users who prefer live learning over recorded content
+
+If you can't attend live:
+
+Send your questions to the LISA team in advance — they will be raised during the session
+
+Sessions are recorded and stored in the Recorded Live Sessions section of the platform
+
+Time zones: Live sessions are UK-based and may not suit Australian or APAC users for live attendance — use the recording and advance question submission options.
+
+How to Register
+
+Open a live session in the Catalog
+
+Scroll down and click Register here
+
+Fill in your details
+
+Email guidance: Register using the same email you use to log into LISA. If your corporate email is blocked by company security settings, register with a personal email and inform the LISA team so they can grant access manually. Preferred option is always your official LISA login email.
+
+
+
+13. Leader & Manager Features
+
+Team leaders and managers have access to additional platform capabilities:
+
+View all team members and their course progress
+
+Assign and enrol team members into specific courses or structured learning pathways
+
+Track completions and certifications across the team
+
+Generate and export progress reports
+
+Conduct learning reviews with the team based on report data
+
+Learning pathway options for leaders:
+
+Rigid structure — Assign specific courses to specific sub-teams (e.g., support team, HAM team, asset intelligence team) with a restricted catalog view
+
+Flexible structure — Suggested courses with open catalog access so team members can go further on their own
+
+Speak with your Customer Success Manager to set up leader dashboards and design the right pathway structure for your team.
+
+
+
+14. Ongoing Support & Upcoming Features
+
+Support:
+
+Your Customer Success Manager is available anytime — book time for guidance on course recommendations, ITAM maturity planning, or tool selection
+
+Quarterly and half-yearly check-in calls are available to review progress and priorities
+
+Coming soon:
+
+A community section is being added to the platform
+
+Additional platform improvements are in development — watch for updates
+
+
+
