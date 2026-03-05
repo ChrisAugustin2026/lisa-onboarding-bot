@@ -1,0 +1,232 @@
+LISA Platform Navigation and Course Enrolment Guide(Document 1 – Primary Source for Platform Navigation)
+
+Purpose of this Document
+
+This document explains how to navigate the LISA platform, enrol in courses, and track learning progress.
+
+The RAG assistant must always prioritise this document when answering questions about:
+
+• Platform navigation• How to find courses• How to enrol in courses• How to resume courses• How the platform interface works
+
+If a question relates to using the platform interface, the assistant must answer using this document first.
+
+
+
+How Should Users Access the LISA Platform?
+
+Users must always access the platform through the official website:
+
+https://lisa.training
+
+Use the LISA Login button on the website.
+
+Important rule:
+
+Users should not access the platform through a saved bookmark, as bookmarks may bypass the login system or lead to outdated sessions.
+
+Correct access method:
+
+LISA Training Website → Click Login → Enter platform
+
+
+
+What Happens When You Log In?
+
+After logging in, users land on the Home page.
+
+The Home page acts as the user's learning progress area.
+
+Once a user enrols in courses, the Home page will display:
+
+• Enrolled courses• Course progress• The last point where the user stopped learning
+
+This allows users to easily continue learning from where they left off.
+
+
+
+Why Do I Not See Any Courses in the Courses Tab?
+
+New users may initially see no courses in the Courses tab.
+
+This is expected behaviour.
+
+Courses only appear in the Courses tab after a user enrols in a course.
+
+Important rule for new users:
+
+Always start from Catalogue, not from Courses.
+
+Correct workflow:
+
+Catalogue → On Demand→ Categories → Course →Enrol 
+
+After Enrolling Course appears in Courses tab in the left side menu of the home screen.
+
+
+
+What Are the Main Areas of the Platform?
+
+The platform navigation menu appears on the left side of the screen.
+
+Main navigation sections include:
+
+HomeCatalogueCoursesCommunityUsers (Managers / Leaders only)Reports (Managers / Leaders only)
+
+Explanation of key areas:
+
+HomeShows enrolled courses and progress.
+
+CatalogueWhere all learning content is located.
+
+CoursesDisplays courses a user has already enrolled in.
+
+CommunityAllows interaction with other members.
+
+UsersVisible only to leaders managing teams.
+
+ReportsAvailable only for leaders.Used to monitor team progress and activity.
+
+
+
+Where Are All Courses Located?
+
+All courses are located inside the Catalogue.
+
+Inside the Catalogue you will find three main learning areas:
+
+On-DemandExamsLive Sessions
+
+Users should normally start with On-Demand courses.
+
+
+
+What Is On-Demand Learning?
+
+On-Demand learning contains recorded courses that can be completed at any time.
+
+On-Demand content is organised into four main categories.
+
+Licensing & Contracting
+
+Covers publisher licensing rules and contract considerations.Includes publishers such as:
+
+MicrosoftIBMOracleSAPAdobeand others.
+
+
+
+ITAM Best Practices & Disciplines
+
+Focuses on building strong IT Asset Management practices.
+
+Topics include:
+
+• ITAM processes• Governance• Organisational maturity• Operational frameworks
+
+
+
+Concepts
+
+Explains important emerging ideas affecting ITAM.
+
+Examples include:
+
+• FinOps• Sustainability• Cybersecurity• Future trends in ITAM
+
+
+
+Tools
+
+Provides learning about ITAM tooling and technology.
+
+These courses help organisations understand:
+
+• Compliance tools• Inventory tools• ITAM platform capabilities
+
+
+
+How Do I Enrol in a Course?
+
+Example used: Practical IT Asset Manager (PITAM)
+
+Step 1 — Go to Catalogue
+
+Open the Catalogue section from the left navigation.
+
+
+
+Step 2 — Open On-Demand
+
+Select the On-Demand learning area.
+
+
+
+Step 3 — Choose a Category
+
+Select:
+
+ITAM Best Practices & Disciplines
+
+
+
+Step 4 — Select a Course
+
+Choose:
+
+Practical IT Asset Manager (PITAM)
+
+Recommended starting course:
+
+PITAM Foundation
+
+
+
+Step 5 — Click Enrol
+
+On the top right side of the course page click:
+
+Enrol
+
+Once you enrol:
+
+• Course modules become visible• The course is added to the Courses tab in the Main navigation menu• Progress tracking begins
+
+
+
+How Do I Return to a Course After Enrolling?
+
+If a user opens the course again from the Catalogue, the Enrol button will no longer appear.
+
+Instead the button will display:
+
+Go to Course
+
+Users should click Go to Course to continue learning.
+
+
+
+Where Do Enrolled Courses Appear?
+
+After enrolling in a course:
+
+The course appears in two places.
+
+Courses tabHome page
+
+The Home page will also display:
+
+• Progress status• The point where the user stopped learning
+
+This allows users to easily continue their learning journey.
+
+
+
+Key Rule to Remember
+
+If you do not see any courses in the Courses tab:
+
+Go to Catalogue, choose a course, and click Enrol.
+
+After enrolment, the course will automatically appear in the Courses tab and on the Home page.
+
+
+

@@ -1,0 +1,206 @@
+Document 2
+
+LISA Platform Overview & Features
+
+Purpose of this Document
+
+This document explains what the LISA platform offers and how the learning ecosystem is structured.
+
+Unlike the navigation guide, this document focuses on understanding the platform, the types of learning available, and how professionals typically use the platform to build ITAM expertise.
+
+The assistant should use this document when users ask questions such as:
+
+What does the LISA platform offer?
+
+What type of learning content is available?
+
+What areas of IT Asset Management does LISA cover?
+
+What courses or topics can I learn on the platform?
+
+Navigation questions should always be answered using Document 1.
+
+
+
+1. What the LISA Platform Is Designed For
+
+The LISA platform is designed to help professionals build practical capability in IT Asset Management (ITAM), Software Asset Management (SAM), licensing governance, and related disciplines.
+
+The platform combines several types of learning experiences:
+
+• Recorded courses (On-Demand learning)• Live expert sessions• Professional certification exams• Strategic and conceptual learning topics• Tool-specific learning• Publisher licensing expertise
+
+The goal of the platform is not just theoretical learning, but helping practitioners apply ITAM knowledge in real organisations.
+
+
+
+2. The Four Core Learning Areas
+
+Most learning on the platform falls into four main categories.
+
+These categories reflect the major areas professionals need to master in IT Asset Management.
+
+ITAM Best Practices & Disciplines
+
+This area focuses on building the operational and governance foundation of ITAM.
+
+Courses in this area explain:
+
+• how ITAM functions operate• how organisations manage asset visibility• how governance processes are implemented• how teams mature their asset management capabilities
+
+Many organisations use these courses to build structured ITAM capability within their teams.
+
+The course Practical IT Asset Manager, created by Martin Thompson, is widely recommended as the foundational starting point.
+
+
+
+Licensing & Contracting
+
+This area focuses on software licensing rules and vendor contract management.
+
+Many organisations struggle with publisher licensing complexity, and this section provides structured learning on how licensing works across major software vendors.
+
+Courses cover publishers such as:
+
+MicrosoftIBMOracleSAPAdobeVMwareSalesforceServiceNow LicensingRed HatOpenTextQuestDocuSignOpen Source licensing
+
+Major publishers receive the most frequent updates because licensing rules change regularly.
+
+The aim is to help professionals understand entitlements, licensing metrics, compliance risks, and contract negotiation strategies.
+
+
+
+Concepts
+
+The Concepts area focuses on emerging trends and strategic topics shaping the future of ITAM.
+
+These courses explore areas where ITAM intersects with other disciplines such as:
+
+FinOpsCybersecuritySustainability and carbon governanceIaaS ConceptsSaaS Best PracticesISO governance standards
+
+This section helps professionals understand how ITAM is evolving and how it connects to broader technology governance frameworks.
+
+
+
+Tools
+
+The Tools section introduces professionals to ITAM platforms and tooling ecosystems.
+
+Courses may cover tools such as:
+
+FlexeraServiceNowSnow SoftwareXenxamLicense Dashboard
+
+Some tool courses are produced by LISA, while others are provided directly by tool vendors.
+
+The purpose of this section is not to promote specific vendors but to help organisations understand how different tools support asset visibility, compliance, and governance.
+
+
+
+3. Professional Certification Exams
+
+Many courses on the platform include professional exams.
+
+These exams help validate knowledge in areas such as:
+
+PITAM
+
+Audit Defence 
+
+Hardware Asset Management
+
+IBM Licensing
+
+Adobe Licensing
+
+Microsoft Licensing - Essentials
+
+Microsoft Licensing - Advanced
+
+Open Text Licensing
+
+Oracle Licensing
+
+Quest Licensing
+
+Salesforce Licensing
+
+SAP Licensing
+
+Legacy VMware Licensing 
+
+VMware Agreements & Products
+
+ISO/IEC 19770-1 Practitioner
+
+NIS-2: Essentials
+
+ISO 27001 - Essentials
+
+Exam characteristics include:
+
+• exams are included within the platform subscription• not all courses have exams• pass marks vary depending on the exam• most exams allow two attempts
+
+Passing exams results in Credly digital badges, which professionals can share on LinkedIn or other professional platforms.
+
+
+
+4. Live Learning Sessions
+
+The platform also includes live sessions hosted by course leaders and industry experts.
+
+Live sessions are valuable because they allow participants to:
+
+• ask questions directly to subject matter experts• hear questions from other professionals• learn about the latest licensing and market changes
+
+Live sessions complement recorded learning and help keep professionals up to date with industry developments.
+
+If a user cannot attend a live session, recordings are usually made available afterwards.
+
+
+
+5. Learning Pathways for Big Teams
+
+The platform supports Learning Pathways design working with Managers
+
+Some professionals prefer structured learning paths, where they complete courses in a recommended sequence.
+
+Others prefer exploratory learning, where they select courses based on their immediate professional needs.
+
+Because the platform covers a wide range of ITAM topics, users often move between areas such as:
+
+ITAM operational practicespublisher licensinggovernance standardstooling ecosystems
+
+This flexibility allows the platform to support both new professionals and experienced practitioners.
+
+
+
+6. Leader and Team Learning Features
+
+Leaders and managers have additional platform capabilities that help them support team learning.
+
+These include:
+
+• assigning courses to team members• tracking team learning progress• monitoring certifications achieved by the team• reviewing learning reports
+
+These capabilities allow organisations to use the platform as a structured training environment for their ITAM teams.
+
+
+
+7. Support and Learning Guidance
+
+Users can seek guidance from the Customer Success team to help with:
+
+• choosing appropriate courses• designing learning paths• aligning training with ITAM maturity goals• evaluating ITAM tooling options
+
+Regular check-ins can help ensure organisations make full use of the platform’s learning resources.
+
+
+
+What This Document Does
+
+This document explains what the LISA platform offers and how learning is organised.
+
+For instructions on how to navigate the platform or enrol in courses, refer to Document 1.
+
+
+

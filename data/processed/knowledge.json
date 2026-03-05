@@ -1,564 +1,991 @@
 {
   "metadata": {
-    "generatedAt": "2026-03-04T07:11:06.478Z",
+    "generatedAt": "2026-03-05T01:34:37.642Z",
     "sourcePriority": [
-      "updated_transcript",
-      "lms_course_sheet",
-      "catalogue_pdf",
-      "fallback_transcript"
+      "doc1_navigation",
+      "doc2_overview",
+      "doc3_advisory",
+      "xlsx_courses",
+      "doc5_catalogue"
     ],
     "sources": [
-      "Updated Transcript.docx",
-      "Dante AI - Transcript.docx",
-      "LMS_Course_sheet_Corrected.xlsx",
-      "LISA Course Catalogue 2026 (1).pdf"
+      "1. LISA Platform Navigation and Course Enrolment Guide.docx",
+      "2. LISA Platform Overview & Features.docx",
+      "3. LISA Course Advisory & Learning Path Guidance.docx",
+      "4. LMS_Course_sheet_Corrected_normalized.xlsx (Courses_Normalized)",
+      "5. LISA Course Catalogue 2026.pdf"
     ]
   },
   "chunks": [
     {
       "id": 1,
-      "source": "updated_transcript",
-      "text": "LISA Training Platform: Complete Onboarding Guide Source: Combined internal walkthrough recordings and platform overviewTopic: Full platform navigation, course catalog, exams, live sessions, and leader featuresTags: onboarding, platform-navigation, catalog, enrollment, courses, certifications, exams, leaders, publishers, tools 1. Logging In Always access the platform via the LISA Training website using the LISA login button — never a saved bookmark or direct URL. The URL can change at any time, so the website is the only safe, consistent entry point. 2. Home Screen New users will see a blank home screen and a blank Courses tab — this is expected, not a bug. Existing users will see enrolled courses, completed courses, certifications they're eligible for, and where they left off in any course in progress. The home screen becomes your progress dashboard once you start enrolling in courses."
+      "source": "doc1_navigation",
+      "text": "LISA Platform Navigation and Course Enrolment Guide(Document 1 – Primary Source for Platform Navigation) Purpose of this Document This document explains how to navigate the LISA platform, enrol in courses, and track learning progress. The RAG assistant must always prioritise this document when answering questions about: • Platform navigation• How to find courses• How to enrol in courses• How to resume courses• How the platform interface works If a question relates to using the platform interface, the assistant must answer using this document first. How Should Users Access the LISA Platform? Users must always access the platform through the official website: https://lisa.training Use the LISA Login button on the website. Important rule: Users should not access the platform through a saved bookmark, as bookmarks may bypass the login system or lead to outdated sessions. Correct access method:"
     },
     {
       "id": 2,
-      "source": "updated_transcript",
-      "text": "3. The Golden Rule: Always Start in the Catalog New users often head straight to the Courses tab and see nothing — this causes confusion. The Courses tab only shows content you have already enrolled in. Always direct users to the Catalog first. The Catalog is the main entry point for discovering and enrolling in everything available on the platform. 4. Catalog Structure The Catalog is divided into three sections: On-Demand — All recorded course content Exams — Standalone access to all available exams Live Sessions — Regularly scheduled live webinars with course leaders 5. How to Enrol in a Course This is a common point of confusion — worth walking through carefully: Go to Catalog → On-Demand → [Category] → [Course] Click Enrol on the right-hand side to enter the course modules"
+      "source": "doc1_navigation",
+      "text": "LISA Training Website → Click Login → Enter platform What Happens When You Log In? After logging in, users land on the Home page. The Home page acts as the user's learning progress area. Once a user enrols in courses, the Home page will display: • Enrolled courses• Course progress• The last point where the user stopped learning This allows users to easily continue learning from where they left off. Why Do I Not See Any Courses in the Courses Tab? New users may initially see no courses in the Courses tab. This is expected behaviour. Courses only appear in the Courses tab after a user enrols in a course. Important rule for new users: Always start from Catalogue, not from Courses. Correct workflow: Catalogue → On Demand→ Categories → Course →Enrol After Enrolling Course appears in Courses tab in the left side menu of the home screen. What Are the Main Areas of the Platform?"
     },
     {
       "id": 3,
-      "source": "updated_transcript",
-      "text": "When returning to the same course later, the Enrol button will be gone — click \"Go to Course\" (top right) to resume Once enrolled, the course appears on the Home screen and in the Courses tab for easy access going forward 6. On-Demand Content — Four Core Categories A) ITAM Best Practices & Disciplines Foundational process knowledge. Helps build ITAM maturity, governance, and operational structure for teams at any stage. B) Licensing & Contracting Publisher-specific rules, compliance guidance, and contract management. Covers a wider range of software publishers than any other training platform on the market. C) Concepts Forward-looking topics covering where ITAM is heading — sustainability, carbon emissions, FinOps, SaaS, IaaS, and the growing convergence between cybersecurity and asset management. D) Tools"
+      "source": "doc1_navigation",
+      "text": "The platform navigation menu appears on the left side of the screen. Main navigation sections include: HomeCatalogueCoursesCommunityUsers (Managers / Leaders only)Reports (Managers / Leaders only) Explanation of key areas: HomeShows enrolled courses and progress. CatalogueWhere all learning content is located. CoursesDisplays courses a user has already enrolled in. CommunityAllows interaction with other members. UsersVisible only to leaders managing teams. ReportsAvailable only for leaders.Used to monitor team progress and activity. Where Are All Courses Located? All courses are located inside the Catalogue. Inside the Catalogue you will find three main learning areas: On-DemandExamsLive Sessions Users should normally start with On-Demand courses. What Is On-Demand Learning? On-Demand learning contains recorded courses that can be completed at any time."
     },
     {
       "id": 4,
-      "source": "updated_transcript",
-      "text": "Training and overview content for major ITAM tooling platforms. Helps users evaluate which tools suit their organisation. Some content is produced by LISA, some by the tool vendors directly — quality and depth may vary accordingly. 7. ITAM Best Practices & Disciplines — Course Guide Course Who It's For Notes ITAM 101 Complete newcomers, career switchers, new graduates Also useful for explaining ITAM simply to management Practical IT Asset Manager All users — recommended as the foundational starting course Created by Martin Thompson. Covers ITAM maturity, visibility, and real-world examples Audit Defense Anyone facing or preparing for a publisher audit Practical tips to defend licensing position. Exam available Hardware Asset Management (HAM) Anyone responsible for physical assets LISA's view: HAM and SAM should work together, not in silos. Includes HAM exam and ITAD course"
+      "source": "doc1_navigation",
+      "text": "On-Demand content is organised into four main categories. Licensing & Contracting Covers publisher licensing rules and contract considerations.Includes publishers such as: MicrosoftIBMOracleSAPAdobeand others. ITAM Best Practices & Disciplines Focuses on building strong IT Asset Management practices. Topics include: • ITAM processes• Governance• Organisational maturity• Operational frameworks Concepts Explains important emerging ideas affecting ITAM. Examples include: • FinOps• Sustainability• Cybersecurity• Future trends in ITAM Tools Provides learning about ITAM tooling and technology. These courses help organisations understand: • Compliance tools• Inventory tools• ITAM platform capabilities How Do I Enrol in a Course? Example used: Practical IT Asset Manager (PITAM) Step 1 — Go to Catalogue Open the Catalogue section from the left navigation. Step 2 — Open On-Demand Select the On-Demand learning area."
     },
     {
       "id": 5,
-      "source": "updated_transcript",
-      "text": "Contract Negotiation Practitioners managing vendor contracts Practical tips for contract management Introduction to Software Licensing Newcomers wanting a fast start in SAM Uses IBM examples but broadly applicable ISO/IEC 19770-1 Teams wanting a benchmarking standard Previously a £1,000 three-day workshop — now fully included in LISA. Includes exam. High value — make the most of it Building & Delivering Asset Management Strategy Anyone needing to influence stakeholders ITAM is not just technical — covers strategy, collaboration, and stakeholder engagement Cybersecurity & ITAM All practitioners Explains why assets are attack surfaces. Covers connectors, APIs as risk vectors. Checklist-driven and practical. Links to growing cybersecurity/FinOps convergence 8. Licensing & Contracting — Publisher Library"
+      "source": "doc1_navigation",
+      "text": "Step 3 — Choose a Category Select: ITAM Best Practices & Disciplines Step 4 — Select a Course Choose: Practical IT Asset Manager (PITAM) Recommended starting course: PITAM Foundation Step 5 — Click Enrol On the top right side of the course page click: Enrol Once you enrol: • Course modules become visible• The course is added to the Courses tab in the Main navigation menu• Progress tracking begins How Do I Return to a Course After Enrolling? If a user opens the course again from the Catalogue, the Enrol button will no longer appear. Instead the button will display: Go to Course Users should click Go to Course to continue learning. Where Do Enrolled Courses Appear? After enrolling in a course: The course appears in two places. Courses tabHome page The Home page will also display: • Progress status• The point where the user stopped learning This allows users to easily continue their learning journey."
     },
     {
       "id": 6,
-      "source": "updated_transcript",
-      "text": "LISA offers the widest variety of software publisher courses available anywhere. Publishers are listed alphabetically in the catalog. Publisher What's Covered Microsoft Essentials + Advanced + 2 exams. MLS course is a strong starting point for understanding entitlements. Updates coming per roadmap IBM Essentials + Advanced + ILMT + ILS + Audit Defense (includes CVA / Customer Value Acceleration content) Oracle Updated content SAP Updated — includes ECC to S/4HANA migration impacts and tool guidance Adobe Updated VMware Updated as of January 2026. Note: Broadcom continues to change terms — LISA is actively monitoring and will push updates as they come Salesforce Available ServiceNow Licensing Available (separate from the ServiceNow tool training) Red Hat Available OpenText Available — exam included Quest Available — exam included DocuSign Available Open Source Available"
+      "source": "doc1_navigation",
+      "text": "Key Rule to Remember If you do not see any courses in the Courses tab: Go to Catalogue, choose a course, and click Enrol. After enrolment, the course will automatically appear in the Courses tab and on the Home page."
     },
     {
       "id": 7,
-      "source": "updated_transcript",
-      "text": "Update cadence: Tier 1 vendors (Microsoft, IBM, Oracle, SAP, Adobe, VMware) are always kept current. Tier 2 vendors are updated on a rolling basis. Resource downloads: Many courses — especially newer ones — include a Resources tab with downloadable PDFs. These are excellent reference materials to keep. Not all older courses have them, but all new courses do. 9. Concepts — Strategic & Emerging Topics Course Notes ISO 27001 Includes certification exam NIS2 Essentials Includes certification exam Sustainability / Carbon Emissions / Carbon Credits Growing area within ITAM governance FinOps Covers cloud and on-prem convergence. Increasingly relevant as organisations manage hybrid estates ITAM for SaaS and IaaS Dedicated content for cloud asset management — check platform for latest availability 10. Tools Tool Notes Snow Software"
+      "source": "doc2_overview",
+      "text": "Document 2 LISA Platform Overview & Features Purpose of this Document This document explains what the LISA platform offers and how the learning ecosystem is structured. Unlike the navigation guide, this document focuses on understanding the platform, the types of learning available, and how professionals typically use the platform to build ITAM expertise. The assistant should use this document when users ask questions such as: What does the LISA platform offer? What type of learning content is available? What areas of IT Asset Management does LISA cover? What courses or topics can I learn on the platform? Navigation questions should always be answered using Document 1. 1. What the LISA Platform Is Designed For The LISA platform is designed to help professionals build practical capability in IT Asset Management (ITAM), Software Asset Management (SAM), licensing governance, and related disciplines."
     },
     {
       "id": 8,
-      "source": "updated_transcript",
-      "text": "Detailed 5-hour course produced by LISA. Comprehensive walkthrough Flexera Content sourced directly from Flexera ServiceNow Three courses produced by LISA, two produced by ServiceNow (vendor-produced content is higher level) Xenxam Available License Dashboard Available Use the quarterly or half-yearly calls with your Customer Success Manager to discuss tool selection, maturity goals, and which tool courses to prioritise. 11. Exams Rules Not every course has an exam — but take every available exam you can Exams are typically at the end of a course but can also be accessed directly via the Exams section in the Catalog Pass mark is 70% or 80% depending on the exam Two attempts per exam — if you fail one exam, you can still take others All exams are included in the subscription — no additional cost Exam Categories Strategy & Process Exams Practical ITAM Hardware Asset Management ISO 19770-1"
+      "source": "doc2_overview",
+      "text": "The platform combines several types of learning experiences: • Recorded courses (On-Demand learning)• Live expert sessions• Professional certification exams• Strategic and conceptual learning topics• Tool-specific learning• Publisher licensing expertise The goal of the platform is not just theoretical learning, but helping practitioners apply ITAM knowledge in real organisations. 2. The Four Core Learning Areas Most learning on the platform falls into four main categories. These categories reflect the major areas professionals need to master in IT Asset Management. ITAM Best Practices & Disciplines This area focuses on building the operational and governance foundation of ITAM. Courses in this area explain: • how ITAM functions operate• how organisations manage asset visibility• how governance processes are implemented• how teams mature their asset management capabilities"
     },
     {
       "id": 9,
-      "source": "updated_transcript",
-      "text": "Audit Defense Concepts Exams ISO 27001 NIS2 Publisher Licensing Exams Adobe, IBM, Microsoft, OpenText, Oracle, Quest, SAP, Salesforce, VMware (and others) Credly Badges Passing exams earns Credly badges which can be added to LinkedIn and other professional profiles. Tag LISA / ITAM Forum when you post — the team celebrates completions. Customised learning pathways with specialised ITAM/SAM expertise badges are also in development. 12. LISA Live Sessions Live sessions are scheduled regularly and hosted by course leaders. They are valuable for: Asking questions directly to subject matter experts Hearing what peers are asking (peer learning) Getting the latest market updates and publisher changes Users who prefer live learning over recorded content If you can't attend live: Send your questions to the LISA team in advance — they will be raised during the session"
+      "source": "doc2_overview",
+      "text": "Many organisations use these courses to build structured ITAM capability within their teams. The course Practical IT Asset Manager, created by Martin Thompson, is widely recommended as the foundational starting point. Licensing & Contracting This area focuses on software licensing rules and vendor contract management. Many organisations struggle with publisher licensing complexity, and this section provides structured learning on how licensing works across major software vendors. Courses cover publishers such as: MicrosoftIBMOracleSAPAdobeVMwareSalesforceServiceNow LicensingRed HatOpenTextQuestDocuSignOpen Source licensing Major publishers receive the most frequent updates because licensing rules change regularly. The aim is to help professionals understand entitlements, licensing metrics, compliance risks, and contract negotiation strategies. Concepts"
     },
     {
       "id": 10,
-      "source": "updated_transcript",
-      "text": "Sessions are recorded and stored in the Recorded Live Sessions section of the platform Time zones: Live sessions are UK-based and may not suit Australian or APAC users for live attendance — use the recording and advance question submission options. How to Register Open a live session in the Catalog Scroll down and click Register here Fill in your details Email guidance: Register using the same email you use to log into LISA. If your corporate email is blocked by company security settings, register with a personal email and inform the LISA team so they can grant access manually. Preferred option is always your official LISA login email. 13. Leader & Manager Features Team leaders and managers have access to additional platform capabilities: View all team members and their course progress Assign and enrol team members into specific courses or structured learning pathways"
+      "source": "doc2_overview",
+      "text": "The Concepts area focuses on emerging trends and strategic topics shaping the future of ITAM. These courses explore areas where ITAM intersects with other disciplines such as: FinOpsCybersecuritySustainability and carbon governanceIaaS ConceptsSaaS Best PracticesISO governance standards This section helps professionals understand how ITAM is evolving and how it connects to broader technology governance frameworks. Tools The Tools section introduces professionals to ITAM platforms and tooling ecosystems. Courses may cover tools such as: FlexeraServiceNowSnow SoftwareXenxamLicense Dashboard Some tool courses are produced by LISA, while others are provided directly by tool vendors. The purpose of this section is not to promote specific vendors but to help organisations understand how different tools support asset visibility, compliance, and governance. 3. Professional Certification Exams"
     },
     {
       "id": 11,
-      "source": "updated_transcript",
-      "text": "Track completions and certifications across the team Generate and export progress reports Conduct learning reviews with the team based on report data Learning pathway options for leaders: Rigid structure — Assign specific courses to specific sub-teams (e.g., support team, HAM team, asset intelligence team) with a restricted catalog view Flexible structure — Suggested courses with open catalog access so team members can go further on their own Speak with your Customer Success Manager to set up leader dashboards and design the right pathway structure for your team. 14. Ongoing Support & Upcoming Features Support: Your Customer Success Manager is available anytime — book time for guidance on course recommendations, ITAM maturity planning, or tool selection Quarterly and half-yearly check-in calls are available to review progress and priorities Coming soon:"
+      "source": "doc2_overview",
+      "text": "Many courses on the platform include professional exams. These exams help validate knowledge in areas such as: PITAM Audit Defence Hardware Asset Management IBM Licensing Adobe Licensing Microsoft Licensing - Essentials Microsoft Licensing - Advanced Open Text Licensing Oracle Licensing Quest Licensing Salesforce Licensing SAP Licensing Legacy VMware Licensing VMware Agreements & Products ISO/IEC 19770-1 Practitioner NIS-2: Essentials ISO 27001 - Essentials Exam characteristics include: • exams are included within the platform subscription• not all courses have exams• pass marks vary depending on the exam• most exams allow two attempts Passing exams results in Credly digital badges, which professionals can share on LinkedIn or other professional platforms. 4. Live Learning Sessions The platform also includes live sessions hosted by course leaders and industry experts."
     },
     {
       "id": 12,
-      "source": "updated_transcript",
-      "text": "A community section is being added to the platform Additional platform improvements are in development — watch for updates"
+      "source": "doc2_overview",
+      "text": "Live sessions are valuable because they allow participants to: • ask questions directly to subject matter experts• hear questions from other professionals• learn about the latest licensing and market changes Live sessions complement recorded learning and help keep professionals up to date with industry developments. If a user cannot attend a live session, recordings are usually made available afterwards. 5. Learning Pathways for Big Teams The platform supports Learning Pathways design working with Managers Some professionals prefer structured learning paths, where they complete courses in a recommended sequence. Others prefer exploratory learning, where they select courses based on their immediate professional needs. Because the platform covers a wide range of ITAM topics, users often move between areas such as: ITAM operational practicespublisher licensinggovernance standardstooling ecosystems"
     },
     {
       "id": 13,
-      "source": "lms_course_sheet",
-      "text": "Delivery type: On Demand. Category: ITAM BEST PRACTICES & DISCIPLINES. Sub category: Practical IT Asset Manager (PITAM). Course: PITAM: Foundation. Duration: 68 minutes. Course: PITAM: Practical IT Asset Manager. Duration: 453 minutes."
+      "source": "doc2_overview",
+      "text": "This flexibility allows the platform to support both new professionals and experienced practitioners. 6. Leader and Team Learning Features Leaders and managers have additional platform capabilities that help them support team learning. These include: • assigning courses to team members• tracking team learning progress• monitoring certifications achieved by the team• reviewing learning reports These capabilities allow organisations to use the platform as a structured training environment for their ITAM teams. 7. Support and Learning Guidance Users can seek guidance from the Customer Success team to help with: • choosing appropriate courses• designing learning paths• aligning training with ITAM maturity goals• evaluating ITAM tooling options Regular check-ins can help ensure organisations make full use of the platform’s learning resources. What This Document Does"
     },
     {
       "id": 14,
-      "source": "lms_course_sheet",
-      "text": "Delivery type: On Demand. Category: ITAM BEST PRACTICES & DISCIPLINES. Sub category: Audit Defence. Course: Audit Defence Fundamentals. Duration: 52 minutes. Course: Audit Circle. Duration: 31 minutes."
+      "source": "doc2_overview",
+      "text": "This document explains what the LISA platform offers and how learning is organised. For instructions on how to navigate the platform or enrol in courses, refer to Document 1."
     },
     {
       "id": 15,
-      "source": "lms_course_sheet",
-      "text": "Delivery type: On Demand. Category: ITAM BEST PRACTICES & DISCIPLINES. Sub category: Hardware Asset Management & ITAD. Course: Hardware Asset Management Practitioner. Duration: 141 minutes. Course: ITAD Foundation. Duration: 148 minutes."
+      "source": "doc3_advisory",
+      "text": "Document 3 Course Advisory & Learning Path Guidance Purpose of this Document This document helps the assistant recommend courses based on the user's experience level, responsibilities, and current challenges. The assistant should use this document when users ask questions such as: What course should I start with? What should I learn first in ITAM? Which courses are relevant for my role? I already work in ITAM — what should I study next? How should my team use the LISA platform? This document focuses on guidance and learning pathways, not platform navigation. Navigation questions should always be answered using Document 1. Platform explanation questions should use Document 2. 1. Start with Discovery Questions Before recommending courses, the assistant should understand the user's situation. Suggested discovery questions include:"
     },
     {
       "id": 16,
-      "source": "lms_course_sheet",
-      "text": "Delivery type: On Demand. Category: ITAM BEST PRACTICES & DISCIPLINES. Sub category: Contracting & Licensing. Course: Contract Negotiation. Duration: 141 minutes. Course: Introduction to Software Licensing. Duration: 110 minutes."
+      "source": "doc3_advisory",
+      "text": "• How would you like to use the training?• What are your current priorities?• What challenges are you facing today?• Are you dealing with any specific software vendors?• What tools are you currently using?• What does your team structure look like? These questions help determine which learning pathway best fits the user. 2. Three Typical User Profiles Most users of the platform fall into three broad categories. Understanding the user's category helps determine the most relevant learning path. The three categories are: • Newcomer• Practitioner• Leader 3. Audience Type 1 – The Newcomer Profile A newcomer has little or no experience in IT Asset Management. Many professionals do not initially plan to work in ITAM — they are often moved into the role from procurement, IT operations, finance, or service management. Because of this, newcomers may feel uncertain about:"
     },
     {
       "id": 17,
-      "source": "lms_course_sheet",
-      "text": "Delivery type: On Demand. Category: ITAM BEST PRACTICES & DISCIPLINES. Sub category: ISO/IEC 19770-1. Course: ISO/IEC 19770-1. Duration: 80 minutes. Course: Introduction to ISO/IEC 19770-1. Duration: 41 minutes."
+      "source": "doc3_advisory",
+      "text": "• how ITAM fits within the organisation• how licensing works• how asset governance processes operate The first goal for newcomers is building foundational understanding. Recommended Learning Path Step 1 – Start with ITAM Fundamentals Begin with: ITAM 101 This course explains the basic concepts of IT Asset Management and how organisations manage software and hardware assets. Step 2 – Understand the Operational Process Next, take: Practical IT Asset Manager This course is widely recommended as the core foundational course on the platform. It explains: • ITAM maturity• operational visibility• how different parts of ITAM work together Step 3 – Choose a Direction After understanding the fundamentals, users usually move toward a more specific area. Common directions include: Software Asset Management (SAM) Recommended courses: Introduction to Software LicensingContract NegotiationAudit Defense"
     },
     {
       "id": 18,
-      "source": "lms_course_sheet",
-      "text": "Delivery type: On Demand. Category: ITAM BEST PRACTICES & DISCIPLINES. Sub category: Building & Delivering an Asset Management Strategy. Course: Building & Delivering an Asset Management Strategy. Duration: 85 minutes."
+      "source": "doc3_advisory",
+      "text": "Hardware Asset Management (HAM) Recommended course: Hardware Asset Management This course explains why hardware management is the foundation for strong software asset governance. Step 4 – Explore Publisher Licensing Most newcomers eventually begin learning publisher licensing, often starting with Microsoft licensing. Users should start with the publisher that is most relevant to their organisation. 4. Audience Type 2 – The Practitioner Profile Practitioners already work in IT Asset Management or Software Asset Management. They usually understand what good ITAM practices look like, but they often face operational challenges such as: • limited team size• large software environments• licensing complexity• limited visibility into asset data A common scenario is a small ITAM team managing licensing compliance for tens of thousands of users. Key Challenge"
     },
     {
       "id": 19,
-      "source": "lms_course_sheet",
-      "text": "Delivery type: On Demand. Category: ITAM BEST PRACTICES & DISCIPLINES. Sub category: Cybersecurity & ITAM. Course: Cybersecurity & ITAM. Duration: 116 minutes."
+      "source": "doc3_advisory",
+      "text": "Many practitioners already have ITAM tools, but the underlying process and governance structure may not yet be mature. In these cases, the goal is to focus on process maturity before tools. Recommended Learning Path Step 1 – Strengthen Process Foundations Even experienced practitioners are encouraged to begin with: Practical IT Asset Manager This course helps teams understand how to build sustainable processes before expanding tooling or automation. Step 2 – Focus on High-Impact Vendors Rather than attempting to manage every vendor immediately, teams should focus on the software vendors representing the largest portion of spend. In most organisations, the top 10 publishers account for roughly 80% of licensing cost and risk. Courses should therefore prioritise the most relevant publishers. Step 3 – Build Licensing Depth Practitioners often benefit from courses covering:"
     },
     {
       "id": 20,
-      "source": "lms_course_sheet",
-      "text": "Delivery type: On Demand. Category: ITAM BEST PRACTICES & DISCIPLINES. Sub category: ITAM 101. Course: ITAM 101. Duration: 67 minutes."
+      "source": "doc3_advisory",
+      "text": "• Microsoft licensing• IBM licensing• Oracle licensing• SAP licensing• VMware licensing These publishers frequently appear in licensing audits and compliance reviews. Step 4 – Stay Current with Industry Developments Practitioners should regularly participate in: • Live Sessions• Licensing updates• Audit defence guidance These sessions help professionals stay current with changes in licensing rules and vendor behaviour. 5. Audience Type 3 – The Leader Profile Leaders are typically responsible for ITAM strategy, governance, or team management. They usually already have: • defined processes• ITAM tooling• leadership support• a strategic roadmap for the next 12–18 months The leader's main objective is accelerating team capability and upskilling the organisation. Recommended Approach Leaders should focus on enabling their teams to learn efficiently. The platform supports this through leader features such as:"
     },
     {
       "id": 21,
-      "source": "lms_course_sheet",
-      "text": "Delivery type: On Demand. Category: CONCEPTS IMPACTING ITAM. Sub category: Sustainable IT: Essentials. Course: Sustainable IT: Essentials. Duration: 70 minutes."
+      "source": "doc3_advisory",
+      "text": "• assigning courses to team members• monitoring course completion• reviewing learning progress• structuring learning pathways These capabilities are available through the Leader Dashboard. Learning Path Options for Teams Leaders typically adopt one of two approaches. Structured Learning Pathway Specific courses are assigned to specific teams. Example: Support teamHardware asset management teamSoftware asset management teamAsset intelligence team This approach provides a clear and controlled learning structure. Flexible Learning Pathway Leaders provide recommended courses but allow open access to the catalogue. This approach allows team members to explore additional topics beyond their core responsibilities. 6. Summary of Learning Pathways Newcomer Starting point: ITAM 101 → Practical IT Asset Manager Goal: Build foundational knowledge and understand ITAM processes. Practitioner Starting point:"
     },
     {
       "id": 22,
-      "source": "lms_course_sheet",
-      "text": "Delivery type: On Demand. Category: CONCEPTS IMPACTING ITAM. Sub category: FinOps: Essentials. Course: FinOps: Essentials. Duration: 83 minutes."
+      "source": "doc3_advisory",
+      "text": "Practical IT Asset Manager → Publisher Licensing Courses Goal: Strengthen processes and deepen licensing expertise. Leader Starting point: Leader Dashboard and structured team learning pathways. Goal: Develop team capability and accelerate organisational maturity."
     },
     {
       "id": 23,
-      "source": "lms_course_sheet",
-      "text": "Delivery type: On Demand. Category: CONCEPTS IMPACTING ITAM. Sub category: ITAM for SaaS. Course: ITAM for SaaS. Duration: 120 minutes."
+      "source": "xlsx_courses",
+      "text": "Catalogue section: On-Demand. Delivery type: On-Demand. Learning area: ITAM Best Practices & Disciplines. Category: ITAM Best Practices & Disciplines. Course: Practical IT Asset Manager (PITAM). Duration: 68 minutes. Keywords: On-Demand | ITAM Best Practices & Disciplines | Practical IT Asset Manager (PITAM) | PITAM: Foundation."
     },
     {
       "id": 24,
-      "source": "lms_course_sheet",
-      "text": "Delivery type: On Demand. Category: CONCEPTS IMPACTING ITAM. Sub category: ITAM for IaaS. Course: ITAM for IaaS. Duration: 28 minutes."
+      "source": "xlsx_courses",
+      "text": "Catalogue section: On-Demand. Delivery type: On-Demand. Learning area: ITAM Best Practices & Disciplines. Category: ITAM Best Practices & Disciplines. Course: Practical IT Asset Manager (PITAM). Duration: 453 minutes. Keywords: On-Demand | ITAM Best Practices & Disciplines | Practical IT Asset Manager (PITAM) | PITAM: Practical IT Asset Manager."
     },
     {
       "id": 25,
-      "source": "lms_course_sheet",
-      "text": "Delivery type: On Demand. Category: CONCEPTS IMPACTING ITAM. Sub category: NIS 2: Essentials. Course: NIS 2: Essentials. Duration: 36 minutes."
+      "source": "xlsx_courses",
+      "text": "Catalogue section: On-Demand. Delivery type: On-Demand. Learning area: ITAM Best Practices & Disciplines. Category: ITAM Best Practices & Disciplines. Course: Audit Defence. Duration: 52 minutes. Keywords: On-Demand | ITAM Best Practices & Disciplines | Audit Defence | Audit Defence Fundamentals."
     },
     {
       "id": 26,
-      "source": "lms_course_sheet",
-      "text": "Delivery type: On Demand. Category: CONCEPTS IMPACTING ITAM. Sub category: ISO 27001: Essentials. Course: ISO 27001: Essentials. Duration: 45 minutes."
+      "source": "xlsx_courses",
+      "text": "Catalogue section: On-Demand. Delivery type: On-Demand. Learning area: ITAM Best Practices & Disciplines. Category: ITAM Best Practices & Disciplines. Course: Audit Defence. Duration: 31 minutes. Keywords: On-Demand | ITAM Best Practices & Disciplines | Audit Defence | Audit Circle."
     },
     {
       "id": 27,
-      "source": "lms_course_sheet",
-      "text": "Delivery type: On Demand. Category: SOFTWARE LICENSING & CONTRACTING. Sub category: IBM. Course: IBM: Essentials. Duration: 54 minutes. Course: IBM: Advanced. Duration: 95 minutes. Course: IBM: Sub-capacity & ILMT. Duration: 81 minutes. Course: IBM: ILS. Duration: 41 minutes. Course: IBM: Audit Defence. Duration: 92 minutes."
+      "source": "xlsx_courses",
+      "text": "Catalogue section: On-Demand. Delivery type: On-Demand. Learning area: ITAM Best Practices & Disciplines. Category: ITAM Best Practices & Disciplines. Course: Hardware Asset Management & ITAD. Duration: 141 minutes. Keywords: On-Demand | ITAM Best Practices & Disciplines | Hardware Asset Management & ITAD | Hardware Asset Management Practitioner."
     },
     {
       "id": 28,
-      "source": "lms_course_sheet",
-      "text": "Delivery type: On Demand. Category: SOFTWARE LICENSING & CONTRACTING. Sub category: Microsoft. Course: Microsoft Essentials: Introduction. Duration: 25 minutes. Course: Microsoft Essentials: Licensing. Duration: 75 minutes. Course: Microsoft Advanced: Azure. Duration: 25 minutes. Course: Microsoft Advanced: Power Platform. Duration: 42 minutes. Course: Microsoft Advanced: Server Based Licensing. Duration: 63 minutes. Course: Microsoft Advanced: Optimise. Duration: 47 minutes. Course: Microsoft Advanced: BYOL. Duration: 35 minutes."
+      "source": "xlsx_courses",
+      "text": "Catalogue section: On-Demand. Delivery type: On-Demand. Learning area: ITAM Best Practices & Disciplines. Category: ITAM Best Practices & Disciplines. Course: Hardware Asset Management & ITAD. Duration: 148 minutes. Keywords: On-Demand | ITAM Best Practices & Disciplines | Hardware Asset Management & ITAD | ITAD Foundation."
     },
     {
       "id": 29,
-      "source": "lms_course_sheet",
-      "text": "Delivery type: On Demand. Category: SOFTWARE LICENSING & CONTRACTING. Sub category: Microsoft Licensing Statement (MLS). Course: Microsoft Licensing Statement (MLS). Duration: 165 minutes."
+      "source": "xlsx_courses",
+      "text": "Catalogue section: On-Demand. Delivery type: On-Demand. Learning area: ITAM Best Practices & Disciplines. Category: ITAM Best Practices & Disciplines. Course: Contracting & Licensing. Duration: 141 minutes. Keywords: On-Demand | ITAM Best Practices & Disciplines | Contracting & Licensing | Contract Negotiation."
     },
     {
       "id": 30,
-      "source": "lms_course_sheet",
-      "text": "Delivery type: On Demand. Category: SOFTWARE LICENSING & CONTRACTING. Sub category: Adobe. Course: Adobe: Essentials. Duration: 54 minutes. Course: Adobe: Advanced. Duration: 105 minutes."
+      "source": "xlsx_courses",
+      "text": "Catalogue section: On-Demand. Delivery type: On-Demand. Learning area: ITAM Best Practices & Disciplines. Category: ITAM Best Practices & Disciplines. Course: Contracting & Licensing. Duration: 110 minutes. Keywords: On-Demand | ITAM Best Practices & Disciplines | Contracting & Licensing | Introduction to Software Licensing."
     },
     {
       "id": 31,
-      "source": "lms_course_sheet",
-      "text": "Delivery type: On Demand. Category: SOFTWARE LICENSING & CONTRACTING. Sub category: Autodesk. Course: Autodesk."
+      "source": "xlsx_courses",
+      "text": "Catalogue section: On-Demand. Delivery type: On-Demand. Learning area: ITAM Best Practices & Disciplines. Category: ITAM Best Practices & Disciplines. Course: ISO/IEC 19770-1. Duration: 80 minutes. Keywords: On-Demand | ITAM Best Practices & Disciplines | ISO/IEC 19770-1 | ISO/IEC 19770-1."
     },
     {
       "id": 32,
-      "source": "lms_course_sheet",
-      "text": "Delivery type: On Demand. Category: SOFTWARE LICENSING & CONTRACTING. Sub category: DocuSign. Course: DocuSign Licensing Course. Duration: 24 minutes."
+      "source": "xlsx_courses",
+      "text": "Catalogue section: On-Demand. Delivery type: On-Demand. Learning area: ITAM Best Practices & Disciplines. Category: ITAM Best Practices & Disciplines. Course: ISO/IEC 19770-1. Duration: 41 minutes. Keywords: On-Demand | ITAM Best Practices & Disciplines | ISO/IEC 19770-1 | Introduction to ISO/IEC 19770-1."
     },
     {
       "id": 33,
-      "source": "lms_course_sheet",
-      "text": "Delivery type: On Demand. Category: SOFTWARE LICENSING & CONTRACTING. Sub category: Oracle. Course: Oracle Licensing. Duration: 86 minutes. Course: Oracle: Fusion Middleware. Duration: 78 minutes. Course: Oracle: Java. Duration: 62 minutes."
+      "source": "xlsx_courses",
+      "text": "Catalogue section: On-Demand. Delivery type: On-Demand. Learning area: ITAM Best Practices & Disciplines. Category: ITAM Best Practices & Disciplines. Course: Building & Delivering an Asset Management Strategy. Duration: 85 minutes. Keywords: On-Demand | ITAM Best Practices & Disciplines | Building & Delivering an Asset Management Strategy | Building & Delivering an Asset Management Strategy."
     },
     {
       "id": 34,
-      "source": "lms_course_sheet",
-      "text": "Delivery type: On Demand. Category: SOFTWARE LICENSING & CONTRACTING. Sub category: Quest. Course: Quest Licensing. Duration: 26 minutes."
+      "source": "xlsx_courses",
+      "text": "Catalogue section: On-Demand. Delivery type: On-Demand. Learning area: ITAM Best Practices & Disciplines. Category: ITAM Best Practices & Disciplines. Course: Cybersecurity & ITAM. Duration: 116 minutes. Keywords: On-Demand | ITAM Best Practices & Disciplines | Cybersecurity & ITAM | Cybersecurity & ITAM."
     },
     {
       "id": 35,
-      "source": "lms_course_sheet",
-      "text": "Delivery type: On Demand. Category: SOFTWARE LICENSING & CONTRACTING. Sub category: Red Hat. Course: Red Hat Enterprise Linux (RHEL). Duration: 55 minutes."
+      "source": "xlsx_courses",
+      "text": "Catalogue section: On-Demand. Delivery type: On-Demand. Learning area: ITAM Best Practices & Disciplines. Category: ITAM Best Practices & Disciplines. Course: ITAM 101. Duration: 67 minutes. Keywords: On-Demand | ITAM Best Practices & Disciplines | ITAM 101 | ITAM 101."
     },
     {
       "id": 36,
-      "source": "lms_course_sheet",
-      "text": "Delivery type: On Demand. Category: SOFTWARE LICENSING & CONTRACTING. Sub category: Open Source Licensing. Course: Open Source Licensing. Duration: 71 minutes."
+      "source": "xlsx_courses",
+      "text": "Catalogue section: On-Demand. Delivery type: On-Demand. Learning area: Concepts. Category: Concepts. Course: Sustainable IT: Essentials. Duration: 70 minutes. Keywords: On-Demand | Concepts | Sustainable IT: Essentials | Sustainable IT: Essentials."
     },
     {
       "id": 37,
-      "source": "lms_course_sheet",
-      "text": "Delivery type: On Demand. Category: SOFTWARE LICENSING & CONTRACTING. Sub category: Open Text. Course: OpenText Essentials. Duration: 71 minutes."
+      "source": "xlsx_courses",
+      "text": "Catalogue section: On-Demand. Delivery type: On-Demand. Learning area: Concepts. Category: Concepts. Course: FinOps: Essentials. Duration: 83 minutes. Keywords: On-Demand | Concepts | FinOps: Essentials | FinOps: Essentials."
     },
     {
       "id": 38,
-      "source": "lms_course_sheet",
-      "text": "Delivery type: On Demand. Category: SOFTWARE LICENSING & CONTRACTING. Sub category: Salesforce. Course: Salesforce: Essentials. Duration: 60 minutes. Course: Salesforce: Advanced. Duration: 140 minutes."
+      "source": "xlsx_courses",
+      "text": "Catalogue section: On-Demand. Delivery type: On-Demand. Learning area: Concepts. Category: Concepts. Course: ITAM for SaaS. Duration: 120 minutes. Keywords: On-Demand | Concepts | ITAM for SaaS | ITAM for SaaS."
     },
     {
       "id": 39,
-      "source": "lms_course_sheet",
-      "text": "Delivery type: On Demand. Category: SOFTWARE LICENSING & CONTRACTING. Sub category: SAP. Course: SAP Licensing: Essentials. Duration: 105 minutes. Course: SAP Licensing: Advanced – How to. Duration: 187 minutes. Course: SAP Licensing Advanced: Hot Topics. Duration: 52 minutes."
+      "source": "xlsx_courses",
+      "text": "Catalogue section: On-Demand. Delivery type: On-Demand. Learning area: Concepts. Category: Concepts. Course: ITAM for IaaS. Duration: 28 minutes. Keywords: On-Demand | Concepts | ITAM for IaaS | ITAM for IaaS."
     },
     {
       "id": 40,
-      "source": "lms_course_sheet",
-      "text": "Delivery type: On Demand. Category: SOFTWARE LICENSING & CONTRACTING. Sub category: ServiceNow. Course: ServiceNow Licensing: Essentials. Duration: 41 minutes."
+      "source": "xlsx_courses",
+      "text": "Catalogue section: On-Demand. Delivery type: On-Demand. Learning area: Concepts. Category: Concepts. Course: NIS 2: Essentials. Duration: 36 minutes. Keywords: On-Demand | Concepts | NIS 2: Essentials | NIS 2: Essentials."
     },
     {
       "id": 41,
-      "source": "lms_course_sheet",
-      "text": "Delivery type: On Demand. Category: SOFTWARE LICENSING & CONTRACTING. Sub category: Vmware. Course: Legacy VMware Licensing. Duration: 78 minutes. Course: VMware by Broadcom: Agreements & Products. Duration: 84 minutes."
+      "source": "xlsx_courses",
+      "text": "Catalogue section: On-Demand. Delivery type: On-Demand. Learning area: Concepts. Category: Concepts. Course: ISO 27001: Essentials. Duration: 45 minutes. Keywords: On-Demand | Concepts | ISO 27001: Essentials | ISO 27001: Essentials."
     },
     {
       "id": 42,
-      "source": "lms_course_sheet",
-      "text": "Delivery type: On Demand. Category: SOFTWARE LICENSING & CONTRACTING. Sub category: Citrix. Course: Citrix: Essentials. Duration: 45 minutes. Course: Citrix: Advanced. Duration: 52 minutes."
+      "source": "xlsx_courses",
+      "text": "Catalogue section: On-Demand. Delivery type: On-Demand. Learning area: Licensing & Contracting. Category: Licensing & Contracting. Course: IBM. Duration: 54 minutes. Keywords: On-Demand | Licensing & Contracting | IBM | IBM: Essentials."
     },
     {
       "id": 43,
-      "source": "lms_course_sheet",
-      "text": "Delivery type: On Demand. Category: ITAM TOOLS. Sub category: Service Now. Course: ServiceNow: Asset Management Overview. Duration: 55 minutes. Course: ServiceNow: Software Asset Management. Duration: 42 minutes. Course: ServiceNow: Hardware Asset Management. Duration: 47 minutes. Course: ServiceNow: Cloud Cost Management. Duration: 47 minutes. Course: ServiceNow SAM Pro Demo. Duration: 80 minutes."
+      "source": "xlsx_courses",
+      "text": "Catalogue section: On-Demand. Delivery type: On-Demand. Learning area: Licensing & Contracting. Category: Licensing & Contracting. Course: IBM. Duration: 95 minutes. Keywords: On-Demand | Licensing & Contracting | IBM | IBM: Advanced."
     },
     {
       "id": 44,
-      "source": "lms_course_sheet",
-      "text": "Delivery type: On Demand. Category: ITAM TOOLS. Sub category: Flexera. Course: Flexera One IT operations. Duration: 367 minutes. Course: Flexera One for SaaS. Duration: 60 minutes."
+      "source": "xlsx_courses",
+      "text": "Catalogue section: On-Demand. Delivery type: On-Demand. Learning area: Licensing & Contracting. Category: Licensing & Contracting. Course: IBM. Duration: 81 minutes. Keywords: On-Demand | Licensing & Contracting | IBM | IBM: Sub-capacity & ILMT."
     },
     {
       "id": 45,
-      "source": "lms_course_sheet",
-      "text": "Delivery type: On Demand. Category: ITAM TOOLS. Sub category: License Dashboard. Course: License Dashboard - SAM Essentials. Duration: 30 minutes."
+      "source": "xlsx_courses",
+      "text": "Catalogue section: On-Demand. Delivery type: On-Demand. Learning area: Licensing & Contracting. Category: Licensing & Contracting. Course: IBM. Duration: 41 minutes. Keywords: On-Demand | Licensing & Contracting | IBM | IBM: ILS."
     },
     {
       "id": 46,
-      "source": "lms_course_sheet",
-      "text": "Delivery type: On Demand. Category: ITAM TOOLS. Sub category: Xensam. Course: Xensam - Gaining Control Of Your IT Environment. Duration: 69 minutes."
+      "source": "xlsx_courses",
+      "text": "Catalogue section: On-Demand. Delivery type: On-Demand. Learning area: Licensing & Contracting. Category: Licensing & Contracting. Course: IBM. Duration: 92 minutes. Keywords: On-Demand | Licensing & Contracting | IBM | IBM: Audit Defence."
     },
     {
       "id": 47,
-      "source": "lms_course_sheet",
-      "text": "Delivery type: On Demand. Category: ITAM TOOLS. Sub category: Snow Atlas. Course: Snow Atlas User Course. Duration: 300 minutes."
+      "source": "xlsx_courses",
+      "text": "Catalogue section: On-Demand. Delivery type: On-Demand. Learning area: Licensing & Contracting. Category: Licensing & Contracting. Course: Microsoft. Duration: 25 minutes. Keywords: On-Demand | Licensing & Contracting | Microsoft | Microsoft Essentials: Introduction."
     },
     {
       "id": 48,
-      "source": "catalogue_pdf",
-      "text": "Course Catalogue 2026 lisa.training -- 1 of 25 -- LISA COURSE CATALOGUE | 2 Welcome to LISA! LISA was founded in 2017, originally as part of the ITAM Review, however it became its own entity in 2021 with a clear purpose: to close a critical gap in the market for practical, real-world IT Asset Management (ITAM), Software Asset Management (SAM), and software licensing training. From the very beginning, we set out to do things differently. Our first course, Practical ITAM, was designed to give professionals a clear confident understanding of the 12 elements of world-class ITAM. Today, LISA offers 60+ courses (and growing) across ITAM disciplines, ITAM tools, ITAM concepts, and software licensing. Every course we create is driven by one question: ‘Will this genuinely help someone do their job better?’ Our content is shaped by real scenarios, evolving technologies, and the"
+      "source": "xlsx_courses",
+      "text": "Catalogue section: On-Demand. Delivery type: On-Demand. Learning area: Licensing & Contracting. Category: Licensing & Contracting. Course: Microsoft. Duration: 75 minutes. Keywords: On-Demand | Licensing & Contracting | Microsoft | Microsoft Essentials: Licensing."
     },
     {
       "id": 49,
-      "source": "catalogue_pdf",
-      "text": "fast-changing realities of IT management. We stay proactive, not reactive and constantly look to refresh our courses, so we are always providing the most relevant updates. Pure and simple. Live online training Join our live training sessions held throughout the year and open to all who want to experience LISA training. Visit our website’s training calendar to explore upcoming sessions and secure your spot. Unlock your 30-day free trial By signing up to a free trial, you will receive a login to an introductory version of our learning hub. Here you will be able to experience learning modules, watch our latest training recordings and register for upcoming live training sessions. There is no obligation, and no credit card is required to sign up. Start your free trial. Here’s what you can expect when you study with LISA: • Learn from industry-leading experts with decades of experience."
+      "source": "xlsx_courses",
+      "text": "Catalogue section: On-Demand. Delivery type: On-Demand. Learning area: Licensing & Contracting. Category: Licensing & Contracting. Course: Microsoft. Duration: 25 minutes. Keywords: On-Demand | Licensing & Contracting | Microsoft | Microsoft Advanced: Azure."
     },
     {
       "id": 50,
-      "source": "catalogue_pdf",
-      "text": "• Access regularly updated course materials that feature real-world scenarios. • Enjoy an expanding range of courses and topics. • Study when you want and from wherever you want with our flexible learning eco-system – live in-person, live online, and on-demand. • Benefit from the world-wide LISA community of your peers – connect, seek guidance, and offer support. • Gain digital badges to recognise and celebrate your hard work and achievements. Find out more about our Credly digital badges. -- 2 of 25 -- LISA COURSE CATALOGUE | 3 Welcome 02 Software Licensing 04–10 ITAM Disciplines 11–13 ITAM Tools 14–15 ITAM Concepts 16–17 Course Leaders 18–23 Contact us 24 Contents “I’ve found the LISA platform a real asset to my day-to-day work. Having the course content, exam, and certification in one platform and being able to return to exactly where you got to previously,"
+      "source": "xlsx_courses",
+      "text": "Catalogue section: On-Demand. Delivery type: On-Demand. Learning area: Licensing & Contracting. Category: Licensing & Contracting. Course: Microsoft. Duration: 42 minutes. Keywords: On-Demand | Licensing & Contracting | Microsoft | Microsoft Advanced: Power Platform."
     },
     {
       "id": 51,
-      "source": "catalogue_pdf",
-      "text": "when you’re busy, is invaluable.” HELEN LEWIS MORGAN SINDALL GROUP PLC. -- 3 of 25 -- LISA COURSE CATALOGUE | 4 > Microsoft Essentials: Introduction to Microsoft This course provides a comprehensive introduction to Microsoft. You’ll also gain insights into products/services and learn the basic structure of different license and agreement models. It covers: • Microsoft SaaS products • Cloud and On-premise products • Microsoft license models • Microsoft agreement models • Software Assurance 7 Modules 25 Minutes Course Leader: Kelly Yip > Microsoft Licensing Statement Explore the Microsoft License Statement (MLS) document, guiding you through normalisation and integration into your SAM tool. Using a real MLS document, we demonstrate data interpretation, key considerations, and methods to ensure accurate integration into your SAM solution."
+      "source": "xlsx_courses",
+      "text": "Catalogue section: On-Demand. Delivery type: On-Demand. Learning area: Licensing & Contracting. Category: Licensing & Contracting. Course: Microsoft. Duration: 63 minutes. Keywords: On-Demand | Licensing & Contracting | Microsoft | Microsoft Advanced: Server Based Licensing."
     },
     {
       "id": 52,
-      "source": "catalogue_pdf",
-      "text": "7 Modules 2 Hours 45 Minutes Course Leader: Kelly Yip > Microsoft Essentials: Microsoft Licensing This course provides a deep-dive into how to license Microsoft software and services. Suitable for those new to Microsoft licensing, this course covers the fundamentals through to the more intricate details of licensing and agreements. It covers: • Office 365/Microsoft 365 • Enterprise Mobility Suite (EMS) • Dynamics 365 • Azure • On-premise software • Microsoft licensing programs 8 Modules 1 Hour 15 Minutes Course Leader: Kelly Yip Microsoft Licensing Certification Available > Microsoft Advanced: Bring Your Own Licenses (BYOL) Migrating to cloud can be a time consuming and costly process, and these challenges are only exacerbated by complex rules around licensing. The Microsoft Advanced Bring Your Own Licenses course will help you achieve better value from your existing license pool."
+      "source": "xlsx_courses",
+      "text": "Catalogue section: On-Demand. Delivery type: On-Demand. Learning area: Licensing & Contracting. Category: Licensing & Contracting. Course: Microsoft. Duration: 47 minutes. Keywords: On-Demand | Licensing & Contracting | Microsoft | Microsoft Advanced: Optimise."
     },
     {
       "id": 53,
-      "source": "catalogue_pdf",
-      "text": "6 Modules 35 Minutes Course Leader: Kelly Yip Software Licensing For all your software license management training needs, our Software Licensing courses cover all the major publishers you’d expect, while also offering a range of associated courses to round out and strengthen your learning. -- 4 of 25 -- LISA COURSE CATALOGUE | 5 Software Licensing – continued > Microsoft Advanced: Server Based Licensing This course provides a detailed guide for the complexities of licensing Windows Server and SQL Server in an on-premise environment. You’ll learn about the different versions/editions and how these impact different licensing models. It covers: • Windows Server 2012, 2016, 2019 & 2022 (and beyond) • Windows Server VM Licensing • SQL Server 2008 & 2012-2022 (and beyond) • SQL Server Virtualisation • Software Assurance 10 Modules 1 Hour 3 Minutes Course Leader: Kelly Yip"
+      "source": "xlsx_courses",
+      "text": "Catalogue section: On-Demand. Delivery type: On-Demand. Learning area: Licensing & Contracting. Category: Licensing & Contracting. Course: Microsoft. Duration: 35 minutes. Keywords: On-Demand | Licensing & Contracting | Microsoft | Microsoft Advanced: BYOL."
     },
     {
       "id": 54,
-      "source": "catalogue_pdf",
-      "text": "Microsoft Advanced Certification Available > Microsoft Advanced: Azure This course provides a comprehensive overview of the Azure platform and how to best utilise its services. It explores how to provision services, the benefits of reservations, and the Hybrid Use Benefit for SQL and Windows Server. It covers: • SQL - Infrastructure as a Service • SQL - Platform as a Service • Hybrid Use Benefit for Windows Server & SQL • Provisioning Services 8 Modules 25 Minutes Course Leader: Kelly Yip Microsoft Advanced Certification Available > Microsoft Advanced: Power Platform This course provides a full and detailed overview of the entire Power Platform range. You’ll learn about the different subscription models available and how to navigate the lines between free and paid for usage. It covers: • Power BI • Power Apps • Power Pages • Power Automate • Copilot Studio"
+      "source": "xlsx_courses",
+      "text": "Catalogue section: On-Demand. Delivery type: On-Demand. Learning area: Licensing & Contracting. Category: Licensing & Contracting. Course: Microsoft Licensing Statement (MLS). Duration: 165 minutes. Keywords: On-Demand | Licensing & Contracting | Microsoft Licensing Statement (MLS) | Microsoft Licensing Statement (MLS)."
     },
     {
       "id": 55,
-      "source": "catalogue_pdf",
-      "text": "8 Modules 42 Minutes Course Leader: Kelly Yip Microsoft Advanced Certification Available > Microsoft Advanced: Optimise This course thoroughly examines optimisation opportunities available and actively demonstrates how to achieve them. Using example data, it demonstrates different cost calculations across different server licensing models, highlighting how small changes can bring significant savings. It covers: • M365/O365 Optimisation guidance • Azure Cost Management • Windows Server cost calculations • SQL Server cost calculations 7 Modules 47 Minutes Course Leader: Kelly Yip Microsoft Advanced Certification Available -- 5 of 25 -- LISA COURSE CATALOGUE | 6 > Adobe: Essentials Gain a comprehensive overview of essential Adobe Licensing information, including the broad range of buying programs and key license agreement terms. 5 Modules 54 Minutes Course Leader: AJ Witt"
+      "source": "xlsx_courses",
+      "text": "Catalogue section: On-Demand. Delivery type: On-Demand. Learning area: Licensing & Contracting. Category: Licensing & Contracting. Course: Adobe. Duration: 54 minutes. Keywords: On-Demand | Licensing & Contracting | Adobe | Adobe: Essentials."
     },
     {
       "id": 56,
-      "source": "catalogue_pdf",
-      "text": "Adobe Certification Available > Adobe: Advanced This course provides a comprehensive overview of essential Adobe Licensing information including company overview, buying programs, and key license agreement terms. 6 Modules 1 Hour 45 Minutes Course Leader: AJ Witt Adobe Certification Available > Citrix: Essentials Gain a solid foundation for Citrix licensing. Learn buying programs and license agreement types. 5 Modules 45 Minutes Course Leader: AJ Witt > Citrix: Advanced Understand Citrix license metrics, master compliance strategies, learn how to maximise cost savings, and be well-prepared to effectively manage licensing- related risks and audits. 5 Modules 52 Minutes Course Leader: AJ Witt > DocuSign Licensing Learn how to prepare and deliver business reports, the DocuSign Enterprise Agreement, how to prepare cost centre and usage forecast reports, and what"
+      "source": "xlsx_courses",
+      "text": "Catalogue section: On-Demand. Delivery type: On-Demand. Learning area: Licensing & Contracting. Category: Licensing & Contracting. Course: Adobe. Duration: 105 minutes. Keywords: On-Demand | Licensing & Contracting | Adobe | Adobe: Advanced."
     },
     {
       "id": 57,
-      "source": "catalogue_pdf",
-      "text": "to pay attention to during contract negotiation. 4 Modules 24 Minutes Course Leader: Mátyás Jula > Quest: Licensing Gain a solid overview across a range of areas, from data management and protection to navigating an audit. Learn how to manage a Quest estate and track and report on Quest consumption. 8 Modules 30 Minutes Course Leader: Kristy Hawkins Certification Available Software Licensing – continued -- 6 of 25 -- LISA COURSE CATALOGUE | 7 > IBM: Essentials This course is the gateway to understanding IBM licensing. • Gain a comprehensive understanding of various IBM contracts and agreements (including the Client Relationship Agreement (CRA), International Program License (IPLA), Passport Advantage Agreements (PA). • Acquire foundational knowledge of IBM’s standard metrics (such as Value Units, Capacity-Based metrics, and User-Based metrics)."
+      "source": "xlsx_courses",
+      "text": "Catalogue section: On-Demand. Delivery type: On-Demand. Learning area: Licensing & Contracting. Category: Licensing & Contracting. Course: Autodesk. Duration: Not specified. Keywords: On-Demand | Licensing & Contracting | Autodesk | Autodesk."
     },
     {
       "id": 58,
-      "source": "catalogue_pdf",
-      "text": "• Explore cloud and virtualisation technologies, including containers. • Discover critical considerations when licensing and utilising IBM software. 5 Modules 54 Minutes Course Leader: Miriam Redding IBM Licensing Certification Available > IBM: Sub-capacity & ILMT The third course in our IBM series, it builds upon the foundational courses required to understand and master the complex landscape that is IBM licensing. It provides a detailed explanation of IBM’s sub-capacity eligibility terms, and hands on instructions on setting up, operating and maintaining the IBM License Metric Tool (ILMT). 5 Modules 1 Hour 21 Minutes Course Leader: Eric Chiu Software Licensing – continued > IBM: Advanced This course builds on the IBM: Essentials course. • Discover the pre-Cloud Pak licensing model for Message Que (MQ), how Cloud Paks influence licensing and which Cloud Pak offerings include MQ."
+      "source": "xlsx_courses",
+      "text": "Catalogue section: On-Demand. Delivery type: On-Demand. Learning area: Licensing & Contracting. Category: Licensing & Contracting. Course: DocuSign. Duration: 24 minutes. Keywords: On-Demand | Licensing & Contracting | DocuSign | DocuSign Licensing Course."
     },
     {
       "id": 59,
-      "source": "catalogue_pdf",
-      "text": "• Learn about Cloud Paks, including Cloud Pak for Integration, Cloud Pak for Data, and others. • Learn how WebSphere Application Server (WAS) is affected by different editions and Cloud Pak offerings, including conversion rates to Virtual Processor Cores (VPCs). • Gain insights into InfoSphere products and the Information Server bundle. • Understand the nuances of alternative licensing arrangements, including how they diverge from standard terms and metrics and usage implications. 6 Modules 1 Hour 35 Minutes Course Leader: Miriam Redding IBM Licensing Certification Available > IBM: ILS (IBM License Service) This advanced course is the fourth in the IBM series, providing a solid understanding of Containerisation technology and IBM Container Licensing principles to support effective license management. 5 Modules 41 Minutes Course Leader: Eric Chiu -- 7 of 25 -- LISA COURSE CATALOGUE | 8"
+      "source": "xlsx_courses",
+      "text": "Catalogue section: On-Demand. Delivery type: On-Demand. Learning area: Licensing & Contracting. Category: Licensing & Contracting. Course: Oracle. Duration: 86 minutes. Keywords: On-Demand | Licensing & Contracting | Oracle | Oracle Licensing."
     },
     {
       "id": 60,
-      "source": "catalogue_pdf",
-      "text": "> IBM: Audit Defence Navigate every stage of an IBM licence compliance audit, from first notification to final settlement. Modules cover IBM’s audit ecosystem, high- risk metrics, proactive readiness, detailed lifecycle playbook, negotiation tactics, and appraisal of audit-alternative programmes IASP and CVA. 8 Modules 1 Hour 32 Minutes Course Leader: Eric Chiu > Open Source Licensing This course provides a comprehensive overview of open-source licensing, focusing on the key license types, their implications, and associated legal and compliance risks. 6 Modules 1 Hour 11 Minutes Course Leader: AJ Witt > OpenText: Essentials This course is an introduction to OpenText licensing, including Micro Focus. It provides the history of OpenText, an overview of their agreements, contracts and license terms, and give more information about common license metrics employed by the vendor."
+      "source": "xlsx_courses",
+      "text": "Catalogue section: On-Demand. Delivery type: On-Demand. Learning area: Licensing & Contracting. Category: Licensing & Contracting. Course: Oracle. Duration: 78 minutes. Keywords: On-Demand | Licensing & Contracting | Oracle | Oracle: Fusion Middleware."
     },
     {
       "id": 61,
-      "source": "catalogue_pdf",
-      "text": "5 Modules 1 Hour 11 Minutes Course Leader: Barry Pilling Certification Available Software Licensing – continued > Oracle Licensing A comprehensive beginners guide through the essential principles of Oracle licensing, building towards advanced topics critical for real-world application. From Oracle contracts and agreements, Database Licensing Fundamentals and Hard/Trusted/Soft Partitioning to Middleware Licensing and Managing databases in Oracle Cloud Infrastructure. 9 Modules 1 Hour 26 Minutes Course Leader: Kelly Yip Exam Certification Available > Oracle: Java Learn about the three key categories of risk associated with Oracle Java and how to effectively manage them. 5 Modules 1 Hour 2 Minutes Course Leader: Roy Reijnen > Oracle: Fusion Middleware Understand the pivotal role Middleware plays in supporting the application"
+      "source": "xlsx_courses",
+      "text": "Catalogue section: On-Demand. Delivery type: On-Demand. Learning area: Licensing & Contracting. Category: Licensing & Contracting. Course: Oracle. Duration: 62 minutes. Keywords: On-Demand | Licensing & Contracting | Oracle | Oracle: Java."
     },
     {
       "id": 62,
-      "source": "catalogue_pdf",
-      "text": "stack and the challenges associated with its licensing. This course also covers how key Oracle Fusion Middleware programs/products (such as Forms and Reports, Internet Application Server, and WebLogic) are used and licensed. It also provides guidance on how to mitigate risks and optimise spend. 13 Modules 1 Hour 18 Minutes Course Leader: Adrian Cristache -- 8 of 25 -- LISA COURSE CATALOGUE | 9 > Red Hat Enterprise Linux (RHEL) Learn about Red Hat Enterprise Linux subscription rules, rights, grants, and restrictions in physical, virtual, and cloud platforms. This course also covers some of the key concepts about open source software vs proprietary vendors and how to track and report on Red Hat RHEL consumption. 9 Modules 55 Minutes Course Leader: Rebecca Horton > Salesforce: Essentials Salesforce has expanded beyond CRM offering solutions that include"
+      "source": "xlsx_courses",
+      "text": "Catalogue section: On-Demand. Delivery type: On-Demand. Learning area: Licensing & Contracting. Category: Licensing & Contracting. Course: Quest. Duration: 26 minutes. Keywords: On-Demand | Licensing & Contracting | Quest | Quest Licensing."
     },
     {
       "id": 63,
-      "source": "catalogue_pdf",
-      "text": "eCommerce, Marketing, Analytics. This course introduces Salesforce’s products and strategy, contracts and buying programs and compliance information. 5 Modules 1 Hour Course Leader: AJ Witt Salesforce certificate available > Salesforce: Advanced Building on the fundamentals learned in the Salesforce Essentials Course Salesforce Advanced takes you deeper into the topic. You will gain an understanding of Platform licensing, licensing acquired products such as Tableau & Slack, Metrics, Enterprise License Agreements and more. 9 Modules 2 Hours 20 Minutes Course Leader: AJ Witt Salesforce certificate available > SAP Licensing: Essentials – A Guide This foundational course addresses the basic principles and concepts of SAP licensing. Starting with an introduction, SAP license agreements for both on-premise software and cloud services, followed by the three categories of"
+      "source": "xlsx_courses",
+      "text": "Catalogue section: On-Demand. Delivery type: On-Demand. Learning area: Licensing & Contracting. Category: Licensing & Contracting. Course: Red Hat. Duration: 55 minutes. Keywords: On-Demand | Licensing & Contracting | Red Hat | Red Hat Enterprise Linux (RHEL)."
     },
     {
       "id": 64,
-      "source": "catalogue_pdf",
-      "text": "Direct (Named Users & Engines), Indirect & Digital and SAP Application Access, database licensing and finally an introduction to SAP’s commercial models. 12 Modules 1 Hour 45 Minutes Course Leader: Sharon Ryan Certification Available > SAP Licensing: Advanced – How to Designed for professionals managing SAP compliance and optimisation, this course offers practical, actionable steps: • Navigating SAP portals and resources • Analysing on-premise and cloud agreements • Building a consolidated entitlement view • Delivering an Effective License Position (ELP) • Measuring indirect and digital access impact • Running the STAR Report • Preparing for SAP license audits 12 Modules 3 Hours 7 Minutes Course Leader: Sharon Ryan Software Licensing – continued -- 9 of 25 -- LISA COURSE CATALOGUE | 10 > SAP Licensing Advanced: Hot Topics"
+      "source": "xlsx_courses",
+      "text": "Catalogue section: On-Demand. Delivery type: On-Demand. Learning area: Licensing & Contracting. Category: Licensing & Contracting. Course: Open Source Licensing. Duration: 71 minutes. Keywords: On-Demand | Licensing & Contracting | Open Source Licensing | Open Source Licensing."
     },
     {
       "id": 65,
-      "source": "catalogue_pdf",
-      "text": "SAP licensing evolves rapidly. This is an open-ended course that will keep evolving to ensure you are up to date with the latest changes, for now it includes: • RISE with SAP and migration paths • New product lines like BTP, BDC, and Joule • Adjustments to commercial models • AI and automation impact on licensing • Conversion options and negotiation tactics 4 Modules 52 Minutes Course Leader: Sharon Ryan > ServiceNow Licensing: Essentials ServiceNow licensing can be complex, so this course is designed to clarify how ServiceNow licensing works across its main product offerings through real-world examples and practical insights. It breaks down key licensing models, cost structures, and common pitfalls, providing you the knowledge needed to make informed decisions and optimize your ServiceNow investment. 6 Modules 41 Minutes Course Leader: Jocelyn Hamelin > Legacy VMware Licensing"
+      "source": "xlsx_courses",
+      "text": "Catalogue section: On-Demand. Delivery type: On-Demand. Learning area: Licensing & Contracting. Category: Licensing & Contracting. Course: Open Text. Duration: 71 minutes. Keywords: On-Demand | Licensing & Contracting | Open Text | OpenText Essentials."
     },
     {
       "id": 66,
-      "source": "catalogue_pdf",
-      "text": "With so much change around VMware, this course gives you a thorough understanding of the vendor’s legacy licensing to enable you to continue to manage perpetual licenses and understand your rights. 5 Modules 1 Hour 18 Minutes Course Leader: Barry Pilling Certification Available > VMware by Broadcom – Agreements & Products Offering an overview of VMware licensing products since Broadcom acquired the vendor. The course provides an overview of the vendor and what has happened since the acquisition, takes you through the new agreements Broadcom are using for VMware products, helps you to understand key VMware by Broadcom products and license metrics and, finally, provides an overview of the Broadcom renewals and audit processes. 6 Modules 1 Hour 24 Minutes Course Leader: Barry Pilling Certification Available Software Licensing – continued -- 10 of 25 -- LISA COURSE CATALOGUE | 11"
+      "source": "xlsx_courses",
+      "text": "Catalogue section: On-Demand. Delivery type: On-Demand. Learning area: Licensing & Contracting. Category: Licensing & Contracting. Course: Salesforce. Duration: 60 minutes. Keywords: On-Demand | Licensing & Contracting | Salesforce | Salesforce: Essentials."
     },
     {
       "id": 67,
-      "source": "catalogue_pdf",
-      "text": "> Audit Circle Gain a practical guide to handling audits. This course focuses on the ‘The Five Ps’, a methodology our Course Leaders have used for years to successfully navigate audits. 7 Modules 31 Minutes Course Leaders: Julia Veall, Rick Scheffer > Audit Defence Fundamentals Software audits are a fact of life. Every organisation that uses major software publishers will face one at some point, yet very few are truly prepared. This course gives you the foundations you need to understand how audits work, why they happen, and how to respond with confidence. Drawing on real-world examples and practical advice, we’ll cover the essentials of audit defence and show you how to put strong practices in place so that an audit, if it comes, is no longer a crisis but a controlled process. 7 Modules 52 Minutes Course Leader: Martin Thompson Certification Available ITAM Disciplines"
+      "source": "xlsx_courses",
+      "text": "Catalogue section: On-Demand. Delivery type: On-Demand. Learning area: Licensing & Contracting. Category: Licensing & Contracting. Course: Salesforce. Duration: 140 minutes. Keywords: On-Demand | Licensing & Contracting | Salesforce | Salesforce: Advanced."
     },
     {
       "id": 68,
-      "source": "catalogue_pdf",
-      "text": "Our ITAM disciplines courses cover vital business practices that support smarter decision-making, stronger governance, and improved operational efficiency. > Contract Negotiation Gain best practice guidance and learn how to negotiate across all aspects of the contracting process to help you effectively participate in commercial negotiations. 9 Modules 2 Hours 21 Minutes Course Leader: Martin Chalkley > Introduction to Software Licensing This is an entry-level introduction to software licensing in the context of IT Asset Management. 7 Modules 1 Hour 50 Minutes Course Leader: AJ Witt > Building & Delivering an Asset Management Strategy Learn how to develop an asset management strategy aligned to your organisation’s goals, including tools and methodologies, metrics and KPIs, aligning to stakeholder expectations, and more. 8 Modules 1 Hour 25 Minutes"
+      "source": "xlsx_courses",
+      "text": "Catalogue section: On-Demand. Delivery type: On-Demand. Learning area: Licensing & Contracting. Category: Licensing & Contracting. Course: SAP. Duration: 105 minutes. Keywords: On-Demand | Licensing & Contracting | SAP | SAP Licensing: Essentials."
     },
     {
       "id": 69,
-      "source": "catalogue_pdf",
-      "text": "Course Leaders: Michael Rainer, Mátyás Jula -- 11 of 25 -- LISA COURSE CATALOGUE | 12 > Introduction to ISO/IEC 19770-1 Gain a solid understanding of the intricacies of this ISO ITAM standard and its significance in steering the course of organisational management. 7 Modules 41 Minutes Course Leader: Martin Thompson > ITAD Foundation Gain a full understanding of IT Asset Dispositon (ITAD) from an ITAM perspective, enabling you to assess and improve your current disposition program, or, start from scratch. 6 Modules 2 Hours 28 Minutes Course Leaders: Bob Johnson, Ryan Laber, Kyle Marks, AJ Witt > HAM Practitioner Gain fundamental knowledge about Hardware Asset Management and how to implement an effective HAM strategy. Topics include: HAM fundamentals, how to assess your HAM maturity level, planning, compliance, risk management, and more. 19 Modules 2 Hours 21 Minutes"
+      "source": "xlsx_courses",
+      "text": "Catalogue section: On-Demand. Delivery type: On-Demand. Learning area: Licensing & Contracting. Category: Licensing & Contracting. Course: SAP. Duration: 187 minutes. Keywords: On-Demand | Licensing & Contracting | SAP | SAP Licensing: Advanced – How to."
     },
     {
       "id": 70,
-      "source": "catalogue_pdf",
-      "text": "Course Leaders: Martin Chalkley, Piotr Jurkiewics, Kyle Marks, Michael Rainer, Martin Thompson, Tom Watson Certification Available > ISO/IEC 19770-1 Practitioner Get an overview of the ISO 19770-1 requirements and how to get ready for certification. This course goes through what ISO 19770-1’s management system and PDCA principles are and how to build a management system suitable for certification. There will also be a closer look at the audit process itself. 14 Modules 1 Hour 20 Minutes Course Leader: Yorick Heijink Certification Available > Cybersecurity & ITAM This course explores the intersection of Cybersecurity and IT Asset Management (ITAM), emphasising how effective and efficient IT asset tracking enhances and elevates IT security posture. Learners will gain insights into identifying Software Bill of Material, vulnerabilities, managing asset lifecycles,"
+      "source": "xlsx_courses",
+      "text": "Catalogue section: On-Demand. Delivery type: On-Demand. Learning area: Licensing & Contracting. Category: Licensing & Contracting. Course: SAP. Duration: 52 minutes. Keywords: On-Demand | Licensing & Contracting | SAP | SAP Licensing Advanced: Hot Topics."
     },
     {
       "id": 71,
-      "source": "catalogue_pdf",
-      "text": "ensuring compliance, and supporting proactive security measures. The course combines technical concepts with real-world practices to build a strong foundation for understanding attack surface protecting organisational infrastructure, through integrated ITAM and cybersecurity strategies. 5 Modules 1 Hour 56 Minutes Course Leaders: Dinesh Mehn, Krishna Prasad Boddani, Gursharan Singh ITAM Disciplines – continued -- 12 of 25 -- LISA COURSE CATALOGUE | 13 ITAM Disciplines – continued > ITAM 101 This course offers a practical, whiteboard-powered introduction to the essential concepts, practices, and real-world realities of IT Asset Management. It provides learners a clear, confident grounding in ITAM, SAM, and HAM, all using real examples, simple explanation, and a focus on what actually works. 26 Modules 1 Hour 7 Minutes Course Leader: Martin Thompson > PITAM Foundation"
+      "source": "xlsx_courses",
+      "text": "Catalogue section: On-Demand. Delivery type: On-Demand. Learning area: Licensing & Contracting. Category: Licensing & Contracting. Course: ServiceNow. Duration: 41 minutes. Keywords: On-Demand | Licensing & Contracting | ServiceNow | ServiceNow Licensing: Essentials."
     },
     {
       "id": 72,
-      "source": "catalogue_pdf",
-      "text": "This course provides an independent view of ITAM best practices, processes, and technology. 5 Modules 1 Hour 8 Minutes Course Leader: Martin Thompson > PITAM Practical IT Asset Manager Explore stakeholder engagement, complex dependencies, ITAM implementation phases, and how to reclaim assets. Gain the knowledge and skills to address inefficient asset utilisation, costly software license compliance issues, and inadequate risk management associated with IT assets. Learn solutions to common barriers, including difficulties in demonstrating the value of ITAM initiatives to stakeholders. 12 Modules 7 Hours 33 Minutes Course Leader: Martin Thompson Certification Available An annual subscription to LISA gives you 24/7 access to all LISA courses and materials. -- 13 of 25 -- LISA COURSE CATALOGUE | 14 > Flexera One ITAM Operations"
+      "source": "xlsx_courses",
+      "text": "Catalogue section: On-Demand. Delivery type: On-Demand. Learning area: Licensing & Contracting. Category: Licensing & Contracting. Course: Vmware. Duration: 78 minutes. Keywords: On-Demand | Licensing & Contracting | Vmware | Legacy VMware Licensing."
     },
     {
       "id": 73,
-      "source": "catalogue_pdf",
-      "text": "Learn how to leverage the operational features of Flexera One, navigating the interface and delving into fundamental aspects of IT asset management, including licensing, procurement, contracts, assets, inventory and more. 16 Modules 6 Hours 7 Minutes Course Leader: Steve Cowherd > License Dashboard: SAM Essentials Gain an overview of License Dashboard tools, portal, and the SAM Essentials programme – training and support to accelerate your SAM programme and maintain momentum. 3 Modules 30 Minutes Course Leaders: James Bell, Adam Green, Leah Rawlings > Xensam: Gaining Control of Your IT Environment Learn how Xupervisor can give full visibility and control over the IT environment, allowing users to access and navigate data and reports produced from the Xearch agent and the Xync connector. Xensam’s cloud-based, AI-powered platform has industry-leading software discovery"
+      "source": "xlsx_courses",
+      "text": "Catalogue section: On-Demand. Delivery type: On-Demand. Learning area: Licensing & Contracting. Category: Licensing & Contracting. Course: Vmware. Duration: 84 minutes. Keywords: On-Demand | Licensing & Contracting | Vmware | VMware by Broadcom: Agreements & Products."
     },
     {
       "id": 74,
-      "source": "catalogue_pdf",
-      "text": "capabilities, integrating data from the cloud, on-prem, and SaaS applications to provide total visibility of IT assets. 11 Modules 1 Hour 9 Minutes Course Leader: Ali Anware > ServiceNow: Asset Management Overview Gain a comprehensive understanding of ServiceNow’s ITAM product family and the value proposition of ServiceNow’s unified and integrated ITAM offering. Learn about the interactions between ITAM and ServiceNow products and features, such as CMDB and ESG, and third-party integrations, including SCCM. 6 Modules 54 Minutes Course Leader: Matt Brazil > ServiceNow: Hardware Asset Management Acquire a fundamental understanding of the hardware asset management capabilities offered by ServiceNow. Explore how ServiceNow employs native and third-party discovery integrations to identify, reconcile, deduplicate, and"
+      "source": "xlsx_courses",
+      "text": "Catalogue section: On-Demand. Delivery type: On-Demand. Learning area: Licensing & Contracting. Category: Licensing & Contracting. Course: Citrix. Duration: 45 minutes. Keywords: On-Demand | Licensing & Contracting | Citrix | Citrix: Essentials."
     },
     {
       "id": 75,
-      "source": "catalogue_pdf",
-      "text": "enrich hardware asset data to enhance visibility and improve decision making. Learn to navigate the hardware asset lifecycle within the NOW platform, including key integrations with other parts of the platform like contract management and configuration management. 7 Modules 47 Minutes Course Leader: Maria Marasigan-Leon ITAM Tools Our ITAM Tools courses provide practical, hands-on training in using the tools to optimise software and hardware across your organisation. -- 14 of 25 -- LISA COURSE CATALOGUE | 15 > ServiceNow: Software Asset Management Gain a comprehensive overview of the capabilities and features of ServiceNow’s SAM product offerings (Professional and Enterprise). Learn how ServiceNow can discover software installations (and SaaS consumption), ingests data from third parties, and then, normalizes the data. Learn how to add contracts and"
+      "source": "xlsx_courses",
+      "text": "Catalogue section: On-Demand. Delivery type: On-Demand. Learning area: Licensing & Contracting. Category: Licensing & Contracting. Course: Citrix. Duration: 52 minutes. Keywords: On-Demand | Licensing & Contracting | Citrix | Citrix: Advanced."
     },
     {
       "id": 76,
-      "source": "catalogue_pdf",
-      "text": "entitlements to the platform, publisher packs, and integrated and automated workflows. 7 Modules 42 Minutes Course Leader: Hannah Kirzhner > ServiceNow: Cloud Cost Management This foundational course provides a comprehensive overview of ServiceNow Cloud Cost Management. Discover how Cloud Cost Management can help your organisation better control and govern your cloud spend across AWS, Azure, and Google while integrating with the broader NOW platform. 7 Modules 47 Minutes Course Leader: Pedro Romero > ServiceNow: SAM Pro Demo Get a real-life explanation regarding how to set up ServiceNow SAM Pro through presentations and live demos. We discuss the requirements to set up ServiceNow SAM Pro and what to expect during the configuration process. 6 Modules 1 Hour 20 Minutes Course Leaders: Ghislain Bleton, Anna-Marie Christensen > Snow Atlas User"
+      "source": "xlsx_courses",
+      "text": "Catalogue section: On-Demand. Delivery type: On-Demand. Learning area: Tools. Category: Tools. Course: Service Now. Duration: 55 minutes. Keywords: On-Demand | Tools | Service Now | ServiceNow: Asset Management Overview."
     },
     {
       "id": 77,
-      "source": "catalogue_pdf",
-      "text": "Explore the Snow Atlas platform focusing on the SAM Core module - using demos, we walk through the functionalities available in the platform and consider how this tool can be used to manage compliance, as well as to optimise your license costs. You’ll be shown how to add/import and manage the data in the Snow platform, how to add/import licenses & agreements, and how to configure these in the platform correctly. Additionally, you will learn how to interpret the inventory data, and how to utilise the administrative functions of the platform. This course may also be used to guide individuals utilising Snow License Manager (the on-premises version), as the platforms apply similar logic. 12 Modules 5 Hours Course Leader: Kelly Yip ITAM Tools – continued “I love the way you can access ITAM and SAM training in bite-size chapters… all delivered by the industry’s leading experts.” MICHAEL RAINER"
+      "source": "xlsx_courses",
+      "text": "Catalogue section: On-Demand. Delivery type: On-Demand. Learning area: Tools. Category: Tools. Course: Service Now. Duration: 42 minutes. Keywords: On-Demand | Tools | Service Now | ServiceNow: Software Asset Management."
     },
     {
       "id": 78,
-      "source": "catalogue_pdf",
-      "text": "MANAGER SOFTWARE ASSET MANAGEMENT, NBN -- 15 of 25 -- LISA COURSE CATALOGUE | 16 ITAM Concepts IT Asset Management is constantly evolving, and our ITAM Concepts courses provide the opportunity to examine the impact of these changes. > Sustainable IT: Essentials Learn what sustainable IT is, why it’s important, key concepts, how to get started, how to build a sustainable IT Operational Program, and much more. 5 Modules 1 Hour 10 Minutes Course Leader: AJ Witt > FinOps: Essentials Learn how to manage cloud costs and effectively optimise technology investments. Gain insights into the foundational elements of the FinOps framework, essential data prerequisites, and the tools necessary for successful implementation. 5 Modules 1 Hour 23 Minutes Course Leaders: Rich Gibbons, Ryan Stefani > ITAM for IaaS This course focuses on cloud economics, containers, and managing license"
+      "source": "xlsx_courses",
+      "text": "Catalogue section: On-Demand. Delivery type: On-Demand. Learning area: Tools. Category: Tools. Course: Service Now. Duration: 47 minutes. Keywords: On-Demand | Tools | Service Now | ServiceNow: Hardware Asset Management."
     },
     {
       "id": 79,
-      "source": "catalogue_pdf",
-      "text": "risk in new environments. Course content will grow with new technologies, trends, and vendors. 2 Modules 28 Minutes Course Leader: AJ Witt > ITAM for SaaS This course defines SaaS for ITAM Managers and covers the differences between managing on-premises perpetual software and SaaS. It also provides an introduction to the people, processes, and tools needed for effective SaaS management. 5 Modules 2 Hours Course Leader: AJ Witt > ISO 27001: Essentials This foundational course introduces ISO/IEC 27001:2022 as a practical framework for managing information security. Participants learn the core principles of the CIA triad, risk management, and the Plan–Do–Check–Act cycle, while exploring Annex A controls and their application. The course highlights common implementation challenges, the benefits of a mature ISMS, and the role of accredited certification in building trust and compliance."
+      "source": "xlsx_courses",
+      "text": "Catalogue section: On-Demand. Delivery type: On-Demand. Learning area: Tools. Category: Tools. Course: Service Now. Duration: 47 minutes. Keywords: On-Demand | Tools | Service Now | ServiceNow: Cloud Cost Management."
     },
     {
       "id": 80,
-      "source": "catalogue_pdf",
-      "text": "6 Modules 45 Minutes Course Leader: Can Pinarci Certification Available -- 16 of 25 -- LISA COURSE CATALOGUE | 17 > NIS-2: Essentials This foundational introduction to the NIS2 Directive and its implications for organisations across Europe, offers a clear understanding of NIS2’s scope, obligations, and supervision model, with a focus on the three core requirements: governance (Article 20), minimum security measures (Article 21), and incident reporting (Article 23). By linking NIS2 to ISO/IEC 27001 as a supporting framework, the course equips participants with the knowledge to interpret legal requirements, identify implementation priorities, and strengthen organisational resilience against cyber risks. 5 Modules 36 Minutes Course Leader: Can Pinarci Certification Available ITAM Concepts – continued What courses are we planning? We’re constantly working behind the scenes to create new"
+      "source": "xlsx_courses",
+      "text": "Catalogue section: On-Demand. Delivery type: On-Demand. Learning area: Tools. Category: Tools. Course: Service Now. Duration: 80 minutes. Keywords: On-Demand | Tools | Service Now | ServiceNow SAM Pro Demo."
     },
     {
       "id": 81,
-      "source": "catalogue_pdf",
-      "text": "courses and improve our existing ones, so you always have access to the most relevant and up-to-date learning experience possible. We’re excited to share our latest roadmap, outlining what we’re planning to release next. While timelines and details may evolve, this will give you a view of what’s coming up. View roadmap. -- 17 of 25 -- LISA COURSE CATALOGUE | 18 Course Leaders Meet some of our trainers who are experts in their field and have decades of real-world experience. Matt Brazil ServiceNow Expert Matt is a Senior Solution Consultant at ServiceNow. His certifications include: Certified Implementation Specialist for both Hardware and Software Asset Management, ITIL v4, ServiceNow Certified System Administrator, and AWS Cloud practitioner. James Bell ITAM Expert James is a Senior ITAM Consultant with over a decade of experience in software and hardware asset"
+      "source": "xlsx_courses",
+      "text": "Catalogue section: On-Demand. Delivery type: On-Demand. Learning area: Tools. Category: Tools. Course: Flexera. Duration: 367 minutes. Keywords: On-Demand | Tools | Flexera | Flexera One IT operations."
     },
     {
       "id": 82,
-      "source": "catalogue_pdf",
-      "text": "management. He develops tailored ITAM strategies aligned with business goals, helping organisations maximise IT investments, optimise compliance, reduce costs, and mitigate risk. Ghislain Bleton ServiceNow Expert Ghislain is the President of LG6 Services Inc. and a recognised expert in ITAM, Software Asset Management and licensing. With over 15 years experience in IT asset management, he has specialised in software rights from major publishers and has spent the past five years working as an ITAM architect within ServiceNow. Ghislain is frequently invited as a SAM Pro expert to conferences organized by ServiceNow and ITAM Review, where he shares his insights on best practices and emerging trends in the field. Martin Chalkley ITAM Expert Martin brings 25 years of experience in IT asset management, vendor management and commercial management & procurement. He’s spanned diverse"
+      "source": "xlsx_courses",
+      "text": "Catalogue section: On-Demand. Delivery type: On-Demand. Learning area: Tools. Category: Tools. Course: Flexera. Duration: 60 minutes. Keywords: On-Demand | Tools | Flexera | Flexera One for SaaS."
     },
     {
       "id": 83,
-      "source": "catalogue_pdf",
-      "text": "industries such as: oil and gas, clean energy, telecoms, government, charities, infrastructure, inc. work with Gartner. His consultancy and training work across the UK, Middle East, Australia, Africa, and West Asia, focus on value for money and risk reduction. Eric Chiu IBM Licensing Expert Eric began his SAM career as an IBM license compliance auditor in the early 2000’s, conducting over 200 audits across the UK, Europe, and North America. Surprised by how often innocent non-compliance led to major penalties, he launched an independent SAM consultancy and coined the term “IBM audit defence”. He now shares his experience with the ITAM community through LISA. Ali Anwar Xensam Expert Ali is the Certification and Training Manager at Xensam. He has more than 10 years of IT experience covering IT support, data intelligence, SAM, and training. -- 18 of 25 -- LISA COURSE CATALOGUE | 19"
+      "source": "xlsx_courses",
+      "text": "Catalogue section: On-Demand. Delivery type: On-Demand. Learning area: Tools. Category: Tools. Course: License Dashboard. Duration: 30 minutes. Keywords: On-Demand | Tools | License Dashboard | License Dashboard - SAM Essentials."
     },
     {
       "id": 84,
-      "source": "catalogue_pdf",
-      "text": "Course Leaders – continued Adam Green Licensing Expert Adam has 10+ years’ experience supporting vendor and customer-led compliance reviews, with expertise in Microsoft and Adobe and Autodesk lead licensing and audit practices. As the industry moves to subscriptions and the cloud much of the work now focuses on identifying cost savings through implementing ITAM best practice and helping organisations understand their estate and licensing. Rich Gibbons Software Licensing Expert Rich has more than 20 years of ITAM experience. He has a deep focus on ITAM, SAM, FinOps and GreenOps. He started his career in software sales and holds more than 20 certificates from the FinOps Foundation, AWS, and Microsoft, among others. He is known for his software licensing expertise, love of hip-hop music, and colourful shirts. Kylie Fowler Audit Defence Expert"
+      "source": "xlsx_courses",
+      "text": "Catalogue section: On-Demand. Delivery type: On-Demand. Learning area: Tools. Category: Tools. Course: Xensam. Duration: 69 minutes. Keywords: On-Demand | Tools | Xensam | Xensam - Gaining Control Of Your IT Environment."
     },
     {
       "id": 85,
-      "source": "catalogue_pdf",
-      "text": "Kylie currently works as an independent consultant. She is skilled at leading vendor negotiations to drive outcomes that maximise IT investments and cost savings through efficient license management. Adrian Cristache Oracle Licensing Expert Adrian is a Senior Oracle Consultant and Project Manager with 12+ years of experience. He specialises in Oracle licensing and possesses technical expertise in Database, Middleware and Java programs. Steve Cowherd Flexera Expert Steve has managed software assets since the early 90s and has worked in many different aspects of ITAM. He started his Flexera career as a Principal Licensing Consultant before migrating to enablement where he remains to date. Anna-Marie Christensen ServiceNow Expert Anne-Marie has been working in IT Asset Management/ Procurement for over 19 years as an employee and a consultant. She is a Sr. SAM Analyst who specialises in"
+      "source": "xlsx_courses",
+      "text": "Catalogue section: On-Demand. Delivery type: On-Demand. Learning area: Tools. Category: Tools. Course: Snow Atlas. Duration: 300 minutes. Keywords: On-Demand | Tools | Snow Atlas | Snow Atlas User Course."
     },
     {
       "id": 86,
-      "source": "catalogue_pdf",
-      "text": "software rights for major publishers and for the past 5 years has also been a ServiceNow ITAM analyst. Jocelyn Hamelin ServiceNow Expert Jocelyn has worked in the IT industry since 1995, building a career that spans technical, sales, and consulting roles. He spent 20 years in education-sector sales with IBM and Microsoft, developing deep expertise in customer engagement and licensing programs. Since 1994, his focus has been on Software Asset Management (SAM), with a specialization in Microsoft licensing. He is the co-founder of LG6, a SAM consulting firm dedicated to software contract compliance, cost optimization, and the implementation and management of SAM tools. -- 19 of 25 -- LISA COURSE CATALOGUE | 20 Course Leaders – continued Hannah Kallmeyer ServiceNow Expert Hannah is a Solution Consultant at ServiceNow specialising in IT Asset Management. She is a Certified"
+      "source": "xlsx_courses",
+      "text": "Catalogue section: Live Sessions. Delivery type: Live Session. Learning area: Live Sessions. Category: LISA live session with Course Experts. Course: LISA Live Sessions. Duration: 60 minutes. Keywords: Live Sessions | Live Session | LISA live session with Course Experts | LISA Live - Licensing and Strategic Courses. Notes: Monthly 2 sessions on Average."
     },
     {
       "id": 87,
-      "source": "catalogue_pdf",
-      "text": "Implementation Specialist for both ServiceNow Hardware Asset Management & Software Asset Management. She also has an ITIL v4 certification and Certified Hardware Asset Management Professional and Certified Asset Management Professional certification from IAITAM. Piotre Jurkiewicz Hardware Asset Management Expert Piotre is a Hardware Asset Management Lead with EY. He has 20 years of ITAM experience. He has earned 10+ industry certifications, including PITAM, CSAM, CHAMP, CITAD, and ITL v.4 Foundation. Mátyás Jula Autodesk & DocuSign Licensing Expert Mátyás is a Software Asset Manager at Deloitte, delivering global SAM services. He is the main reporting expert for engineering software and the Technical Lead of the SAM Service. During his career, he has held various SAM, IT Operations and Team Leader roles at Aegon/ Transamerica, Tata Consultancy Services, Kingfisher, and Hewlett-Packard."
+      "source": "xlsx_courses",
+      "text": "Catalogue section: Live Sessions. Delivery type: Recorded Live Session. Learning area: Live Sessions. Category: Live Webinar Recordings. Course: LISA Live Sessions. Duration: Specific time available. Keywords: Live Sessions | Recorded Live Session | Live Webinar Recordings | Live Webinar Recordings. Notes: Recorded LIVE Sessions."
     },
     {
       "id": 88,
-      "source": "catalogue_pdf",
-      "text": "Rebecca Horton Red Hat Licensing Expert Rebecca is a 15+ year veteran of software sales, licensing, compliance, audit, and asset management. Currently, she is the Senior Director IBM & Red Hat with Anglepoint. Bob Johnson ITAD Expert Kristy Hawkins Quest Licensing Expert Kristy has 15+ years of ITAM experience covering roles with IAG, KPMG, Livingstone and most recently, Xcite Consulting. She is skilled in IT Strategy, Software Asset Management, Contract Management, and Risk Management. Yorick Heijink ISO Expert Yorick is a trailblazer in the world of standards and certification, currently recognized as the only auditor globally performing ISO/IEC 19770-1 audits. With a rich background spanning software development, project management, and product management, Yorick brings a uniquely holistic perspective to the auditing process. Today, he specializes in ISO 27001 and ISO 9001 audits,"
+      "source": "xlsx_courses",
+      "text": "Catalogue section: Live Sessions. Delivery type: Recorded Live Session. Learning area: Live Sessions. Category: Live Webinar Recordings. Course: LISA Live Sessions. Duration: 62 minutes. Keywords: Live Sessions | Recorded Live Session | Live Webinar Recordings | LISA Live - A review of the year in ITAM, and what lies ahead?, 9th December 2025. Notes: Recorded LIVE Sessions."
     },
     {
       "id": 89,
-      "source": "catalogue_pdf",
-      "text": "helping organizations navigate the path to certification with clarity and confidence. Beyond auditing, Yorick is passionate about education—training both aspiring auditors and implementation teams on how to achieve and maintain compliance in a practical, effective way. Ryan Laber ITAD Expert -- 20 of 25 -- LISA COURSE CATALOGUE | 21 Barry Pilling VMWare Licensing Expert Barry has worked in the ITAM industry for 14 years and specialises in licensing software for datacentres and cloud technology platforms. His deep knowledge of vendors, such as VMware, Microsoft, and IBM, has helped numerous clients to optimise and realise savings. Can Pinarci ISO Expert Can is an Information security auditor with Big 4 and industry experience. Currently Audit Operations Manager at Brand Compliance, specializing in ISO 27001, NIS2, and ISAE 3402 audits. Focused on IT governance,"
+      "source": "xlsx_courses",
+      "text": "Catalogue section: Live Sessions. Delivery type: Recorded Live Session. Learning area: Live Sessions. Category: Live Webinar Recordings. Course: LISA Live Sessions. Duration: 62 minutes. Keywords: Live Sessions | Recorded Live Session | Live Webinar Recordings | LISA Live - Salesforce Licensing, 19th November 2025. Notes: Recorded LIVE Sessions."
     },
     {
       "id": 90,
-      "source": "catalogue_pdf",
-      "text": "risk, and compliance across sectors. Maria Marasigan-Leon ServiceNow Expert Maria is a Senior Solution Consultant at ServiceNow focusing on IT Asset Management. Previously, she worked as a Procurement Manager and Logistics Manager for a large publishing company. Her certifications include: ITIL, Certified Implementation Specialist in Hardware Asset Management Pro (CIS – HAM) and Software Asset Management Pro (CIS – SAM), Asset Management (CAMP), and Hardware Asset Management (CHAMP). Kyle Marks Hardware Asset Management Expert Kyle is a seasoned CEO and ITAD consultant, specialising in helping organisations effectively manage their retired computer equipment. He is the owner of Retire-IT a value-added reseller of ITAD services. He has earned a CHAMP certification and an MBA from Harvard Business School. Dinesh Mehn Cyber Security Expert Dinesh Mehn is the Founder and CEO of DigitoWork,"
+      "source": "xlsx_courses",
+      "text": "Catalogue section: Live Sessions. Delivery type: Recorded Live Session. Learning area: Live Sessions. Category: Live Webinar Recordings. Course: LISA Live Sessions. Duration: 39 minutes. Keywords: Live Sessions | Recorded Live Session | Live Webinar Recordings | LISA Live - The NIS2 Directive is here - Is your Asset Management ready?, 12th November 2025. Notes: Recorded LIVE Sessions."
     },
     {
       "id": 91,
-      "source": "catalogue_pdf",
-      "text": "specialising in ITAM, IT Security, cost optimisation - assisting IT teams in enhancing efficiency and security. DigitoWork has been awarded the prestigious ISO 17025 certification for its IT Security Testing Lab, the FIRST company in Telangana to achieve this. This reinforces DigitoWork’s commitment to delivering IT Security Testing, Vulnerability Assessment & Penetration Testing (VAPT), Ethical Hacking, Red Team, Exploitation Testing solutions to organisations that need to improve Application Security Posture. Course Leaders – continued Krishna Prasad Boddani Cyber Security Expert Krishna is the Quality Manager at DigitoWork, NABL IT Security’s ISO 17025-Certified Security Testing Lab. He ensures that all security testing processes adhere to the highest standards and comply with global security regulations. Additionally, he manages asset tracking,"
+      "source": "xlsx_courses",
+      "text": "Catalogue section: Live Sessions. Delivery type: Recorded Live Session. Learning area: Live Sessions. Category: Live Webinar Recordings. Course: LISA Live Sessions. Duration: 61 minutes. Keywords: Live Sessions | Recorded Live Session | Live Webinar Recordings | Introduction to ISO 19770-1 for Practitioners Seeking Certification, 30th October 2025. Notes: Recorded LIVE Sessions."
     },
     {
       "id": 92,
-      "source": "catalogue_pdf",
-      "text": "ensuring security assets are effectively maintained, to support high-quality testing services. His dedication to quality and precision helps organisations enhance their security posture and meet compliance requirements in a complex cybersecurity landscape. -- 21 of 25 -- LISA COURSE CATALOGUE | 22 Course Leaders – continued Miriam Redding IBM Licensing Expert Miriam is known for her expertise in SAM and IBM contract negotiations and licensing. She is also the Founder and Director of Navigate Clear, where she offers expert guidance in the software advisory realm. Sharon Ryan SAP Expert Sharon has successfully worked in both SAP licensing consultancy and license audit roles, affording her with a practical understanding and fact-based approach to the options and rights SAP customers can expect in their SAP business dealings. Sharon founded Xactitud in 2021, a niche consultancy"
+      "source": "xlsx_courses",
+      "text": "Catalogue section: Live Sessions. Delivery type: Recorded Live Session. Learning area: Live Sessions. Category: Live Webinar Recordings. Course: LISA Live Sessions. Duration: 56 minutes. Keywords: Live Sessions | Recorded Live Session | Live Webinar Recordings | The Rise of ISO 27001: Key Insights for Today's Organisations, 1st October 2025. Notes: Recorded LIVE Sessions."
     },
     {
       "id": 93,
-      "source": "catalogue_pdf",
-      "text": "exclusively focused on SAP licensing. Xactitud delivers SAP licensing projects globally, empowering customers with SAP license intelligence and enabling them to achieve their business goals. Leah Rawlings SAM Expert Leah is a Senior SAM Consultant at License Dashboard who collaborates closely with a diverse portfolio of clients, including License Dashboard’s SAM Essentials customers. Leah helps customers maximise the value of their software investments by optimising assets efficiently and cost-effectively. Michael Rainer ITAM Expert Michael is a highly skilled professional with a thorough understanding of asset management strategies, processes, practices, and industry trends. Roy Reijnen Oracle Expert Rick Sheffer Audit Defence Expert Rick is the Global Head of Enterprise Asset Management at Wolters Kluwer. He has spent close to 25 years within the IT"
+      "source": "xlsx_courses",
+      "text": "Catalogue section: Live Sessions. Delivery type: Recorded Live Session. Learning area: Live Sessions. Category: Live Webinar Recordings. Course: LISA Live Sessions. Duration: 66 minutes. Keywords: Live Sessions | Recorded Live Session | Live Webinar Recordings | ServiceNow SAM Pro, 18th September 2025. Notes: Recorded LIVE Sessions."
     },
     {
       "id": 94,
-      "source": "catalogue_pdf",
-      "text": "sector. He is a Certified Snow Professional and has earned the Lean Six Sigma Black Belt and CSAM certifications. Ryan Stefani ITAM Expert Ryan has more than 15 years of IT Asset Management experience. He excelled as an ITAM practitioner in the financial services industry, specialising in SAM, HAM, contract and vendor management, procurement, software compliance, and ITSM implementations. Gursharan Singh Cyber Security Expert Gursharan is an IT Security Analyst and Technical Manager at DigitoWork’s ISO 17025-certified Security Testing Lab. He brings hands-on expertise in cybersecurity for web and mobile applications, networks, and critical infrastructure. His core competencies include penetration testing, VAPT, malware analysis, threat hunting, and compliance testing aligned with global standards. He is skilled in frameworks such as OWASP, CWE, CIS, and a wide range"
+      "source": "xlsx_courses",
+      "text": "Catalogue section: Live Sessions. Delivery type: Recorded Live Session. Learning area: Live Sessions. Category: Live Webinar Recordings. Course: LISA Live Sessions. Duration: 56 minutes. Keywords: Live Sessions | Recorded Live Session | Live Webinar Recordings | Microsoft: Bring Your Own Licenses (BYOL), 3rd Sept 2025. Notes: Recorded LIVE Sessions."
     },
     {
       "id": 95,
-      "source": "catalogue_pdf",
-      "text": "of modern security testing methodologies. -- 22 of 25 -- LISA COURSE CATALOGUE | 23 Course Leaders – continued AJ Witt ITAM Tools Expert AJ has worked in IT for 20 years. He has practical, hands-on experience of ITAM tools and a deep understanding of discovery and inventory techniques. He trains ITAM professional on ITAM tools, virtualisation, containerisation, cloud, and SaaS. Tom Watson ITAM Expert Tom has more than 20 years of IT experience. He founded AMI in June 2003 to provide enterprise asset tracking solutions, consulting, software development, product design and architecutre, with a focus on data collection processes and technology. Julia Veall ITAM Expert Julia is Senior Manager for Asset Management at Vodafone, leading the VOIS SAMaaS offering across markets. With 30+ years in the IT industry she is a highly experienced ITAM and Service Delivery Manager, she"
+      "source": "xlsx_courses",
+      "text": "Catalogue section: Live Sessions. Delivery type: Recorded Live Session. Learning area: Live Sessions. Category: Live Webinar Recordings. Course: LISA Live Sessions. Duration: 61 minutes. Keywords: Live Sessions | Recorded Live Session | Live Webinar Recordings | Autodesk Licensing, 9th July 2025. Notes: Recorded LIVE Sessions."
     },
     {
       "id": 96,
-      "source": "catalogue_pdf",
-      "text": "brings extensive experience from major corporates. Her focus is on building strong teams, driving change strategies, and delivering business value. Martin Thompson ITAM Expert Martin is the Executive Director of the ITAM Forum, a not-for-profit trade body dedicated to advancing IT Asset Management. He is also the founder and Managing Director of LISA, and a course leader. As an ITAM expert, Martin is the author of Practical ITAM: The Essential Guide for IT Asset Managers, a practical book for those looking to get started and make a measurable difference in the field. Plus he developed our PITAM course and certification. Kelly Yip Microsoft Licensing Expert Kelly is an ITAM Thought Leader and Advisor, at LISA. With 15 years of experience in the ITAM industry, Kelly now focuses on sharing her expertise with LISA customers through live events, and structured training sessions."
+      "source": "xlsx_courses",
+      "text": "Catalogue section: Live Sessions. Delivery type: Recorded Live Session. Learning area: Live Sessions. Category: Live Webinar Recordings. Course: LISA Live Sessions. Duration: 55 minutes. Keywords: Live Sessions | Recorded Live Session | Live Webinar Recordings | Managing AI like an Asset, 25th Jun 2025. Notes: Recorded LIVE Sessions."
     },
     {
       "id": 97,
-      "source": "catalogue_pdf",
-      "text": "As a Microsoft, Oracle and Snow Software expert, she dedicates her time to sharing her extensive knowledge to support our LISA customers. Prior to working at LISA, Kelly spent eight years at Snow Software, and five years at Microsoft. -- 23 of 25 -- LISA COURSE CATALOGUE | 24 1 2 3 4 5 6 7 8 9 10 Up-to-date, applicable content Training delivered by industry experts Continually expanding range of courses Hybrid learning environment – on-demand, live online, live in-person 24/7 access to courses and content Live training sessions, recorded for your convenience Online community so you can get help and give help Certificates to celebrate your achievements Free tickets to Wisdom events One license provides access to all courses and content Ready to advance your career? Our annual subscription gives you unlimited 24/7 access to the"
+      "source": "xlsx_courses",
+      "text": "Catalogue section: Live Sessions. Delivery type: Recorded Live Session. Learning area: Live Sessions. Category: Live Webinar Recordings. Course: LISA Live Sessions. Duration: 62 minutes. Keywords: Live Sessions | Recorded Live Session | Live Webinar Recordings | ServiceNow Licensing, 28th May 2025. Notes: Recorded LIVE Sessions."
     },
     {
       "id": 98,
-      "source": "catalogue_pdf",
-      "text": "complete LISA learning experience, including: all courses, resources, live training recordings, new content as its released and an ITAM community. Get started today, purchase your subscription here. Need more information? Whether you’d like to discuss your organisation’s training needs, ask questions about specific courses, or explore how LISA can support you and your team, we’re here to help. Contact us today by emailing us at: enquiries@lisa.training Try LISA risk-free If you would like to experience LISA before committing to a subscription, you can sign up to a 30-day free trial. You will receive a login to an introductory version of our learning hub and be able to: • Explore selected course modules • Watch our latest training recordings • Register for upcoming live training sessions There is no obligation, and no credit card is required to sign up. Start your free trial. What next?"
+      "source": "xlsx_courses",
+      "text": "Catalogue section: Live Sessions. Delivery type: Recorded Live Session. Learning area: Live Sessions. Category: Live Webinar Recordings. Course: LISA Live Sessions. Duration: 37 minutes. Keywords: Live Sessions | Recorded Live Session | Live Webinar Recordings | IBM Licensing, 30th April 2025. Notes: Recorded LIVE Sessions."
     },
     {
       "id": 99,
-      "source": "catalogue_pdf",
-      "text": "10 great reasons to choose LISA -- 24 of 25 -- ITAM Review Learning Ltd, Fairview House, 43 Bath Road, Old Town, Swindon SN1 4AS, United Kingdom -- 25 of 25 --"
+      "source": "xlsx_courses",
+      "text": "Catalogue section: Live Sessions. Delivery type: Recorded Live Session. Learning area: Live Sessions. Category: Live Webinar Recordings. Course: LISA Live Sessions. Duration: 69 minutes. Keywords: Live Sessions | Recorded Live Session | Live Webinar Recordings | Microsoft Licensing Statement (MLS) Training - A Step by Step Walkthrough - 26th March 2025. Notes: Recorded LIVE Sessions."
     },
     {
       "id": 100,
-      "source": "fallback_transcript",
-      "text": "LISA Platform Onboarding Summary 1) Welcome & Purpose of the Session This onboarding call is to help users understand how to navigate the LISA platform, access courses, track progress, and make best use of subscription features. The walkthrough starts from the Home page and then covers the Catalogue, course categories, exams, and live sessions. 2) Home Page: Your Progress Dashboard Users land on the Home page. Once you begin courses, the home page will show: Enrolled courses Progress status Where you left off (so you can continue later) 3) Important Rule for New Users: Don’t Use “Courses” Tab First New users should NOT start from the “Courses” tab, because they may initially see nothing. Instead:✅ Always go to Catalogue first✅ Enrol in a course from the Catalogue✅ Only then will courses appear in the Courses tab 4) Catalogue: The Main Entry Point"
+      "source": "xlsx_courses",
+      "text": "Catalogue section: Live Sessions. Delivery type: Recorded Live Session. Learning area: Live Sessions. Category: Live Webinar Recordings. Course: LISA Live Sessions. Duration: 57 minutes. Keywords: Live Sessions | Recorded Live Session | Live Webinar Recordings | Microsoft Licensing Workshop - Unlocking Values with Microsoft SaaS. Notes: Recorded LIVE Sessions."
     },
     {
       "id": 101,
-      "source": "fallback_transcript",
-      "text": "Inside the Catalogue, you’ll find 3 key areas: On-demand – all recorded courses Exams Live Sessions ON-DEMAND LEARNING (Recorded Content) 5) On-Demand Categories (4 Main Areas) On-demand content is divided into four core areas: A) Licensing & Contracting Covers publisher rules and changes to stay compliant. Includes major publishers such as: Microsoft, IBM, Oracle, SAP, Adobe, and others. B) ITAM Best Practices / Disciplines Helps build ITAM maturity. Supports: Processes, governance Team maturity and operational foundations C) Concepts (Future-facing topics) Helps understand the direction ITAM is moving toward. Covers emerging themes like sustainability and FinOps. D) Tools Training or tool-overview content for ITAM tooling (compliance & inventory tools). Helps users evaluate which tools may suit their organisation. 6) How to Enrol in a Course (Key Platform Navigation)"
+      "source": "xlsx_courses",
+      "text": "Catalogue section: Live Sessions. Delivery type: Recorded Live Session. Learning area: Live Sessions. Category: Live Webinar Recordings. Course: LISA Live Sessions. Duration: 60 minutes. Keywords: Live Sessions | Recorded Live Session | Live Webinar Recordings | Practical IT Asset Manager - Optimise. Notes: Recorded LIVE Sessions."
     },
     {
       "id": 102,
-      "source": "fallback_transcript",
-      "text": "Using Practical IT Asset Manager as the example: Step 1: Enrol In the Catalogue, open a course. On the right-hand side, click Enroll. Step 2: Next Time Accessing the Course If you go back and open it again, you won’t see Enroll. Instead, you’ll see Go to Course (top right). This is how users should reopen enrolled courses. Step 3: Courses Tab Becomes Active After enrolling, the course will appear in the Courses tab. Progress will also be shown on the Home page. COURSE WALKTHROUGH – WHAT CONTENT EXISTS 7) ITAM Best Practices (Highlighted Courses) Practical IT Asset Manager (Martin Thompson) Focus: ITAM maturity, visibility, examples from organisations with strong ITAM practices. Recommended as a foundational starting course for ITAM teams. Audit Defense Explains how to respond to publisher audits. Provides practical tips to defend licensing position. Exams available."
+      "source": "xlsx_courses",
+      "text": "Catalogue section: Live Sessions. Delivery type: Recorded Live Session. Learning area: Live Sessions. Category: Live Webinar Recordings. Course: LISA Live Sessions. Duration: 43 minutes. Keywords: Live Sessions | Recorded Live Session | Live Webinar Recordings | Adobe Licensing Workshop. Notes: Recorded LIVE Sessions."
     },
     {
       "id": 103,
-      "source": "fallback_transcript",
-      "text": "Hardware Asset Management (HAM) Emphasises HAM as foundation for effective SAM. LISA view: HAM + SAM should work together (not separate silos). Includes HAM exam and ITAD course. 8) Contracting & Licensing (Broader Foundation Content) Contract Negotiation Practical tips for managing contracts. Introduction to Software Licensing Recommended for newcomers who want to start quickly in SAM. Uses IBM examples but stays generic and broadly applicable. ISO / IEC 19770-1 (Introduction + Practitioner) Highly valuable benchmarking standard for teams. Previously a 3-day workshop costing ~£1,000, now included in LISA. Includes an exam. Strong recommendation: maximise use of this course. Building & Delivering Asset Management Strategy ITAM is not only technical it’s also about influence and collaboration. Helps in liaising with stakeholders and building strategy. ITAM 101 Designed for: New graduates"
+      "source": "xlsx_courses",
+      "text": "Catalogue section: Live Sessions. Delivery type: Recorded Live Session. Learning area: Live Sessions. Category: Live Webinar Recordings. Course: LISA Live Sessions. Duration: 43 minutes. Keywords: Live Sessions | Recorded Live Session | Live Webinar Recordings | Practical IT Asset Manager - Output. Notes: Recorded LIVE Sessions."
     },
     {
       "id": 104,
-      "source": "fallback_transcript",
-      "text": "Career switchers Anyone needing a simple start Also useful for explaining ITAM simply to management. Cybersecurity & ITAM Explains why assets are attack surfaces. Highlights need to inventory connectors/APIs as risk vectors. More checklist-driven for practical awareness. Also links into growing convergence between cybersecurity and FinOps. 9) Publisher Licensing Library (Alphabetical List + Focus Areas) Publisher coverage includes (alphabetical view): Adobe, DocuSign, IBM, Microsoft, Open Source, OpenText, Oracle, Quest, Red Hat, Salesforce, SAP, ServiceNow Licensing, VMware Key note: Strong focus on five major publishers, with well-updated material. MLS course: good starting point for understanding entitlements in Microsoft. Publisher highlights: Microsoft: Essentials + Advanced + 2 exams"
+      "source": "xlsx_courses",
+      "text": "Catalogue section: Live Sessions. Delivery type: Recorded Live Session. Learning area: Live Sessions. Category: Live Webinar Recordings. Course: LISA Live Sessions. Duration: 52 minutes. Keywords: Live Sessions | Recorded Live Session | Live Webinar Recordings | Microsoft Licensing Workshop - Optimisation. Notes: Recorded LIVE Sessions."
     },
     {
       "id": 105,
-      "source": "fallback_transcript",
-      "text": "IBM: Essentials + Advanced + ILMT + ILS + Audit Defense (includes CVA / Customer Value Acceleration) Oracle: updated content SAP: updated incl. ECC to S/4HANA migration impacts + tool guidance Adobe: updated VMware: updated as of Jan 2026, with warning that Broadcom keeps changing terms and LISA is monitoring updates closely CONCEPTS SECTION (Parallel Learning) 10) Concepts (Strategic Topics) Includes: Sustainability / carbon emissions / carbon credits FinOps (growing convergence across cloud + on-prem) ISO 27001 NIS2 Essentials ITAM for SaaS and IaaS Note: More comprehensive SaaS course may appear soon or already be present depending on user view. TOOLS SECTION 11) Tools Learning Area Includes vendor/tool content such as: Flexera ServiceNow Snow Xenxam License Dashboard Important note: Experience may vary because: Some tool courses are produced by LISA Some are provided by tool vendors"
+      "source": "xlsx_courses",
+      "text": "Catalogue section: Live Sessions. Delivery type: Recorded Live Session. Learning area: Live Sessions. Category: Live Webinar Recordings. Course: LISA Live Sessions. Duration: 38 minutes. Keywords: Live Sessions | Recorded Live Session | Live Webinar Recordings | Practical IT Asset Manager - Operate. Notes: Recorded LIVE Sessions."
     },
     {
       "id": 106,
-      "source": "fallback_transcript",
-      "text": "Purpose: help users assess which tools suit their organisation and priorities. Support option: Users can discuss tools and maturity goals during quarterly/half-yearly calls. Users can also book time with Customer Success Manager anytime. LEADER DASHBOARDS & REPORTING 12) Leader Dashboards (for Managers) Helps team leaders: assign courses track team learning maximise platform usage Includes reporting options. Recommendation: speak with Customer Success about leader dashboard setup. EXAMS 13) Exams Overview Key exam rules: Not all courses have exams. Exams are typically at the end of courses. Pass thresholds vary (example: 70% or 80% depending on exam) You have only 2 attempts per exam If you fail one exam, you can still take other exams. Exam categories: Strategy-level exams: Practical ITAM Hardware Asset Management ISO 19770-1 Audit Defense Concept exams: ISO 27001 NIS2 Publisher exams:"
+      "source": "xlsx_courses",
+      "text": "Catalogue section: Live Sessions. Delivery type: Recorded Live Session. Learning area: Live Sessions. Category: Live Webinar Recordings. Course: LISA Live Sessions. Duration: 51 minutes. Keywords: Live Sessions | Recorded Live Session | Live Webinar Recordings | Practical IT Asset Manager - Input. Notes: Recorded LIVE Sessions."
     },
     {
       "id": 107,
-      "source": "fallback_transcript",
-      "text": "Adobe, IBM, Microsoft, OpenText, Quest, SAP, Salesforce, VMware, Oracle (and others) Value message: There is no restriction on taking exams. No additional cost — included in subscription. Recommendation: take as many exams as possible within the year. 14) Credly Badges After completing exams, users receive Credly badges. Users are encouraged to: add badges to LinkedIn/social tag LISA / ITAM Forum for celebration and visibility LIVE SESSIONS 15) What Live Sessions are for Live sessions are for: asking questions directly hearing what others ask (peer learning) receiving latest updates from course leaders for users who prefer live learning over recorded courses 16) How to Register for Live Sessions Steps: Open a live session Scroll down and click Register here Fill in your details Important email guidance: Use the same email you use to access LISA."
+      "source": "xlsx_courses",
+      "text": "Catalogue section: Live Sessions. Delivery type: Recorded Live Session. Learning area: Live Sessions. Category: Live Webinar Recordings. Course: LISA Live Sessions. Duration: 58 minutes. Keywords: Live Sessions | Recorded Live Session | Live Webinar Recordings | Autodesk Licensing Workshop. Notes: Recorded LIVE Sessions."
     },
     {
       "id": 108,
-      "source": "fallback_transcript",
-      "text": "If official ID access is blocked due to security: register using personal email inform LISA team so they can grant access Preferred option: register with official LISA login email. Live Sessions Live sessions are in Catalogue → Live Sessions. They are a key part of the learning experience because: you can ask questions live you can learn from questions others ask course leaders share latest updates and current market changes Great for people who prefer live learning over recorded content. If you can’t attend live: you can send your questions to the LISA team the team will loop in the course leader and get answers during the session you can watch the recorded version later within the Recorded Live Sessions section SUPPORT & WHAT’S COMING NEXT 17) Ongoing Support Customer success team is available for help anytime. Users can book time with their CSM for guidance on: course recommendations"
+      "source": "xlsx_courses",
+      "text": "Catalogue section: Live Sessions. Delivery type: Recorded Live Session. Learning area: Live Sessions. Category: Live Webinar Recordings. Course: LISA Live Sessions. Duration: 67 minutes. Keywords: Live Sessions | Recorded Live Session | Live Webinar Recordings | IBM Workshop: Tooling. Notes: Recorded LIVE Sessions."
     },
     {
       "id": 109,
-      "source": "fallback_transcript",
-      "text": "ITAM maturity development tool selection 18) Future Updates In coming days, users may see: a community section additional platform improvements"
+      "source": "xlsx_courses",
+      "text": "Catalogue section: Live Sessions. Delivery type: Recorded Live Session. Learning area: Live Sessions. Category: Live Webinar Recordings. Course: LISA Live Sessions. Duration: 43 minutes. Keywords: Live Sessions | Recorded Live Session | Live Webinar Recordings | Microsoft Licensing Workshop - May 2024 Update. Notes: Recorded LIVE Sessions."
+    },
+    {
+      "id": 110,
+      "source": "xlsx_courses",
+      "text": "Catalogue section: Live Sessions. Delivery type: Recorded Live Session. Learning area: Live Sessions. Category: Live Webinar Recordings. Course: LISA Live Sessions. Duration: 58 minutes. Keywords: Live Sessions | Recorded Live Session | Live Webinar Recordings | Audit Defence Workshop. Notes: Recorded LIVE Sessions."
+    },
+    {
+      "id": 111,
+      "source": "xlsx_courses",
+      "text": "Catalogue section: Live Sessions. Delivery type: Recorded Live Session. Learning area: Live Sessions. Category: Live Webinar Recordings. Course: LISA Live Sessions. Duration: 50 minutes. Keywords: Live Sessions | Recorded Live Session | Live Webinar Recordings | Practical IT Asset Manager - Team. Notes: Recorded LIVE Sessions."
+    },
+    {
+      "id": 112,
+      "source": "xlsx_courses",
+      "text": "Catalogue section: Live Sessions. Delivery type: Recorded Live Session. Learning area: Live Sessions. Category: Live Webinar Recordings. Course: LISA Live Sessions. Duration: 60 minutes. Keywords: Live Sessions | Recorded Live Session | Live Webinar Recordings | Engineering Software Licensing Workshop. Notes: Recorded LIVE Sessions."
+    },
+    {
+      "id": 113,
+      "source": "xlsx_courses",
+      "text": "Catalogue section: Live Sessions. Delivery type: Recorded Live Session. Learning area: Live Sessions. Category: Live Webinar Recordings. Course: LISA Live Sessions. Duration: 42 minutes. Keywords: Live Sessions | Recorded Live Session | Live Webinar Recordings | Practical IT Asset Manager - Improve. Notes: Recorded LIVE Sessions."
+    },
+    {
+      "id": 114,
+      "source": "xlsx_courses",
+      "text": "Catalogue section: Live Sessions. Delivery type: Recorded Live Session. Learning area: Live Sessions. Category: Live Webinar Recordings. Course: LISA Live Sessions. Duration: 55 minutes. Keywords: Live Sessions | Recorded Live Session | Live Webinar Recordings | Practical IT Asset Manager - Plan. Notes: Recorded LIVE Sessions."
+    },
+    {
+      "id": 115,
+      "source": "xlsx_courses",
+      "text": "Catalogue section: Live Sessions. Delivery type: Recorded Live Session. Learning area: Live Sessions. Category: Live Webinar Recordings. Course: LISA Live Sessions. Duration: 58 minutes. Keywords: Live Sessions | Recorded Live Session | Live Webinar Recordings | Microsoft Licensing Workshop - Feb 2024 Update. Notes: Recorded LIVE Sessions."
+    },
+    {
+      "id": 116,
+      "source": "xlsx_courses",
+      "text": "Catalogue section: Live Sessions. Delivery type: Recorded Live Session. Learning area: Live Sessions. Category: Live Webinar Recordings. Course: LISA Live Sessions. Duration: 90 minutes. Keywords: Live Sessions | Recorded Live Session | Live Webinar Recordings | Unlock the Power of ServiceNow - Asset Management. Notes: Recorded LIVE Sessions."
+    },
+    {
+      "id": 117,
+      "source": "xlsx_courses",
+      "text": "Catalogue section: Live Sessions. Delivery type: Recorded Live Session. Learning area: Live Sessions. Category: Live Webinar Recordings. Course: LISA Live Sessions. Duration: 55 minutes. Keywords: Live Sessions | Recorded Live Session | Live Webinar Recordings | Practical IT Asset Manager - Authority. Notes: Recorded LIVE Sessions."
+    },
+    {
+      "id": 118,
+      "source": "xlsx_courses",
+      "text": "Catalogue section: Live Sessions. Delivery type: Recorded Live Session. Learning area: Live Sessions. Category: Live Webinar Recordings. Course: LISA Live Sessions. Duration: 49 minutes. Keywords: Live Sessions | Recorded Live Session | Live Webinar Recordings | Meet the Trainer: IBM. Notes: Recorded LIVE Sessions."
+    },
+    {
+      "id": 119,
+      "source": "xlsx_courses",
+      "text": "Catalogue section: Live Sessions. Delivery type: Recorded Live Session. Learning area: Live Sessions. Category: Live Webinar Recordings. Course: LISA Live Sessions. Duration: 66 minutes. Keywords: Live Sessions | Recorded Live Session | Live Webinar Recordings | Oracle Licensing Java. Notes: Recorded LIVE Sessions."
+    },
+    {
+      "id": 120,
+      "source": "xlsx_courses",
+      "text": "Catalogue section: Live Sessions. Delivery type: Recorded Live Session. Learning area: Live Sessions. Category: Live Webinar Recordings. Course: LISA Live Sessions. Duration: 57 minutes. Keywords: Live Sessions | Recorded Live Session | Live Webinar Recordings | SAP Cloud Licensing. Notes: Recorded LIVE Sessions."
+    },
+    {
+      "id": 121,
+      "source": "xlsx_courses",
+      "text": "Catalogue section: Live Sessions. Delivery type: Recorded Live Session. Learning area: Live Sessions. Category: Live Webinar Recordings. Course: LISA Live Sessions. Duration: 27 minutes. Keywords: Live Sessions | Recorded Live Session | Live Webinar Recordings | Salesforce Licensing. Notes: Recorded LIVE Sessions."
+    },
+    {
+      "id": 122,
+      "source": "xlsx_courses",
+      "text": "Catalogue section: Live Sessions. Delivery type: Recorded Live Session. Learning area: Live Sessions. Category: Live Webinar Recordings. Course: LISA Live Sessions. Duration: 52 minutes. Keywords: Live Sessions | Recorded Live Session | Live Webinar Recordings | Autodesk Licensing. Notes: Recorded LIVE Sessions."
+    },
+    {
+      "id": 123,
+      "source": "xlsx_courses",
+      "text": "Catalogue section: Live Sessions. Delivery type: Recorded Live Session. Learning area: Live Sessions. Category: Live Webinar Recordings. Course: LISA Live Sessions. Duration: 59 minutes. Keywords: Live Sessions | Recorded Live Session | Live Webinar Recordings | An Introduction to Software Licensing. Notes: Recorded LIVE Sessions."
+    },
+    {
+      "id": 124,
+      "source": "xlsx_courses",
+      "text": "Catalogue section: Live Sessions. Delivery type: Recorded Live Session. Learning area: Live Sessions. Category: Live Webinar Recordings. Course: LISA Live Sessions. Duration: 63 minutes. Keywords: Live Sessions | Recorded Live Session | Live Webinar Recordings | Red Hat Licensing Workshop. Notes: Recorded LIVE Sessions."
+    },
+    {
+      "id": 125,
+      "source": "xlsx_courses",
+      "text": "Catalogue section: Live Sessions. Delivery type: Recorded Live Session. Learning area: Live Sessions. Category: Live Webinar Recordings. Course: LISA Live Sessions. Duration: 57 minutes. Keywords: Live Sessions | Recorded Live Session | Live Webinar Recordings | Microsoft Licensing Workshop - July 2023 Update. Notes: Recorded LIVE Sessions."
+    },
+    {
+      "id": 126,
+      "source": "xlsx_courses",
+      "text": "Catalogue section: Live Sessions. Delivery type: Recorded Live Session. Learning area: Live Sessions. Category: Live Webinar Recordings. Course: LISA Live Sessions. Duration: 43 minutes. Keywords: Live Sessions | Recorded Live Session | Live Webinar Recordings | SAP Licensing Workshop. Notes: Recorded LIVE Sessions."
+    },
+    {
+      "id": 127,
+      "source": "xlsx_courses",
+      "text": "Catalogue section: Exams. Delivery type: Exam. Learning area: Exams. Category: Unknown. Course: Exam. Duration: 60 minutes. Keywords: Exams | Adobe Licensing | Timed Exam - Multiple Choice; Certification and Credly Badges. Notes: Timed Exam - Multiple Choice; Certification and Credly Badges."
+    },
+    {
+      "id": 128,
+      "source": "xlsx_courses",
+      "text": "Catalogue section: Exams. Delivery type: Exam. Learning area: Exams. Category: Unknown. Course: Exam. Duration: 60 minutes. Keywords: Exams | Hardware Asset Management | Timed Exam - Multiple Choice; Certification and Credly Badges. Notes: Timed Exam - Multiple Choice; Certification and Credly Badges."
+    },
+    {
+      "id": 129,
+      "source": "xlsx_courses",
+      "text": "Catalogue section: Exams. Delivery type: Exam. Learning area: Exams. Category: Unknown. Course: Exam. Duration: 60 minutes. Keywords: Exams | IBM Licensing | Timed Exam - Multiple Choice; Certification and Credly Badges. Notes: Timed Exam - Multiple Choice; Certification and Credly Badges."
+    },
+    {
+      "id": 130,
+      "source": "xlsx_courses",
+      "text": "Catalogue section: Exams. Delivery type: Exam. Learning area: Exams. Category: Unknown. Course: Exam. Duration: 60 minutes. Keywords: Exams | Microsoft Licensing - Essentials | Timed Exam - Multiple Choice; Certification and Credly Badges. Notes: Timed Exam - Multiple Choice; Certification and Credly Badges."
+    },
+    {
+      "id": 131,
+      "source": "xlsx_courses",
+      "text": "Catalogue section: Exams. Delivery type: Exam. Learning area: Exams. Category: Unknown. Course: Exam. Duration: 60 minutes. Keywords: Exams | Microsoft Licensing - Advanced | Timed Exam - Multiple Choice; Certification and Credly Badges. Notes: Timed Exam - Multiple Choice; Certification and Credly Badges."
+    },
+    {
+      "id": 132,
+      "source": "xlsx_courses",
+      "text": "Catalogue section: Exams. Delivery type: Exam. Learning area: Exams. Category: Unknown. Course: Exam. Duration: 60 minutes. Keywords: Exams | Open Text Licensing | Timed Exam - Multiple Choice; Certification and Credly Badges. Notes: Timed Exam - Multiple Choice; Certification and Credly Badges."
+    },
+    {
+      "id": 133,
+      "source": "xlsx_courses",
+      "text": "Catalogue section: Exams. Delivery type: Exam. Learning area: Exams. Category: Unknown. Course: Exam. Duration: 60 minutes. Keywords: Exams | Oracle Licensing | Timed Exam - Multiple Choice; Certification and Credly Badges. Notes: Timed Exam - Multiple Choice; Certification and Credly Badges."
+    },
+    {
+      "id": 134,
+      "source": "xlsx_courses",
+      "text": "Catalogue section: Exams. Delivery type: Exam. Learning area: Exams. Category: Unknown. Course: Exam. Duration: 60 minutes. Keywords: Exams | PITAM | Timed Exam - Multiple Choice; Certification and Credly Badges. Notes: Timed Exam - Multiple Choice; Certification and Credly Badges."
+    },
+    {
+      "id": 135,
+      "source": "xlsx_courses",
+      "text": "Catalogue section: Exams. Delivery type: Exam. Learning area: Exams. Category: Unknown. Course: Exam. Duration: 60 minutes. Keywords: Exams | Quest Licensing | Timed Exam - Multiple Choice; Certification and Credly Badges. Notes: Timed Exam - Multiple Choice; Certification and Credly Badges."
+    },
+    {
+      "id": 136,
+      "source": "xlsx_courses",
+      "text": "Catalogue section: Exams. Delivery type: Exam. Learning area: Exams. Category: Unknown. Course: Exam. Duration: 60 minutes. Keywords: Exams | Salesforce Licensing | Timed Exam - Multiple Choice; Certification and Credly Badges. Notes: Timed Exam - Multiple Choice; Certification and Credly Badges."
+    },
+    {
+      "id": 137,
+      "source": "xlsx_courses",
+      "text": "Catalogue section: Exams. Delivery type: Exam. Learning area: Exams. Category: Unknown. Course: Exam. Duration: 60 minutes. Keywords: Exams | SAP Licensing | Timed Exam - Multiple Choice; Certification and Credly Badges. Notes: Timed Exam - Multiple Choice; Certification and Credly Badges."
+    },
+    {
+      "id": 138,
+      "source": "xlsx_courses",
+      "text": "Catalogue section: Exams. Delivery type: Exam. Learning area: Exams. Category: Unknown. Course: Exam. Duration: 60 minutes. Keywords: Exams | Legacy VMware Licensing | Timed Exam - Multiple Choice; Certification and Credly Badges. Notes: Timed Exam - Multiple Choice; Certification and Credly Badges."
+    },
+    {
+      "id": 139,
+      "source": "xlsx_courses",
+      "text": "Catalogue section: Exams. Delivery type: Exam. Learning area: Exams. Category: Unknown. Course: Exam. Duration: 60 minutes. Keywords: Exams | ISO/IEC 19770-1 Practitioner | Timed Exam - Multiple Choice; Certification and Credly Badges. Notes: Timed Exam - Multiple Choice; Certification and Credly Badges."
+    },
+    {
+      "id": 140,
+      "source": "xlsx_courses",
+      "text": "Catalogue section: Exams. Delivery type: Exam. Learning area: Exams. Category: Unknown. Course: Exam. Duration: 60 minutes. Keywords: Exams | Audit Defence | Timed Exam - Multiple Choice; Certification and Credly Badges. Notes: Timed Exam - Multiple Choice; Certification and Credly Badges."
+    },
+    {
+      "id": 141,
+      "source": "xlsx_courses",
+      "text": "Catalogue section: Exams. Delivery type: Exam. Learning area: Exams. Category: Unknown. Course: Exam. Duration: 60 minutes. Keywords: Exams | NIS-2: Essentials | Timed Exam - Multiple Choice; Certification and Credly Badges. Notes: Timed Exam - Multiple Choice; Certification and Credly Badges."
+    },
+    {
+      "id": 142,
+      "source": "xlsx_courses",
+      "text": "Catalogue section: Exams. Delivery type: Exam. Learning area: Exams. Category: Unknown. Course: Exam. Duration: 60 minutes. Keywords: Exams | ISO 27001 - Essentials | Timed Exam - Multiple Choice; Certification and Credly Badges. Notes: Timed Exam - Multiple Choice; Certification and Credly Badges."
+    },
+    {
+      "id": 143,
+      "source": "xlsx_courses",
+      "text": "Catalogue section: Exams. Delivery type: Exam. Learning area: Exams. Category: Unknown. Course: Exam. Duration: 60 minutes. Keywords: Exams | VMware Agreements & Products | Timed Exam - Multiple Choice; Certification and Credly Badges. Notes: Timed Exam - Multiple Choice; Certification and Credly Badges."
+    },
+    {
+      "id": 144,
+      "source": "doc5_catalogue",
+      "text": "Course Catalogue 2026 lisa.training -- 1 of 25 -- LISA COURSE CATALOGUE | 2 Welcome to LISA! LISA was founded in 2017, originally as part of the ITAM Review, however it became its own entity in 2021 with a clear purpose: to close a critical gap in the market for practical, real-world IT Asset Management (ITAM), Software Asset Management (SAM), and software licensing training. From the very beginning, we set out to do things differently. Our first course, Practical ITAM, was designed to give professionals a clear confident understanding of the 12 elements of world-class ITAM. Today, LISA offers 60+ courses (and growing) across ITAM disciplines, ITAM tools, ITAM concepts, and software licensing. Every course we create is driven by one question: ‘Will this genuinely help someone do their job better?’ Our content is shaped by real scenarios, evolving technologies, and the"
+    },
+    {
+      "id": 145,
+      "source": "doc5_catalogue",
+      "text": "fast-changing realities of IT management. We stay proactive, not reactive and constantly look to refresh our courses, so we are always providing the most relevant updates. Pure and simple. Live online training Join our live training sessions held throughout the year and open to all who want to experience LISA training. Visit our website’s training calendar to explore upcoming sessions and secure your spot. Unlock your 30-day free trial By signing up to a free trial, you will receive a login to an introductory version of our learning hub. Here you will be able to experience learning modules, watch our latest training recordings and register for upcoming live training sessions. There is no obligation, and no credit card is required to sign up. Start your free trial. Here’s what you can expect when you study with LISA: • Learn from industry-leading experts with decades of experience."
+    },
+    {
+      "id": 146,
+      "source": "doc5_catalogue",
+      "text": "• Access regularly updated course materials that feature real-world scenarios. • Enjoy an expanding range of courses and topics. • Study when you want and from wherever you want with our flexible learning eco-system – live in-person, live online, and on-demand. • Benefit from the world-wide LISA community of your peers – connect, seek guidance, and offer support. • Gain digital badges to recognise and celebrate your hard work and achievements. Find out more about our Credly digital badges. -- 2 of 25 -- LISA COURSE CATALOGUE | 3 Welcome 02 Software Licensing 04–10 ITAM Disciplines 11–13 ITAM Tools 14–15 ITAM Concepts 16–17 Course Leaders 18–23 Contact us 24 Contents “I’ve found the LISA platform a real asset to my day-to-day work. Having the course content, exam, and certification in one platform and being able to return to exactly where you got to previously, when you’re busy, is invaluable.” HELEN LEWIS"
+    },
+    {
+      "id": 147,
+      "source": "doc5_catalogue",
+      "text": "MORGAN SINDALL GROUP PLC. -- 3 of 25 -- LISA COURSE CATALOGUE | 4 > Microsoft Essentials: Introduction to Microsoft This course provides a comprehensive introduction to Microsoft. You’ll also gain insights into products/services and learn the basic structure of different license and agreement models. It covers: • Microsoft SaaS products • Cloud and On-premise products • Microsoft license models • Microsoft agreement models • Software Assurance 7 Modules 25 Minutes Course Leader: Kelly Yip > Microsoft Licensing Statement Explore the Microsoft License Statement (MLS) document, guiding you through normalisation and integration into your SAM tool. Using a real MLS document, we demonstrate data interpretation, key considerations, and methods to ensure accurate integration into your SAM solution. 7 Modules 2 Hours 45 Minutes Course Leader: Kelly Yip > Microsoft Essentials: Microsoft Licensing"
+    },
+    {
+      "id": 148,
+      "source": "doc5_catalogue",
+      "text": "This course provides a deep-dive into how to license Microsoft software and services. Suitable for those new to Microsoft licensing, this course covers the fundamentals through to the more intricate details of licensing and agreements. It covers: • Office 365/Microsoft 365 • Enterprise Mobility Suite (EMS) • Dynamics 365 • Azure • On-premise software • Microsoft licensing programs 8 Modules 1 Hour 15 Minutes Course Leader: Kelly Yip Microsoft Licensing Certification Available > Microsoft Advanced: Bring Your Own Licenses (BYOL) Migrating to cloud can be a time consuming and costly process, and these challenges are only exacerbated by complex rules around licensing. The Microsoft Advanced Bring Your Own Licenses course will help you achieve better value from your existing license pool. 6 Modules 35 Minutes Course Leader: Kelly Yip Software Licensing"
+    },
+    {
+      "id": 149,
+      "source": "doc5_catalogue",
+      "text": "For all your software license management training needs, our Software Licensing courses cover all the major publishers you’d expect, while also offering a range of associated courses to round out and strengthen your learning. -- 4 of 25 -- LISA COURSE CATALOGUE | 5 Software Licensing – continued > Microsoft Advanced: Server Based Licensing This course provides a detailed guide for the complexities of licensing Windows Server and SQL Server in an on-premise environment. You’ll learn about the different versions/editions and how these impact different licensing models. It covers: • Windows Server 2012, 2016, 2019 & 2022 (and beyond) • Windows Server VM Licensing • SQL Server 2008 & 2012-2022 (and beyond) • SQL Server Virtualisation • Software Assurance 10 Modules 1 Hour 3 Minutes Course Leader: Kelly Yip Microsoft Advanced Certification Available > Microsoft Advanced: Azure"
+    },
+    {
+      "id": 150,
+      "source": "doc5_catalogue",
+      "text": "This course provides a comprehensive overview of the Azure platform and how to best utilise its services. It explores how to provision services, the benefits of reservations, and the Hybrid Use Benefit for SQL and Windows Server. It covers: • SQL - Infrastructure as a Service • SQL - Platform as a Service • Hybrid Use Benefit for Windows Server & SQL • Provisioning Services 8 Modules 25 Minutes Course Leader: Kelly Yip Microsoft Advanced Certification Available > Microsoft Advanced: Power Platform This course provides a full and detailed overview of the entire Power Platform range. You’ll learn about the different subscription models available and how to navigate the lines between free and paid for usage. It covers: • Power BI • Power Apps • Power Pages • Power Automate • Copilot Studio 8 Modules 42 Minutes Course Leader: Kelly Yip Microsoft Advanced Certification Available > Microsoft Advanced: Optimise"
+    },
+    {
+      "id": 151,
+      "source": "doc5_catalogue",
+      "text": "This course thoroughly examines optimisation opportunities available and actively demonstrates how to achieve them. Using example data, it demonstrates different cost calculations across different server licensing models, highlighting how small changes can bring significant savings. It covers: • M365/O365 Optimisation guidance • Azure Cost Management • Windows Server cost calculations • SQL Server cost calculations 7 Modules 47 Minutes Course Leader: Kelly Yip Microsoft Advanced Certification Available -- 5 of 25 -- LISA COURSE CATALOGUE | 6 > Adobe: Essentials Gain a comprehensive overview of essential Adobe Licensing information, including the broad range of buying programs and key license agreement terms. 5 Modules 54 Minutes Course Leader: AJ Witt Adobe Certification Available > Adobe: Advanced This course provides a comprehensive overview of essential Adobe Licensing"
+    },
+    {
+      "id": 152,
+      "source": "doc5_catalogue",
+      "text": "information including company overview, buying programs, and key license agreement terms. 6 Modules 1 Hour 45 Minutes Course Leader: AJ Witt Adobe Certification Available > Citrix: Essentials Gain a solid foundation for Citrix licensing. Learn buying programs and license agreement types. 5 Modules 45 Minutes Course Leader: AJ Witt > Citrix: Advanced Understand Citrix license metrics, master compliance strategies, learn how to maximise cost savings, and be well-prepared to effectively manage licensing- related risks and audits. 5 Modules 52 Minutes Course Leader: AJ Witt > DocuSign Licensing Learn how to prepare and deliver business reports, the DocuSign Enterprise Agreement, how to prepare cost centre and usage forecast reports, and what to pay attention to during contract negotiation. 4 Modules 24 Minutes Course Leader: Mátyás Jula > Quest: Licensing"
+    },
+    {
+      "id": 153,
+      "source": "doc5_catalogue",
+      "text": "Gain a solid overview across a range of areas, from data management and protection to navigating an audit. Learn how to manage a Quest estate and track and report on Quest consumption. 8 Modules 30 Minutes Course Leader: Kristy Hawkins Certification Available Software Licensing – continued -- 6 of 25 -- LISA COURSE CATALOGUE | 7 > IBM: Essentials This course is the gateway to understanding IBM licensing. • Gain a comprehensive understanding of various IBM contracts and agreements (including the Client Relationship Agreement (CRA), International Program License (IPLA), Passport Advantage Agreements (PA). • Acquire foundational knowledge of IBM’s standard metrics (such as Value Units, Capacity-Based metrics, and User-Based metrics). • Explore cloud and virtualisation technologies, including containers. • Discover critical considerations when licensing and utilising IBM software."
+    },
+    {
+      "id": 154,
+      "source": "doc5_catalogue",
+      "text": "5 Modules 54 Minutes Course Leader: Miriam Redding IBM Licensing Certification Available > IBM: Sub-capacity & ILMT The third course in our IBM series, it builds upon the foundational courses required to understand and master the complex landscape that is IBM licensing. It provides a detailed explanation of IBM’s sub-capacity eligibility terms, and hands on instructions on setting up, operating and maintaining the IBM License Metric Tool (ILMT). 5 Modules 1 Hour 21 Minutes Course Leader: Eric Chiu Software Licensing – continued > IBM: Advanced This course builds on the IBM: Essentials course. • Discover the pre-Cloud Pak licensing model for Message Que (MQ), how Cloud Paks influence licensing and which Cloud Pak offerings include MQ. • Learn about Cloud Paks, including Cloud Pak for Integration, Cloud Pak for Data, and others. • Learn how WebSphere Application Server (WAS) is affected by different"
+    },
+    {
+      "id": 155,
+      "source": "doc5_catalogue",
+      "text": "editions and Cloud Pak offerings, including conversion rates to Virtual Processor Cores (VPCs). • Gain insights into InfoSphere products and the Information Server bundle. • Understand the nuances of alternative licensing arrangements, including how they diverge from standard terms and metrics and usage implications. 6 Modules 1 Hour 35 Minutes Course Leader: Miriam Redding IBM Licensing Certification Available > IBM: ILS (IBM License Service) This advanced course is the fourth in the IBM series, providing a solid understanding of Containerisation technology and IBM Container Licensing principles to support effective license management. 5 Modules 41 Minutes Course Leader: Eric Chiu -- 7 of 25 -- LISA COURSE CATALOGUE | 8 > IBM: Audit Defence Navigate every stage of an IBM licence compliance audit, from first notification to final settlement. Modules cover IBM’s audit ecosystem, high-"
+    },
+    {
+      "id": 156,
+      "source": "doc5_catalogue",
+      "text": "risk metrics, proactive readiness, detailed lifecycle playbook, negotiation tactics, and appraisal of audit-alternative programmes IASP and CVA. 8 Modules 1 Hour 32 Minutes Course Leader: Eric Chiu > Open Source Licensing This course provides a comprehensive overview of open-source licensing, focusing on the key license types, their implications, and associated legal and compliance risks. 6 Modules 1 Hour 11 Minutes Course Leader: AJ Witt > OpenText: Essentials This course is an introduction to OpenText licensing, including Micro Focus. It provides the history of OpenText, an overview of their agreements, contracts and license terms, and give more information about common license metrics employed by the vendor. 5 Modules 1 Hour 11 Minutes Course Leader: Barry Pilling Certification Available Software Licensing – continued > Oracle Licensing"
+    },
+    {
+      "id": 157,
+      "source": "doc5_catalogue",
+      "text": "A comprehensive beginners guide through the essential principles of Oracle licensing, building towards advanced topics critical for real-world application. From Oracle contracts and agreements, Database Licensing Fundamentals and Hard/Trusted/Soft Partitioning to Middleware Licensing and Managing databases in Oracle Cloud Infrastructure. 9 Modules 1 Hour 26 Minutes Course Leader: Kelly Yip Exam Certification Available > Oracle: Java Learn about the three key categories of risk associated with Oracle Java and how to effectively manage them. 5 Modules 1 Hour 2 Minutes Course Leader: Roy Reijnen > Oracle: Fusion Middleware Understand the pivotal role Middleware plays in supporting the application stack and the challenges associated with its licensing. This course also covers how key Oracle Fusion Middleware programs/products (such as Forms and"
+    },
+    {
+      "id": 158,
+      "source": "doc5_catalogue",
+      "text": "Reports, Internet Application Server, and WebLogic) are used and licensed. It also provides guidance on how to mitigate risks and optimise spend. 13 Modules 1 Hour 18 Minutes Course Leader: Adrian Cristache -- 8 of 25 -- LISA COURSE CATALOGUE | 9 > Red Hat Enterprise Linux (RHEL) Learn about Red Hat Enterprise Linux subscription rules, rights, grants, and restrictions in physical, virtual, and cloud platforms. This course also covers some of the key concepts about open source software vs proprietary vendors and how to track and report on Red Hat RHEL consumption. 9 Modules 55 Minutes Course Leader: Rebecca Horton > Salesforce: Essentials Salesforce has expanded beyond CRM offering solutions that include eCommerce, Marketing, Analytics. This course introduces Salesforce’s products and strategy, contracts and buying programs and compliance information. 5 Modules 1 Hour Course Leader: AJ Witt"
+    },
+    {
+      "id": 159,
+      "source": "doc5_catalogue",
+      "text": "Salesforce certificate available > Salesforce: Advanced Building on the fundamentals learned in the Salesforce Essentials Course Salesforce Advanced takes you deeper into the topic. You will gain an understanding of Platform licensing, licensing acquired products such as Tableau & Slack, Metrics, Enterprise License Agreements and more. 9 Modules 2 Hours 20 Minutes Course Leader: AJ Witt Salesforce certificate available > SAP Licensing: Essentials – A Guide This foundational course addresses the basic principles and concepts of SAP licensing. Starting with an introduction, SAP license agreements for both on-premise software and cloud services, followed by the three categories of Direct (Named Users & Engines), Indirect & Digital and SAP Application Access, database licensing and finally an introduction to SAP’s commercial models. 12 Modules 1 Hour 45 Minutes Course Leader: Sharon Ryan Certification Available"
+    },
+    {
+      "id": 160,
+      "source": "doc5_catalogue",
+      "text": "> SAP Licensing: Advanced – How to Designed for professionals managing SAP compliance and optimisation, this course offers practical, actionable steps: • Navigating SAP portals and resources • Analysing on-premise and cloud agreements • Building a consolidated entitlement view • Delivering an Effective License Position (ELP) • Measuring indirect and digital access impact • Running the STAR Report • Preparing for SAP license audits 12 Modules 3 Hours 7 Minutes Course Leader: Sharon Ryan Software Licensing – continued -- 9 of 25 -- LISA COURSE CATALOGUE | 10 > SAP Licensing Advanced: Hot Topics SAP licensing evolves rapidly. This is an open-ended course that will keep evolving to ensure you are up to date with the latest changes, for now it includes: • RISE with SAP and migration paths • New product lines like BTP, BDC, and Joule • Adjustments to commercial models • AI and automation impact on licensing"
+    },
+    {
+      "id": 161,
+      "source": "doc5_catalogue",
+      "text": "• Conversion options and negotiation tactics 4 Modules 52 Minutes Course Leader: Sharon Ryan > ServiceNow Licensing: Essentials ServiceNow licensing can be complex, so this course is designed to clarify how ServiceNow licensing works across its main product offerings through real-world examples and practical insights. It breaks down key licensing models, cost structures, and common pitfalls, providing you the knowledge needed to make informed decisions and optimize your ServiceNow investment. 6 Modules 41 Minutes Course Leader: Jocelyn Hamelin > Legacy VMware Licensing With so much change around VMware, this course gives you a thorough understanding of the vendor’s legacy licensing to enable you to continue to manage perpetual licenses and understand your rights. 5 Modules 1 Hour 18 Minutes Course Leader: Barry Pilling Certification Available > VMware by Broadcom – Agreements & Products"
+    },
+    {
+      "id": 162,
+      "source": "doc5_catalogue",
+      "text": "Offering an overview of VMware licensing products since Broadcom acquired the vendor. The course provides an overview of the vendor and what has happened since the acquisition, takes you through the new agreements Broadcom are using for VMware products, helps you to understand key VMware by Broadcom products and license metrics and, finally, provides an overview of the Broadcom renewals and audit processes. 6 Modules 1 Hour 24 Minutes Course Leader: Barry Pilling Certification Available Software Licensing – continued -- 10 of 25 -- LISA COURSE CATALOGUE | 11 > Audit Circle Gain a practical guide to handling audits. This course focuses on the ‘The Five Ps’, a methodology our Course Leaders have used for years to successfully navigate audits. 7 Modules 31 Minutes Course Leaders: Julia Veall, Rick Scheffer > Audit Defence Fundamentals"
+    },
+    {
+      "id": 163,
+      "source": "doc5_catalogue",
+      "text": "Software audits are a fact of life. Every organisation that uses major software publishers will face one at some point, yet very few are truly prepared. This course gives you the foundations you need to understand how audits work, why they happen, and how to respond with confidence. Drawing on real-world examples and practical advice, we’ll cover the essentials of audit defence and show you how to put strong practices in place so that an audit, if it comes, is no longer a crisis but a controlled process. 7 Modules 52 Minutes Course Leader: Martin Thompson Certification Available ITAM Disciplines Our ITAM disciplines courses cover vital business practices that support smarter decision-making, stronger governance, and improved operational efficiency. > Contract Negotiation Gain best practice guidance and learn how to negotiate across all aspects"
+    },
+    {
+      "id": 164,
+      "source": "doc5_catalogue",
+      "text": "of the contracting process to help you effectively participate in commercial negotiations. 9 Modules 2 Hours 21 Minutes Course Leader: Martin Chalkley > Introduction to Software Licensing This is an entry-level introduction to software licensing in the context of IT Asset Management. 7 Modules 1 Hour 50 Minutes Course Leader: AJ Witt > Building & Delivering an Asset Management Strategy Learn how to develop an asset management strategy aligned to your organisation’s goals, including tools and methodologies, metrics and KPIs, aligning to stakeholder expectations, and more. 8 Modules 1 Hour 25 Minutes Course Leaders: Michael Rainer, Mátyás Jula -- 11 of 25 -- LISA COURSE CATALOGUE | 12 > Introduction to ISO/IEC 19770-1 Gain a solid understanding of the intricacies of this ISO ITAM standard and its significance in steering the course of organisational management."
+    },
+    {
+      "id": 165,
+      "source": "doc5_catalogue",
+      "text": "7 Modules 41 Minutes Course Leader: Martin Thompson > ITAD Foundation Gain a full understanding of IT Asset Dispositon (ITAD) from an ITAM perspective, enabling you to assess and improve your current disposition program, or, start from scratch. 6 Modules 2 Hours 28 Minutes Course Leaders: Bob Johnson, Ryan Laber, Kyle Marks, AJ Witt > HAM Practitioner Gain fundamental knowledge about Hardware Asset Management and how to implement an effective HAM strategy. Topics include: HAM fundamentals, how to assess your HAM maturity level, planning, compliance, risk management, and more. 19 Modules 2 Hours 21 Minutes Course Leaders: Martin Chalkley, Piotr Jurkiewics, Kyle Marks, Michael Rainer, Martin Thompson, Tom Watson Certification Available > ISO/IEC 19770-1 Practitioner Get an overview of the ISO 19770-1 requirements and how to get ready for certification. This course goes through what ISO 19770-1’s management"
+    },
+    {
+      "id": 166,
+      "source": "doc5_catalogue",
+      "text": "system and PDCA principles are and how to build a management system suitable for certification. There will also be a closer look at the audit process itself. 14 Modules 1 Hour 20 Minutes Course Leader: Yorick Heijink Certification Available > Cybersecurity & ITAM This course explores the intersection of Cybersecurity and IT Asset Management (ITAM), emphasising how effective and efficient IT asset tracking enhances and elevates IT security posture. Learners will gain insights into identifying Software Bill of Material, vulnerabilities, managing asset lifecycles, ensuring compliance, and supporting proactive security measures. The course combines technical concepts with real-world practices to build a strong foundation for understanding attack surface protecting organisational infrastructure, through integrated ITAM and cybersecurity strategies. 5 Modules 1 Hour 56 Minutes"
+    },
+    {
+      "id": 167,
+      "source": "doc5_catalogue",
+      "text": "Course Leaders: Dinesh Mehn, Krishna Prasad Boddani, Gursharan Singh ITAM Disciplines – continued -- 12 of 25 -- LISA COURSE CATALOGUE | 13 ITAM Disciplines – continued > ITAM 101 This course offers a practical, whiteboard-powered introduction to the essential concepts, practices, and real-world realities of IT Asset Management. It provides learners a clear, confident grounding in ITAM, SAM, and HAM, all using real examples, simple explanation, and a focus on what actually works. 26 Modules 1 Hour 7 Minutes Course Leader: Martin Thompson > PITAM Foundation This course provides an independent view of ITAM best practices, processes, and technology. 5 Modules 1 Hour 8 Minutes Course Leader: Martin Thompson > PITAM Practical IT Asset Manager Explore stakeholder engagement, complex dependencies, ITAM implementation phases, and how to reclaim assets. Gain the knowledge"
+    },
+    {
+      "id": 168,
+      "source": "doc5_catalogue",
+      "text": "and skills to address inefficient asset utilisation, costly software license compliance issues, and inadequate risk management associated with IT assets. Learn solutions to common barriers, including difficulties in demonstrating the value of ITAM initiatives to stakeholders. 12 Modules 7 Hours 33 Minutes Course Leader: Martin Thompson Certification Available An annual subscription to LISA gives you 24/7 access to all LISA courses and materials. -- 13 of 25 -- LISA COURSE CATALOGUE | 14 > Flexera One ITAM Operations Learn how to leverage the operational features of Flexera One, navigating the interface and delving into fundamental aspects of IT asset management, including licensing, procurement, contracts, assets, inventory and more. 16 Modules 6 Hours 7 Minutes Course Leader: Steve Cowherd > License Dashboard: SAM Essentials Gain an overview of License Dashboard tools, portal, and the SAM Essentials"
+    },
+    {
+      "id": 169,
+      "source": "doc5_catalogue",
+      "text": "programme – training and support to accelerate your SAM programme and maintain momentum. 3 Modules 30 Minutes Course Leaders: James Bell, Adam Green, Leah Rawlings > Xensam: Gaining Control of Your IT Environment Learn how Xupervisor can give full visibility and control over the IT environment, allowing users to access and navigate data and reports produced from the Xearch agent and the Xync connector. Xensam’s cloud-based, AI-powered platform has industry-leading software discovery capabilities, integrating data from the cloud, on-prem, and SaaS applications to provide total visibility of IT assets. 11 Modules 1 Hour 9 Minutes Course Leader: Ali Anware > ServiceNow: Asset Management Overview Gain a comprehensive understanding of ServiceNow’s ITAM product family and the value proposition of ServiceNow’s unified and integrated ITAM offering. Learn about the interactions between ITAM and ServiceNow"
+    },
+    {
+      "id": 170,
+      "source": "doc5_catalogue",
+      "text": "products and features, such as CMDB and ESG, and third-party integrations, including SCCM. 6 Modules 54 Minutes Course Leader: Matt Brazil > ServiceNow: Hardware Asset Management Acquire a fundamental understanding of the hardware asset management capabilities offered by ServiceNow. Explore how ServiceNow employs native and third-party discovery integrations to identify, reconcile, deduplicate, and enrich hardware asset data to enhance visibility and improve decision making. Learn to navigate the hardware asset lifecycle within the NOW platform, including key integrations with other parts of the platform like contract management and configuration management. 7 Modules 47 Minutes Course Leader: Maria Marasigan-Leon ITAM Tools Our ITAM Tools courses provide practical, hands-on training in using the tools to optimise software and hardware across your organisation. -- 14 of 25 -- LISA COURSE CATALOGUE | 15"
+    },
+    {
+      "id": 171,
+      "source": "doc5_catalogue",
+      "text": "> ServiceNow: Software Asset Management Gain a comprehensive overview of the capabilities and features of ServiceNow’s SAM product offerings (Professional and Enterprise). Learn how ServiceNow can discover software installations (and SaaS consumption), ingests data from third parties, and then, normalizes the data. Learn how to add contracts and entitlements to the platform, publisher packs, and integrated and automated workflows. 7 Modules 42 Minutes Course Leader: Hannah Kirzhner > ServiceNow: Cloud Cost Management This foundational course provides a comprehensive overview of ServiceNow Cloud Cost Management. Discover how Cloud Cost Management can help your organisation better control and govern your cloud spend across AWS, Azure, and Google while integrating with the broader NOW platform. 7 Modules 47 Minutes Course Leader: Pedro Romero > ServiceNow: SAM Pro Demo"
+    },
+    {
+      "id": 172,
+      "source": "doc5_catalogue",
+      "text": "Get a real-life explanation regarding how to set up ServiceNow SAM Pro through presentations and live demos. We discuss the requirements to set up ServiceNow SAM Pro and what to expect during the configuration process. 6 Modules 1 Hour 20 Minutes Course Leaders: Ghislain Bleton, Anna-Marie Christensen > Snow Atlas User Explore the Snow Atlas platform focusing on the SAM Core module - using demos, we walk through the functionalities available in the platform and consider how this tool can be used to manage compliance, as well as to optimise your license costs. You’ll be shown how to add/import and manage the data in the Snow platform, how to add/import licenses & agreements, and how to configure these in the platform correctly. Additionally, you will learn how to interpret the inventory data, and how to utilise the administrative functions of the platform."
+    },
+    {
+      "id": 173,
+      "source": "doc5_catalogue",
+      "text": "This course may also be used to guide individuals utilising Snow License Manager (the on-premises version), as the platforms apply similar logic. 12 Modules 5 Hours Course Leader: Kelly Yip ITAM Tools – continued “I love the way you can access ITAM and SAM training in bite-size chapters… all delivered by the industry’s leading experts.” MICHAEL RAINER MANAGER SOFTWARE ASSET MANAGEMENT, NBN -- 15 of 25 -- LISA COURSE CATALOGUE | 16 ITAM Concepts IT Asset Management is constantly evolving, and our ITAM Concepts courses provide the opportunity to examine the impact of these changes. > Sustainable IT: Essentials Learn what sustainable IT is, why it’s important, key concepts, how to get started, how to build a sustainable IT Operational Program, and much more. 5 Modules 1 Hour 10 Minutes Course Leader: AJ Witt > FinOps: Essentials Learn how to manage cloud costs and effectively optimise technology"
+    },
+    {
+      "id": 174,
+      "source": "doc5_catalogue",
+      "text": "investments. Gain insights into the foundational elements of the FinOps framework, essential data prerequisites, and the tools necessary for successful implementation. 5 Modules 1 Hour 23 Minutes Course Leaders: Rich Gibbons, Ryan Stefani > ITAM for IaaS This course focuses on cloud economics, containers, and managing license risk in new environments. Course content will grow with new technologies, trends, and vendors. 2 Modules 28 Minutes Course Leader: AJ Witt > ITAM for SaaS This course defines SaaS for ITAM Managers and covers the differences between managing on-premises perpetual software and SaaS. It also provides an introduction to the people, processes, and tools needed for effective SaaS management. 5 Modules 2 Hours Course Leader: AJ Witt > ISO 27001: Essentials This foundational course introduces ISO/IEC 27001:2022 as a practical"
+    },
+    {
+      "id": 175,
+      "source": "doc5_catalogue",
+      "text": "framework for managing information security. Participants learn the core principles of the CIA triad, risk management, and the Plan–Do–Check–Act cycle, while exploring Annex A controls and their application. The course highlights common implementation challenges, the benefits of a mature ISMS, and the role of accredited certification in building trust and compliance. 6 Modules 45 Minutes Course Leader: Can Pinarci Certification Available -- 16 of 25 -- LISA COURSE CATALOGUE | 17 > NIS-2: Essentials This foundational introduction to the NIS2 Directive and its implications for organisations across Europe, offers a clear understanding of NIS2’s scope, obligations, and supervision model, with a focus on the three core requirements: governance (Article 20), minimum security measures (Article 21), and incident reporting (Article 23). By linking NIS2 to ISO/IEC 27001 as a supporting framework, the course equips"
+    },
+    {
+      "id": 176,
+      "source": "doc5_catalogue",
+      "text": "participants with the knowledge to interpret legal requirements, identify implementation priorities, and strengthen organisational resilience against cyber risks. 5 Modules 36 Minutes Course Leader: Can Pinarci Certification Available ITAM Concepts – continued What courses are we planning? We’re constantly working behind the scenes to create new courses and improve our existing ones, so you always have access to the most relevant and up-to-date learning experience possible. We’re excited to share our latest roadmap, outlining what we’re planning to release next. While timelines and details may evolve, this will give you a view of what’s coming up. View roadmap. -- 17 of 25 -- LISA COURSE CATALOGUE | 18 Course Leaders Meet some of our trainers who are experts in their field and have decades of real-world experience. Matt Brazil ServiceNow Expert Matt is a Senior Solution Consultant at ServiceNow."
+    },
+    {
+      "id": 177,
+      "source": "doc5_catalogue",
+      "text": "His certifications include: Certified Implementation Specialist for both Hardware and Software Asset Management, ITIL v4, ServiceNow Certified System Administrator, and AWS Cloud practitioner. James Bell ITAM Expert James is a Senior ITAM Consultant with over a decade of experience in software and hardware asset management. He develops tailored ITAM strategies aligned with business goals, helping organisations maximise IT investments, optimise compliance, reduce costs, and mitigate risk. Ghislain Bleton ServiceNow Expert Ghislain is the President of LG6 Services Inc. and a recognised expert in ITAM, Software Asset Management and licensing. With over 15 years experience in IT asset management, he has specialised in software rights from major publishers and has spent the past five years working as an ITAM architect within ServiceNow. Ghislain is frequently invited as a SAM Pro expert to"
+    },
+    {
+      "id": 178,
+      "source": "doc5_catalogue",
+      "text": "conferences organized by ServiceNow and ITAM Review, where he shares his insights on best practices and emerging trends in the field. Martin Chalkley ITAM Expert Martin brings 25 years of experience in IT asset management, vendor management and commercial management & procurement. He’s spanned diverse industries such as: oil and gas, clean energy, telecoms, government, charities, infrastructure, inc. work with Gartner. His consultancy and training work across the UK, Middle East, Australia, Africa, and West Asia, focus on value for money and risk reduction. Eric Chiu IBM Licensing Expert Eric began his SAM career as an IBM license compliance auditor in the early 2000’s, conducting over 200 audits across the UK, Europe, and North America. Surprised by how often innocent non-compliance led to major penalties, he launched an independent SAM consultancy and coined the term “IBM audit defence”. He now shares"
+    },
+    {
+      "id": 179,
+      "source": "doc5_catalogue",
+      "text": "his experience with the ITAM community through LISA. Ali Anwar Xensam Expert Ali is the Certification and Training Manager at Xensam. He has more than 10 years of IT experience covering IT support, data intelligence, SAM, and training. -- 18 of 25 -- LISA COURSE CATALOGUE | 19 Course Leaders – continued Adam Green Licensing Expert Adam has 10+ years’ experience supporting vendor and customer-led compliance reviews, with expertise in Microsoft and Adobe and Autodesk lead licensing and audit practices. As the industry moves to subscriptions and the cloud much of the work now focuses on identifying cost savings through implementing ITAM best practice and helping organisations understand their estate and licensing. Rich Gibbons Software Licensing Expert Rich has more than 20 years of ITAM experience. He has a deep focus on ITAM, SAM, FinOps and GreenOps. He started his career in software sales and holds more"
+    },
+    {
+      "id": 180,
+      "source": "doc5_catalogue",
+      "text": "than 20 certificates from the FinOps Foundation, AWS, and Microsoft, among others. He is known for his software licensing expertise, love of hip-hop music, and colourful shirts. Kylie Fowler Audit Defence Expert Kylie currently works as an independent consultant. She is skilled at leading vendor negotiations to drive outcomes that maximise IT investments and cost savings through efficient license management. Adrian Cristache Oracle Licensing Expert Adrian is a Senior Oracle Consultant and Project Manager with 12+ years of experience. He specialises in Oracle licensing and possesses technical expertise in Database, Middleware and Java programs. Steve Cowherd Flexera Expert Steve has managed software assets since the early 90s and has worked in many different aspects of ITAM. He started his Flexera career as a Principal Licensing Consultant before migrating to enablement where he remains to date."
+    },
+    {
+      "id": 181,
+      "source": "doc5_catalogue",
+      "text": "Anna-Marie Christensen ServiceNow Expert Anne-Marie has been working in IT Asset Management/ Procurement for over 19 years as an employee and a consultant. She is a Sr. SAM Analyst who specialises in software rights for major publishers and for the past 5 years has also been a ServiceNow ITAM analyst. Jocelyn Hamelin ServiceNow Expert Jocelyn has worked in the IT industry since 1995, building a career that spans technical, sales, and consulting roles. He spent 20 years in education-sector sales with IBM and Microsoft, developing deep expertise in customer engagement and licensing programs. Since 1994, his focus has been on Software Asset Management (SAM), with a specialization in Microsoft licensing. He is the co-founder of LG6, a SAM consulting firm dedicated to software contract compliance, cost optimization, and the implementation and management of SAM tools. -- 19 of 25 -- LISA COURSE CATALOGUE | 20"
+    },
+    {
+      "id": 182,
+      "source": "doc5_catalogue",
+      "text": "Course Leaders – continued Hannah Kallmeyer ServiceNow Expert Hannah is a Solution Consultant at ServiceNow specialising in IT Asset Management. She is a Certified Implementation Specialist for both ServiceNow Hardware Asset Management & Software Asset Management. She also has an ITIL v4 certification and Certified Hardware Asset Management Professional and Certified Asset Management Professional certification from IAITAM. Piotre Jurkiewicz Hardware Asset Management Expert Piotre is a Hardware Asset Management Lead with EY. He has 20 years of ITAM experience. He has earned 10+ industry certifications, including PITAM, CSAM, CHAMP, CITAD, and ITL v.4 Foundation. Mátyás Jula Autodesk & DocuSign Licensing Expert Mátyás is a Software Asset Manager at Deloitte, delivering global SAM services. He is the main reporting expert for engineering software and the Technical Lead"
+    },
+    {
+      "id": 183,
+      "source": "doc5_catalogue",
+      "text": "of the SAM Service. During his career, he has held various SAM, IT Operations and Team Leader roles at Aegon/ Transamerica, Tata Consultancy Services, Kingfisher, and Hewlett-Packard. Rebecca Horton Red Hat Licensing Expert Rebecca is a 15+ year veteran of software sales, licensing, compliance, audit, and asset management. Currently, she is the Senior Director IBM & Red Hat with Anglepoint. Bob Johnson ITAD Expert Kristy Hawkins Quest Licensing Expert Kristy has 15+ years of ITAM experience covering roles with IAG, KPMG, Livingstone and most recently, Xcite Consulting. She is skilled in IT Strategy, Software Asset Management, Contract Management, and Risk Management. Yorick Heijink ISO Expert Yorick is a trailblazer in the world of standards and certification, currently recognized as the only auditor globally performing ISO/IEC 19770-1 audits. With a rich background spanning software development, project"
+    },
+    {
+      "id": 184,
+      "source": "doc5_catalogue",
+      "text": "management, and product management, Yorick brings a uniquely holistic perspective to the auditing process. Today, he specializes in ISO 27001 and ISO 9001 audits, helping organizations navigate the path to certification with clarity and confidence. Beyond auditing, Yorick is passionate about education—training both aspiring auditors and implementation teams on how to achieve and maintain compliance in a practical, effective way. Ryan Laber ITAD Expert -- 20 of 25 -- LISA COURSE CATALOGUE | 21 Barry Pilling VMWare Licensing Expert Barry has worked in the ITAM industry for 14 years and specialises in licensing software for datacentres and cloud technology platforms. His deep knowledge of vendors, such as VMware, Microsoft, and IBM, has helped numerous clients to optimise and realise savings. Can Pinarci ISO Expert Can is an Information security auditor with Big 4"
+    },
+    {
+      "id": 185,
+      "source": "doc5_catalogue",
+      "text": "and industry experience. Currently Audit Operations Manager at Brand Compliance, specializing in ISO 27001, NIS2, and ISAE 3402 audits. Focused on IT governance, risk, and compliance across sectors. Maria Marasigan-Leon ServiceNow Expert Maria is a Senior Solution Consultant at ServiceNow focusing on IT Asset Management. Previously, she worked as a Procurement Manager and Logistics Manager for a large publishing company. Her certifications include: ITIL, Certified Implementation Specialist in Hardware Asset Management Pro (CIS – HAM) and Software Asset Management Pro (CIS – SAM), Asset Management (CAMP), and Hardware Asset Management (CHAMP). Kyle Marks Hardware Asset Management Expert Kyle is a seasoned CEO and ITAD consultant, specialising in helping organisations effectively manage their retired computer equipment. He is the owner of Retire-IT a value-added reseller of ITAD services. He has earned a"
+    },
+    {
+      "id": 186,
+      "source": "doc5_catalogue",
+      "text": "CHAMP certification and an MBA from Harvard Business School. Dinesh Mehn Cyber Security Expert Dinesh Mehn is the Founder and CEO of DigitoWork, specialising in ITAM, IT Security, cost optimisation - assisting IT teams in enhancing efficiency and security. DigitoWork has been awarded the prestigious ISO 17025 certification for its IT Security Testing Lab, the FIRST company in Telangana to achieve this. This reinforces DigitoWork’s commitment to delivering IT Security Testing, Vulnerability Assessment & Penetration Testing (VAPT), Ethical Hacking, Red Team, Exploitation Testing solutions to organisations that need to improve Application Security Posture. Course Leaders – continued Krishna Prasad Boddani Cyber Security Expert Krishna is the Quality Manager at DigitoWork, NABL IT Security’s ISO 17025-Certified Security Testing Lab. He ensures that all security testing processes adhere to"
+    },
+    {
+      "id": 187,
+      "source": "doc5_catalogue",
+      "text": "the highest standards and comply with global security regulations. Additionally, he manages asset tracking, ensuring security assets are effectively maintained, to support high-quality testing services. His dedication to quality and precision helps organisations enhance their security posture and meet compliance requirements in a complex cybersecurity landscape. -- 21 of 25 -- LISA COURSE CATALOGUE | 22 Course Leaders – continued Miriam Redding IBM Licensing Expert Miriam is known for her expertise in SAM and IBM contract negotiations and licensing. She is also the Founder and Director of Navigate Clear, where she offers expert guidance in the software advisory realm. Sharon Ryan SAP Expert Sharon has successfully worked in both SAP licensing consultancy and license audit roles, affording her with a practical understanding and fact-based approach to the options and rights SAP customers can expect in their"
+    },
+    {
+      "id": 188,
+      "source": "doc5_catalogue",
+      "text": "SAP business dealings. Sharon founded Xactitud in 2021, a niche consultancy exclusively focused on SAP licensing. Xactitud delivers SAP licensing projects globally, empowering customers with SAP license intelligence and enabling them to achieve their business goals. Leah Rawlings SAM Expert Leah is a Senior SAM Consultant at License Dashboard who collaborates closely with a diverse portfolio of clients, including License Dashboard’s SAM Essentials customers. Leah helps customers maximise the value of their software investments by optimising assets efficiently and cost-effectively. Michael Rainer ITAM Expert Michael is a highly skilled professional with a thorough understanding of asset management strategies, processes, practices, and industry trends. Roy Reijnen Oracle Expert Rick Sheffer Audit Defence Expert Rick is the Global Head of Enterprise Asset Management at"
+    },
+    {
+      "id": 189,
+      "source": "doc5_catalogue",
+      "text": "Wolters Kluwer. He has spent close to 25 years within the IT sector. He is a Certified Snow Professional and has earned the Lean Six Sigma Black Belt and CSAM certifications. Ryan Stefani ITAM Expert Ryan has more than 15 years of IT Asset Management experience. He excelled as an ITAM practitioner in the financial services industry, specialising in SAM, HAM, contract and vendor management, procurement, software compliance, and ITSM implementations. Gursharan Singh Cyber Security Expert Gursharan is an IT Security Analyst and Technical Manager at DigitoWork’s ISO 17025-certified Security Testing Lab. He brings hands-on expertise in cybersecurity for web and mobile applications, networks, and critical infrastructure. His core competencies include penetration testing, VAPT, malware analysis, threat hunting, and compliance testing aligned with global standards. He is skilled in"
+    },
+    {
+      "id": 190,
+      "source": "doc5_catalogue",
+      "text": "frameworks such as OWASP, CWE, CIS, and a wide range of modern security testing methodologies. -- 22 of 25 -- LISA COURSE CATALOGUE | 23 Course Leaders – continued AJ Witt ITAM Tools Expert AJ has worked in IT for 20 years. He has practical, hands-on experience of ITAM tools and a deep understanding of discovery and inventory techniques. He trains ITAM professional on ITAM tools, virtualisation, containerisation, cloud, and SaaS. Tom Watson ITAM Expert Tom has more than 20 years of IT experience. He founded AMI in June 2003 to provide enterprise asset tracking solutions, consulting, software development, product design and architecutre, with a focus on data collection processes and technology. Julia Veall ITAM Expert Julia is Senior Manager for Asset Management at Vodafone, leading the VOIS SAMaaS offering across markets. With 30+ years in the IT industry she is a highly"
+    },
+    {
+      "id": 191,
+      "source": "doc5_catalogue",
+      "text": "experienced ITAM and Service Delivery Manager, she brings extensive experience from major corporates. Her focus is on building strong teams, driving change strategies, and delivering business value. Martin Thompson ITAM Expert Martin is the Executive Director of the ITAM Forum, a not-for-profit trade body dedicated to advancing IT Asset Management. He is also the founder and Managing Director of LISA, and a course leader. As an ITAM expert, Martin is the author of Practical ITAM: The Essential Guide for IT Asset Managers, a practical book for those looking to get started and make a measurable difference in the field. Plus he developed our PITAM course and certification. Kelly Yip Microsoft Licensing Expert Kelly is an ITAM Thought Leader and Advisor, at LISA. With 15 years of experience in the ITAM industry, Kelly now focuses on sharing her expertise with LISA"
+    },
+    {
+      "id": 192,
+      "source": "doc5_catalogue",
+      "text": "customers through live events, and structured training sessions. As a Microsoft, Oracle and Snow Software expert, she dedicates her time to sharing her extensive knowledge to support our LISA customers. Prior to working at LISA, Kelly spent eight years at Snow Software, and five years at Microsoft. -- 23 of 25 -- LISA COURSE CATALOGUE | 24 1 2 3 4 5 6 7 8 9 10 Up-to-date, applicable content Training delivered by industry experts Continually expanding range of courses Hybrid learning environment – on-demand, live online, live in-person 24/7 access to courses and content Live training sessions, recorded for your convenience Online community so you can get help and give help Certificates to celebrate your achievements Free tickets to Wisdom events One license provides access to all courses and content Ready to advance your career? Our annual subscription gives you unlimited 24/7 access to the"
+    },
+    {
+      "id": 193,
+      "source": "doc5_catalogue",
+      "text": "complete LISA learning experience, including: all courses, resources, live training recordings, new content as its released and an ITAM community. Get started today, purchase your subscription here. Need more information? Whether you’d like to discuss your organisation’s training needs, ask questions about specific courses, or explore how LISA can support you and your team, we’re here to help. Contact us today by emailing us at: enquiries@lisa.training Try LISA risk-free If you would like to experience LISA before committing to a subscription, you can sign up to a 30-day free trial. You will receive a login to an introductory version of our learning hub and be able to: • Explore selected course modules • Watch our latest training recordings • Register for upcoming live training sessions There is no obligation, and no credit card is required to sign up. Start your free trial. What next?"
+    },
+    {
+      "id": 194,
+      "source": "doc5_catalogue",
+      "text": "10 great reasons to choose LISA -- 24 of 25 -- ITAM Review Learning Ltd, Fairview House, 43 Bath Road, Old Town, Swindon SN1 4AS, United Kingdom -- 25 of 25 --"
     }
   ]
 }

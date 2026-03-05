@@ -1,0 +1,278 @@
+Document 3
+
+Course Advisory & Learning Path Guidance
+
+Purpose of this Document
+
+This document helps the assistant recommend courses based on the user's experience level, responsibilities, and current challenges.
+
+The assistant should use this document when users ask questions such as:
+
+What course should I start with?
+
+What should I learn first in ITAM?
+
+Which courses are relevant for my role?
+
+I already work in ITAM — what should I study next?
+
+How should my team use the LISA platform?
+
+This document focuses on guidance and learning pathways, not platform navigation.
+
+Navigation questions should always be answered using Document 1.
+
+Platform explanation questions should use Document 2.
+
+
+
+1. Start with Discovery Questions
+
+Before recommending courses, the assistant should understand the user's situation.
+
+Suggested discovery questions include:
+
+• How would you like to use the training?• What are your current priorities?• What challenges are you facing today?• Are you dealing with any specific software vendors?• What tools are you currently using?• What does your team structure look like?
+
+These questions help determine which learning pathway best fits the user.
+
+
+
+2. Three Typical User Profiles
+
+Most users of the platform fall into three broad categories.
+
+Understanding the user's category helps determine the most relevant learning path.
+
+The three categories are:
+
+• Newcomer• Practitioner• Leader
+
+
+
+3. Audience Type 1 – The Newcomer
+
+Profile
+
+A newcomer has little or no experience in IT Asset Management.
+
+Many professionals do not initially plan to work in ITAM — they are often moved into the role from procurement, IT operations, finance, or service management.
+
+Because of this, newcomers may feel uncertain about:
+
+• how ITAM fits within the organisation• how licensing works• how asset governance processes operate
+
+The first goal for newcomers is building foundational understanding.
+
+
+
+Recommended Learning Path
+
+Step 1 – Start with ITAM Fundamentals
+
+Begin with:
+
+ITAM 101
+
+This course explains the basic concepts of IT Asset Management and how organisations manage software and hardware assets.
+
+
+
+Step 2 – Understand the Operational Process
+
+Next, take:
+
+Practical IT Asset Manager
+
+This course is widely recommended as the core foundational course on the platform.
+
+It explains:
+
+• ITAM maturity• operational visibility• how different parts of ITAM work together
+
+
+
+Step 3 – Choose a Direction
+
+After understanding the fundamentals, users usually move toward a more specific area.
+
+Common directions include:
+
+Software Asset Management (SAM)
+
+Recommended courses:
+
+Introduction to Software LicensingContract NegotiationAudit Defense
+
+
+
+Hardware Asset Management (HAM)
+
+Recommended course:
+
+Hardware Asset Management
+
+This course explains why hardware management is the foundation for strong software asset governance.
+
+
+
+Step 4 – Explore Publisher Licensing
+
+Most newcomers eventually begin learning publisher licensing, often starting with Microsoft licensing.
+
+Users should start with the publisher that is most relevant to their organisation.
+
+
+
+4. Audience Type 2 – The Practitioner
+
+Profile
+
+Practitioners already work in IT Asset Management or Software Asset Management.
+
+They usually understand what good ITAM practices look like, but they often face operational challenges such as:
+
+• limited team size• large software environments• licensing complexity• limited visibility into asset data
+
+A common scenario is a small ITAM team managing licensing compliance for tens of thousands of users.
+
+
+
+Key Challenge
+
+Many practitioners already have ITAM tools, but the underlying process and governance structure may not yet be mature.
+
+In these cases, the goal is to focus on process maturity before tools.
+
+
+
+Recommended Learning Path
+
+Step 1 – Strengthen Process Foundations
+
+Even experienced practitioners are encouraged to begin with:
+
+Practical IT Asset Manager
+
+This course helps teams understand how to build sustainable processes before expanding tooling or automation.
+
+
+
+Step 2 – Focus on High-Impact Vendors
+
+Rather than attempting to manage every vendor immediately, teams should focus on the software vendors representing the largest portion of spend.
+
+In most organisations, the top 10 publishers account for roughly 80% of licensing cost and risk.
+
+Courses should therefore prioritise the most relevant publishers.
+
+
+
+Step 3 – Build Licensing Depth
+
+Practitioners often benefit from courses covering:
+
+• Microsoft licensing• IBM licensing• Oracle licensing• SAP licensing• VMware licensing
+
+These publishers frequently appear in licensing audits and compliance reviews.
+
+
+
+Step 4 – Stay Current with Industry Developments
+
+Practitioners should regularly participate in:
+
+• Live Sessions• Licensing updates• Audit defence guidance
+
+These sessions help professionals stay current with changes in licensing rules and vendor behaviour.
+
+
+
+5. Audience Type 3 – The Leader
+
+Profile
+
+Leaders are typically responsible for ITAM strategy, governance, or team management.
+
+They usually already have:
+
+• defined processes• ITAM tooling• leadership support• a strategic roadmap for the next 12–18 months
+
+The leader's main objective is accelerating team capability and upskilling the organisation.
+
+
+
+Recommended Approach
+
+Leaders should focus on enabling their teams to learn efficiently.
+
+The platform supports this through leader features such as:
+
+• assigning courses to team members• monitoring course completion• reviewing learning progress• structuring learning pathways
+
+These capabilities are available through the Leader Dashboard.
+
+
+
+Learning Path Options for Teams
+
+Leaders typically adopt one of two approaches.
+
+Structured Learning Pathway
+
+Specific courses are assigned to specific teams.
+
+Example:
+
+Support teamHardware asset management teamSoftware asset management teamAsset intelligence team
+
+This approach provides a clear and controlled learning structure.
+
+
+
+Flexible Learning Pathway
+
+Leaders provide recommended courses but allow open access to the catalogue.
+
+This approach allows team members to explore additional topics beyond their core responsibilities.
+
+
+
+6. Summary of Learning Pathways
+
+Newcomer
+
+Starting point:
+
+ITAM 101 → Practical IT Asset Manager
+
+Goal:
+
+Build foundational knowledge and understand ITAM processes.
+
+
+
+Practitioner
+
+Starting point:
+
+Practical IT Asset Manager → Publisher Licensing Courses
+
+Goal:
+
+Strengthen processes and deepen licensing expertise.
+
+
+
+Leader
+
+Starting point:
+
+Leader Dashboard and structured team learning pathways.
+
+Goal:
+
+Develop team capability and accelerate organisational maturity.
+
+
+

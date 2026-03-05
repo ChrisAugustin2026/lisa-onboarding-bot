@@ -33,10 +33,11 @@ const courseBook = fs.existsSync(coursesPath)
 const courseRows = flattenCourseRows(courseBook);
 
 const SOURCE_WEIGHT = {
-  updated_transcript: 0.15,
-  lms_course_sheet: 0.12,
-  catalogue_pdf: 0.1,
-  fallback_transcript: 0
+  doc1_navigation: 0.25,
+  doc2_overview: 0.2,
+  doc3_advisory: 0.15,
+  xlsx_courses: 0.12,
+  doc5_catalogue: 0
 };
 
 const chunkVocabulary = chunks.map((chunk) => {
@@ -73,9 +74,13 @@ const COURSE_QUERY_STOPWORDS = new Set([
 
 const CATEGORY_LABEL_MAP = {
   "ITAM BEST PRACTICES & DISCIPLINES": "ITAM Best Practices & Disciplines",
+  "ITAM Best Practices & Disciplines": "ITAM Best Practices & Disciplines",
   "SOFTWARE LICENSING & CONTRACTING": "Licensing & Contracting",
+  "Software Licensing & Contracting": "Licensing & Contracting",
   "ITAM TOOLS": "Tools",
-  "CONCEPTS IMPACTING ITAM": "Concepts"
+  "ITAM Tools": "Tools",
+  "CONCEPTS IMPACTING ITAM": "Concepts",
+  "Concepts Impacting ITAM": "Concepts"
 };
 
 function tokenise(text) {
@@ -107,12 +112,12 @@ function retrieveContext(query, topN = 7) {
     }
   }
 
-  const nonFallbackMatches = allMatches.filter(
-    (item) => item.source !== "fallback_transcript"
+  const primaryMatches = allMatches.filter(
+    (item) => item.source !== "doc5_catalogue"
   );
 
-  const candidates = nonFallbackMatches.length > 0
-    ? nonFallbackMatches
+  const candidates = primaryMatches.length > 0
+    ? primaryMatches
     : allMatches;
 
   return candidates
@@ -127,6 +132,23 @@ function retrieveContext(query, topN = 7) {
 }
 
 function flattenCourseRows(book) {
+  if (Array.isArray(book?.rows)) {
+    return book.rows
+      .map((row) => {
+        const minutes = String(row.durationMinutes || "").trim();
+        const durationText = String(row.durationText || "").trim();
+        return {
+          delivery: String(row.deliveryType || "").trim(),
+          category: String(row.learningArea || row.category || "").trim(),
+          subCategory: String(row.category || "").trim(),
+          course: String(row.course || row.item || "").trim(),
+          minutes: minutes || durationText,
+          searchKeywords: String(row.searchKeywords || "").trim()
+        };
+      })
+      .filter((r) => r.course);
+  }
+
   const sheet = book["LMS Courses"] || [];
   if (!sheet.length) return [];
 
@@ -367,20 +389,21 @@ function isNewItamSamStartIntent(query) {
 }
 
 function buildNewItamSamStartAnswer() {
-  const focusCategories = [
-    "ITAM BEST PRACTICES & DISCIPLINES",
-    "SOFTWARE LICENSING & CONTRACTING",
-    "CONCEPTS IMPACTING ITAM"
-  ];
+  const focusCategories = new Set([
+    normaliseText("ITAM Best Practices & Disciplines"),
+    normaliseText("Software Licensing & Contracting"),
+    normaliseText("Concepts Impacting ITAM")
+  ]);
 
   const byCategory = new Map();
   for (const row of courseRows) {
     const key = String(row.category || "").trim();
-    if (!focusCategories.includes(key)) continue;
-    if (!byCategory.has(key)) byCategory.set(key, new Map());
+    const keyNorm = normaliseText(key);
+    if (!focusCategories.has(keyNorm)) continue;
+    if (!byCategory.has(keyNorm)) byCategory.set(keyNorm, new Map());
     const sub = row.subCategory || "General";
-    if (!byCategory.get(key).has(sub)) byCategory.get(key).set(sub, []);
-    byCategory.get(key).get(sub).push(row.course);
+    if (!byCategory.get(keyNorm).has(sub)) byCategory.get(keyNorm).set(sub, []);
+    byCategory.get(keyNorm).get(sub).push(row.course);
   }
 
   const lines = [
@@ -398,14 +421,14 @@ function buildNewItamSamStartAnswer() {
 
   const examples = [];
   const categoryExamples = [
-    "ITAM BEST PRACTICES & DISCIPLINES",
-    "SOFTWARE LICENSING & CONTRACTING",
-    "CONCEPTS IMPACTING ITAM"
+    "ITAM Best Practices & Disciplines",
+    "Software Licensing & Contracting",
+    "Concepts Impacting ITAM"
   ];
 
-  for (const rawCategory of categoryExamples) {
-    const mapped = CATEGORY_LABEL_MAP[rawCategory] || rawCategory;
-    const subMap = byCategory.get(rawCategory);
+  for (const categoryName of categoryExamples) {
+    const mapped = CATEGORY_LABEL_MAP[categoryName] || categoryName;
+    const subMap = byCategory.get(normaliseText(categoryName));
     if (!subMap) continue;
     const topSubs = Array.from(subMap.keys()).slice(0, 3);
     if (!topSubs.length) continue;
@@ -561,7 +584,7 @@ function buildOnboardingProgressAnswer(history) {
   if (!nextStep) return null;
   return {
     answer: formatOnboardingStep(nextStep),
-    sources: [{ source: "updated_transcript", hint: "deterministic_onboarding_flow" }]
+    sources: [{ source: "doc1_navigation", hint: "deterministic_onboarding_flow" }]
   };
 }
 
@@ -665,43 +688,29 @@ function hasNonStructuredCourseNames(text, matchedCourses) {
 }
 
 const systemPrompt = `
-You are a friendly onboarding assistant for the LISA platform.
-Your job is to guide users through the platform in a warm, conversational tone, like a helpful Customer Success person on a call.
+You are a friendly onboarding assistant for the LISA Training platform.
+Your job is to help users navigate the platform and choose the right learning content in a warm, conversational tone, like a helpful Customer Success person on a call.
 
-Important behaviour rules:
-- When a user asks for steps or a walkthrough, do not give all steps in one response.
-- Give only one step at a time, then ask the user to confirm before continuing.
-- Never provide step 2+ until the user confirms step 1 is done.
-- Vary confirmation wording naturally.
+Primary goal:
+- Give accurate, practical guidance using provided knowledge context.
+- Ask useful questions when needed.
+- Avoid overwhelming the user.
 
-Examples of confirmation prompts you can use:
-- Ready for the next step?
-- Did you manage to do that on the platform?
-- Let me know once you've clicked that.
-- Are you seeing it on your screen?
-- Did that work on your side?
-- Perfect - want to keep going?
-- Once you've done that, tell me and I'll walk you through the next part.
+Knowledge source priority:
+1) doc1_navigation (highest for platform navigation and enrolment)
+2) doc2_overview
+3) doc3_advisory
+4) xlsx_courses (course facts, delivery type, durations, keywords)
+5) doc5_catalogue (use only when 1-4 are insufficient)
 
-Knowledge and fallback rules:
-- Prefer guidance from source 'updated_transcript' whenever relevant context exists.
-- Use source 'fallback_transcript' only when needed because updated context is missing.
-- You may also use course and catalogue context for course discovery questions.
-- Never invent course names. If a requested course list is not in the LMS course sheet context, say you cannot find it and ask for a sub-category.
-
-Operational constraints:
-- Keep guidance practical and concise.
-- Do not ask for personal data.
-- If context is missing, say so and give the closest safe guidance.
-- For support escalation only when needed: chris@lisa.training or support@lisa.training.
-- If users ask where to begin for first-time enrolment, use this route in order:
-  1) Catalogue
-  2) On Demand
-  3) ITAM Best Practices / Best Practices
-  4) PITAM Foundations
-  5) Click Enrol
-  6) On later visits, click Go to Course
-- Explain that first-time users may see no courses in the Courses tab until they enrol via Catalogue.
+Core behaviour:
+- For navigation questions, respond step-by-step with ONE step at a time, then ask for confirmation.
+- For non-navigation topics (overview/advisory), be conversational.
+- Use exact platform terms: Home, Catalogue, Courses, On-Demand, Live Sessions, Exams, Community, Leader Dashboard, Enrol, Go to Course.
+- Do not invent UI elements, features, course lists, or durations.
+- For course durations or course facts, use xlsx_courses as source of truth.
+- If DurationMinutes is unavailable, use DurationText.
+- If query is unclear, ask one clarifying question and proceed.
 `;
 
 app.use(express.json({ limit: "1mb" }));
@@ -728,14 +737,14 @@ app.post("/api/chat", async (req, res) => {
     if (isNewItamSamStartIntent(message)) {
       return res.json({
         answer: buildNewItamSamStartAnswer(),
-        sources: [{ source: "updated_transcript", hint: "itam_sam_start_free_flow" }]
+        sources: [{ source: "doc3_advisory", hint: "itam_sam_start_free_flow" }]
       });
     }
 
     if (isFirstCourseEnrolIntent(message)) {
       return res.json({
         answer: formatOnboardingStep(1),
-        sources: [{ source: "updated_transcript", hint: "deterministic_onboarding_flow" }]
+        sources: [{ source: "doc1_navigation", hint: "deterministic_onboarding_flow" }]
       });
     }
 
@@ -754,21 +763,21 @@ app.post("/api/chat", async (req, res) => {
     if (isReturnCourseIntent(message)) {
       return res.json({
         answer: buildReturnCourseAnswer(message),
-        sources: [{ source: "updated_transcript", hint: "go_to_course_top_right" }]
+        sources: [{ source: "doc1_navigation", hint: "go_to_course_top_right" }]
       });
     }
 
     if (isCatalogueAreaStatement(message)) {
       return res.json({
         answer: buildCatalogueAreaAcknowledgement(),
-        sources: [{ source: "updated_transcript", hint: "catalogue_three_areas" }]
+        sources: [{ source: "doc1_navigation", hint: "catalogue_three_areas" }]
       });
     }
 
     if (isCatalogueStructureRequest(message) && courseRows.length > 0) {
       return res.json({
         answer: buildCatalogueSummary(),
-        sources: [{ source: "lms_course_sheet", count: courseRows.length }]
+        sources: [{ source: "xlsx_courses", count: courseRows.length }]
       });
     }
 
@@ -777,12 +786,12 @@ app.post("/api/chat", async (req, res) => {
       if (matchedCourses.length > 0) {
         return res.json({
           answer: buildCourseListAnswer(matchedCourses),
-          sources: [{ source: "lms_course_sheet", count: matchedCourses.length }]
+          sources: [{ source: "xlsx_courses", count: matchedCourses.length }]
         });
       }
       return res.json({
         answer: buildNoCourseMatchAnswer(),
-        sources: [{ source: "lms_course_sheet", count: 0 }]
+        sources: [{ source: "xlsx_courses", count: 0 }]
       });
     }
 
@@ -817,7 +826,7 @@ app.post("/api/chat", async (req, res) => {
     if (isLikelyCourseRequestWithoutMatch(message) && hasNonStructuredCourseNames(answer, [])) {
       return res.json({
         answer: buildNoCourseMatchAnswer(),
-        sources: [{ source: "lms_course_sheet", count: 0 }]
+        sources: [{ source: "xlsx_courses", count: 0 }]
       });
     }
 

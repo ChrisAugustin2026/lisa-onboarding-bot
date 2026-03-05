@@ -10,14 +10,15 @@ const rawDir = path.join(root, "data/raw");
 const outputPath = path.join(root, "data/processed/knowledge.json");
 
 const paths = {
-  updatedTranscript: path.join(kbDir, "Updated Transcript.docx"),
-  fallbackTranscript: path.join(kbDir, "Dante AI - Transcript.docx"),
-  cataloguePdf: path.join(kbDir, "LISA Course Catalogue 2026 (1).pdf"),
-  courseSheet: path.join(kbDir, "LMS_Course_sheet_Corrected.xlsx"),
-  transcript: path.join(rawDir, "transcript.txt"),
-  transcriptUpdated: path.join(rawDir, "transcript_updated.txt"),
-  transcriptFallback: path.join(rawDir, "transcript_fallback.txt"),
-  catalogueText: path.join(rawDir, "catalogue.txt"),
+  doc1: path.join(kbDir, "1. LISA Platform Navigation and Course Enrolment Guide.docx"),
+  doc2: path.join(kbDir, "2. LISA Platform Overview & Features.docx"),
+  doc3: path.join(kbDir, "3. LISA Course Advisory & Learning Path Guidance.docx"),
+  xlsx: path.join(kbDir, "4. LMS_Course_sheet_Corrected_normalized.xlsx"),
+  doc5: path.join(kbDir, "5. LISA Course Catalogue 2026.pdf"),
+  doc1Text: path.join(rawDir, "doc1_navigation.txt"),
+  doc2Text: path.join(rawDir, "doc2_overview.txt"),
+  doc3Text: path.join(rawDir, "doc3_advisory.txt"),
+  doc5Text: path.join(rawDir, "doc5_catalogue.txt"),
   coursesJson: path.join(rawDir, "courses.json")
 };
 
@@ -25,8 +26,8 @@ function normaliseWhitespace(text) {
   return String(text || "").replace(/\s+/g, " ").trim();
 }
 
-function chunkText(text, source, maxChars = 900) {
-  const paragraphs = String(text || "")
+function chunkText(text, source, maxChars = 920) {
+  const parts = String(text || "")
     .split(/\n{2,}|\n/)
     .map((line) => normaliseWhitespace(line))
     .filter(Boolean);
@@ -34,35 +35,26 @@ function chunkText(text, source, maxChars = 900) {
   const chunks = [];
   let current = "";
 
-  for (const paragraph of paragraphs) {
+  for (const part of parts) {
     if (!current) {
-      current = paragraph;
+      current = part;
       continue;
     }
 
-    if ((current + " " + paragraph).length <= maxChars) {
-      current += " " + paragraph;
+    if ((current + " " + part).length <= maxChars) {
+      current += " " + part;
     } else {
       chunks.push({ source, text: current });
-      current = paragraph;
+      current = part;
     }
   }
 
-  if (current) {
-    chunks.push({ source, text: current });
-  }
-
+  if (current) chunks.push({ source, text: current });
   return chunks;
 }
 
 function ensureInputFiles() {
-  const required = [
-    paths.updatedTranscript,
-    paths.fallbackTranscript,
-    paths.cataloguePdf,
-    paths.courseSheet
-  ];
-
+  const required = [paths.doc1, paths.doc2, paths.doc3, paths.xlsx, paths.doc5];
   for (const filePath of required) {
     if (!fs.existsSync(filePath)) {
       throw new Error(`Missing input file: ${filePath}`);
@@ -85,86 +77,59 @@ async function extractPdfText(filePath) {
   }
 }
 
-function readCourseWorkbook(filePath) {
+function readNormalizedCourses(filePath) {
   const workbook = xlsx.readFile(filePath);
-  const firstSheet = workbook.SheetNames[0];
-  if (!firstSheet) {
-    throw new Error("No sheets found in course workbook.");
+  const preferredSheet = workbook.Sheets.Courses_Normalized
+    ? "Courses_Normalized"
+    : workbook.SheetNames[0];
+
+  if (!preferredSheet) {
+    throw new Error("No sheets found in normalized workbook.");
   }
 
-  const rows = xlsx.utils.sheet_to_json(workbook.Sheets[firstSheet], {
-    header: 1,
-    defval: ""
+  const rows = xlsx.utils.sheet_to_json(workbook.Sheets[preferredSheet], {
+    defval: "",
+    raw: false
   });
 
-  const book = {
-    "LMS Courses": rows
-  };
-
-  return { rows, book };
+  return rows.map((row) => ({
+    catalogueSection: normaliseWhitespace(row.CatalogueSection),
+    deliveryType: normaliseWhitespace(row.DeliveryType),
+    learningArea: normaliseWhitespace(row.LearningArea),
+    category: normaliseWhitespace(row.Category),
+    course: normaliseWhitespace(row.Course),
+    item: normaliseWhitespace(row.Item),
+    durationMinutes: normaliseWhitespace(row.DurationMinutes),
+    durationText: normaliseWhitespace(row.DurationText),
+    notes: normaliseWhitespace(row.Notes),
+    searchKeywords: normaliseWhitespace(row.SearchKeywords),
+    sourceSheet: normaliseWhitespace(row.SourceSheet),
+    sourceRow: normaliseWhitespace(row.SourceRow)
+  })).filter((r) => r.course || r.item);
 }
 
 function buildCourseChunks(rows) {
-  if (!rows.length) return [];
-
-  const header = rows[0].map((h) => normaliseWhitespace(h).toLowerCase());
-  const colDelivery = header.findIndex((h) => /delivery/.test(h));
-  const colCategory = header.findIndex((h) => /^category$/.test(h));
-  const colSubCategory = header.findIndex((h) => /sub\s*category/.test(h));
-  const colDetails = header.findIndex((h) => /course\s*details/.test(h));
-  const colMinutes = header.findIndex((h) => /minutes/.test(h));
-
-  const groups = new Map();
-  let lastDelivery = "";
-  let lastCategory = "";
-  let lastSubCategory = "";
-
-  for (const row of rows.slice(1)) {
-    const rawDelivery = normaliseWhitespace(row[colDelivery]);
-    const rawCategory = normaliseWhitespace(row[colCategory]);
-    const rawSubCategory = normaliseWhitespace(row[colSubCategory]);
-    const delivery = rawDelivery || lastDelivery;
-    const category = rawCategory || lastCategory;
-    const subCategory = rawSubCategory || lastSubCategory;
-    const course = normaliseWhitespace(row[colDetails]);
-    const minutes = normaliseWhitespace(row[colMinutes]);
-
-    if (rawDelivery) lastDelivery = rawDelivery;
-    if (rawCategory) lastCategory = rawCategory;
-    if (rawSubCategory) lastSubCategory = rawSubCategory;
-
-    if (!course) continue;
-
-    const key = `${delivery} | ${category} | ${subCategory}`;
-    if (!groups.has(key)) {
-      groups.set(key, { delivery, category, subCategory, entries: [] });
-    }
-
-    groups.get(key).entries.push({ course, minutes });
-  }
-
   const chunks = [];
+  for (const row of rows) {
+    const title = row.course || row.item;
+    if (!title) continue;
 
-  for (const group of groups.values()) {
-    const headerLine = `Delivery type: ${group.delivery || "Unknown"}. Category: ${group.category || "Unknown"}. Sub category: ${group.subCategory || "General"}.`;
-    let body = headerLine;
+    const duration = row.durationMinutes
+      ? `${row.durationMinutes} minutes`
+      : row.durationText || "Not specified";
 
-    for (const item of group.entries) {
-      const line = item.minutes
-        ? `Course: ${item.course}. Duration: ${item.minutes} minutes.`
-        : `Course: ${item.course}.`;
+    const text = [
+      `Catalogue section: ${row.catalogueSection || "Unknown"}.`,
+      `Delivery type: ${row.deliveryType || "Unknown"}.`,
+      `Learning area: ${row.learningArea || "Unknown"}.`,
+      `Category: ${row.category || "Unknown"}.`,
+      `Course: ${title}.`,
+      `Duration: ${duration}.`,
+      row.searchKeywords ? `Keywords: ${row.searchKeywords}.` : "",
+      row.notes ? `Notes: ${row.notes}.` : ""
+    ].filter(Boolean).join(" ");
 
-      if ((body + " " + line).length > 1000) {
-        chunks.push({ source: "lms_course_sheet", text: body });
-        body = headerLine + " " + line;
-      } else {
-        body += " " + line;
-      }
-    }
-
-    if (body !== headerLine) {
-      chunks.push({ source: "lms_course_sheet", text: body });
-    }
+    chunks.push({ source: "xlsx_courses", text });
   }
 
   return chunks;
@@ -173,53 +138,64 @@ function buildCourseChunks(rows) {
 async function main() {
   ensureInputFiles();
 
-  const [updatedTranscript, fallbackTranscript, catalogueText] = await Promise.all([
-    extractDocxText(paths.updatedTranscript),
-    extractDocxText(paths.fallbackTranscript),
-    extractPdfText(paths.cataloguePdf)
+  const [doc1Text, doc2Text, doc3Text, doc5Text] = await Promise.all([
+    extractDocxText(paths.doc1),
+    extractDocxText(paths.doc2),
+    extractDocxText(paths.doc3),
+    extractPdfText(paths.doc5)
   ]);
 
-  const { rows, book } = readCourseWorkbook(paths.courseSheet);
+  const courses = readNormalizedCourses(paths.xlsx);
 
   fs.mkdirSync(rawDir, { recursive: true });
   fs.mkdirSync(path.dirname(outputPath), { recursive: true });
 
-  fs.writeFileSync(paths.transcriptUpdated, updatedTranscript, "utf8");
-  fs.writeFileSync(paths.transcriptFallback, fallbackTranscript, "utf8");
-  fs.writeFileSync(paths.transcript, updatedTranscript, "utf8");
-  fs.writeFileSync(paths.catalogueText, catalogueText, "utf8");
-  fs.writeFileSync(paths.coursesJson, JSON.stringify(book, null, 2), "utf8");
+  fs.writeFileSync(paths.doc1Text, doc1Text, "utf8");
+  fs.writeFileSync(paths.doc2Text, doc2Text, "utf8");
+  fs.writeFileSync(paths.doc3Text, doc3Text, "utf8");
+  fs.writeFileSync(paths.doc5Text, doc5Text, "utf8");
+  fs.writeFileSync(paths.coursesJson, JSON.stringify({ sheet: "Courses_Normalized", rows: courses }, null, 2), "utf8");
+
+  const chunks = [
+    ...chunkText(doc1Text, "doc1_navigation"),
+    ...chunkText(doc2Text, "doc2_overview"),
+    ...chunkText(doc3Text, "doc3_advisory"),
+    ...buildCourseChunks(courses),
+    ...chunkText(doc5Text, "doc5_catalogue")
+  ]
+    .map((chunk, idx) => ({ id: idx + 1, ...chunk }))
+    .filter((chunk) => chunk.text.length > 40);
 
   const knowledge = {
     metadata: {
       generatedAt: new Date().toISOString(),
-      sourcePriority: ["updated_transcript", "lms_course_sheet", "catalogue_pdf", "fallback_transcript"],
+      sourcePriority: [
+        "doc1_navigation",
+        "doc2_overview",
+        "doc3_advisory",
+        "xlsx_courses",
+        "doc5_catalogue"
+      ],
       sources: [
-        "Updated Transcript.docx",
-        "Dante AI - Transcript.docx",
-        "LMS_Course_sheet_Corrected.xlsx",
-        "LISA Course Catalogue 2026 (1).pdf"
+        "1. LISA Platform Navigation and Course Enrolment Guide.docx",
+        "2. LISA Platform Overview & Features.docx",
+        "3. LISA Course Advisory & Learning Path Guidance.docx",
+        "4. LMS_Course_sheet_Corrected_normalized.xlsx (Courses_Normalized)",
+        "5. LISA Course Catalogue 2026.pdf"
       ]
     },
-    chunks: [
-      ...chunkText(updatedTranscript, "updated_transcript"),
-      ...buildCourseChunks(rows),
-      ...chunkText(catalogueText, "catalogue_pdf"),
-      ...chunkText(fallbackTranscript, "fallback_transcript")
-    ]
-      .map((chunk, idx) => ({ id: idx + 1, ...chunk }))
-      .filter((chunk) => chunk.text.length > 40)
+    chunks
   };
 
   fs.writeFileSync(outputPath, JSON.stringify(knowledge, null, 2), "utf8");
 
-  const counts = knowledge.chunks.reduce((acc, chunk) => {
+  const counts = chunks.reduce((acc, chunk) => {
     acc[chunk.source] = (acc[chunk.source] || 0) + 1;
     return acc;
   }, {});
 
   console.log(`Knowledge base created: ${outputPath}`);
-  console.log(`Total chunks: ${knowledge.chunks.length}`);
+  console.log(`Total chunks: ${chunks.length}`);
   console.log("Chunks by source:", counts);
 }
 
